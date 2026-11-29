@@ -58,3 +58,7 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - public/images/site-audits/mega-withdrawal.jpg: https://www.mega-dream.net/common/rule.html 第3条末尾の退会・残ポイント失効条件。
 - public/images/site-audits/mega-budget.jpg: https://www.mega-dream.net/index.html の車券代FAQ。
 - 全て2026-11-27取得。ユーザー使用許諾取得済み申告に基づく使用。原文の条件・数字の検証に必要な画面を掲載。数字・文章の改変なし。原文記録は outputs/kaitaishinsho-research/ に保持。公開で画像別の反復出典・権利説明は省略し、記事末尾に確認原文を配置。
+
+## 2026-11-29 安全対策ニュース
+- public/images/journal/official-safety-20261127.png: KEIRIN.JP https://keirin.jp/pc/dfw/portal/guest/news/2026khn/11/news20261127_01.html の実画面。2026-11-29取得・目視照合。記載の変更なし。3項目と適用日を説明する引用。
+- 記事の資料写真は既存hero-race-finish.jpg（Paulkeller、2008-08-07、CC BY-SA 3.0）。告知・事故の当日写真ではないと明記。
