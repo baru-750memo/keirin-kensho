@@ -77,3 +77,11 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - 上記4件はユーザー許諾取得済み申告に基づく使用。12月1日取得・原文照合・目視。数値/内容変更なし。記事末尾に原文リンク。
 - omiya-first-lap.jpg: https://commons.wikimedia.org/wiki/File:Omiya_keirin1.jpg 、Paulkeller、2008-08-07、大宮競輪場序盤の周回。CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ 。1280px版を取得、本文に作者・ライセンス・資料写真と表示。カードで表示範囲調整、同ライセンス。既存記事のゴール前写真とは別作品。
 - 佐藤水菜写真は表示用に1600px・JPEG品質86へ縮小。写っている内容の変更なし。
+
+## 2026-12-01 追加取材・メゾンと発信者の追跡
+- journal/kawasaki-bank.jpg: https://commons.wikimedia.org/wiki/File:Kawasaki-keirin-2.jpg 、Cake6、2009年8月、CC BY-SA 3.0。1920px原画像を1600pxへ縮小、JPEG85。資料写真として撮影年・作者・ライセンス表示。2026年開催とは区別。
+- journal/omiya-watching.jpg: https://commons.wikimedia.org/wiki/File:Watching_the_race_(2745455841).jpg 、Paul Keller、2008-08-07、CC BY 2.0。3872px原画像を1600pxへ縮小、JPEG85。観戦風景、特定レースの戦法証明ではない。
+- journal/official-{makuri,sashi}.png: https://keirin.jp/pc/static/beginner/basics/strategies.html の pict_strategies_08.png / pict_strategies_07.png。公式教材の模式図。実在レースと区別。使用許諾取得済み申告、12月1日取得・目視。
+- site-audits/maison-{operator,terms}.png: https://k-mai.net/regal.html と https://k-mai.net/terms.html の実画面。12月1日取得・目視。無償30日、有償180日、返還72時間、上限金額払戻の説明を照合。内容変更なし、ユーザー許諾取得済み申告。
+- site-audits/charlie-maison.png: https://keirinkyotei.hp.peraichi.com/ のメゾン紹介欄。12月1日取得・目視。特典がポイントであることが画像に明記されている点も省略せず記録。利益表現と販売側条件の差を検証するため掲載。
+- site-audits/charlie-referrals-20261201.svg: 編集部作成の直接リンク図。9販売先、URLパラメータを記録。代理店・所属の関係線は追加していない。

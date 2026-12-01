@@ -1,5 +1,15 @@
 [
   {
+    "slug": "maison",
+    "name": "競輪メゾン",
+    "scope": "公開料金・保証・実績の算出条件",
+    "summary": "返還ポイントは72時間、購入ポイントは180日。上限額で算出した払戻と利用者の純利益を区別して検証。",
+    "articles": [
+      "maison-price-terms-audit",
+      "paid-prediction-promoter-connections"
+    ]
+  },
+  {
     "slug": "charista",
     "name": "チャリスタ",
     "scope": "公式の実績・料金・退会条件",
@@ -62,15 +72,6 @@
     "summary": "マンション・Voyageなどの紹介経路と、発信者に共通する販売先を確認。",
     "articles": [
       "paid-promoter-teams-and-contact",
-      "paid-prediction-promoter-connections"
-    ]
-  },
-  {
-    "slug": "maison",
-    "name": "競輪メゾン",
-    "scope": "紹介関係",
-    "summary": "3者の公開ページから同じ販売先へのリンクを確認。所属・代理店の共通性は未確認。",
-    "articles": [
       "paid-prediction-promoter-connections"
     ]
   },
