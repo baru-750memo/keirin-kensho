@@ -4,13 +4,13 @@ const read=path=>readFileSync(`.next/server/app/${path}`,'utf8');
 assert(read('robots.txt.body').includes('Allow: /\n'));
 assert(!read('robots.txt.body').includes('Disallow: /\n'));
 const sitemap=read('sitemap.xml.body');
-assert.equal((sitemap.match(/<loc>/g)||[]).length,38);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,41);
 assert(!sitemap.includes('127.0.0.1'));
 assert(read('index.html').includes('name="robots" content="index, follow"'));
 assert(read('about.html').includes('href="https://lin.ee/5OeYxSk"'));
 assert(read('about.html').includes('競輪検証編集部'));
 assert(read('media/promoter-profit-claims-audit.html').includes('href="https://keirin-kensho.com/media/promoter-profit-claims-audit/"'));
-console.log('PASS: public build indexing, 38 sitemap URLs, canonical and LINE contact');
+console.log('PASS: public build indexing, 41 sitemap URLs, canonical and LINE contact');
 
 assert(sitemap.includes('https://keirin-kensho.com/directory/'));
 assert(read('directory.html').includes('クリアレーサー'));
@@ -21,3 +21,6 @@ assert(sitemap.includes('/news/safety-sanctions-november-2026/'));
 assert(read('news/safety-sanctions-november-2026.html').includes('/images/journal/official-safety-20261127.png'));
 assert(read('news/safety-sanctions-november-2026.html').includes('公式発表日：2026-11-27'));
 assert(read('news/safety-sanctions-november-2026.html').includes('記事掲載日：2026-11-29'));
+
+for(const path of ['check/charista-price-terms-audit','column/safety-rule-effective-dates-2026','news/grand-prix-2026-roster']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
+assert(read('directory.html').includes('チャリスタ'));

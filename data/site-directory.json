@@ -1,5 +1,14 @@
 [
   {
+    "slug": "charista",
+    "name": "チャリスタ",
+    "scope": "公式の実績・料金・退会条件",
+    "summary": "掲載実績は試算。購入後180日のポイント期限と、退会時の失効・案内の違いを原文で確認。",
+    "articles": [
+      "charista-price-terms-audit"
+    ]
+  },
+  {
     "slug": "spark",
     "name": "競輪スパーク",
     "scope": "公式の料金・規約・実績表記",

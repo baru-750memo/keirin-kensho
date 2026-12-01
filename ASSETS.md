@@ -62,3 +62,9 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 ## 2026-11-29 安全対策ニュース
 - public/images/journal/official-safety-20261127.png: KEIRIN.JP https://keirin.jp/pc/dfw/portal/guest/news/2026khn/11/news20261127_01.html の実画面。2026-11-29取得・目視照合。記載の変更なし。3項目と適用日を説明する引用。
 - 記事の資料写真は既存hero-race-finish.jpg（Paulkeller、2008-08-07、CC BY-SA 3.0）。告知・事故の当日写真ではないと明記。
+
+## 2026-12-01 チャリスタ・コラム・グランプリニュース
+- public/images/site-audits/charista-{operator,refund,simulation}.png: https://chari-sta.com/ の公開モーダル実画面。12月1日取得・目視。運営、返金・退会、実績試算の原文検証。画像内容の変更なし。ユーザーの許諾取得済み申告に基づく利用。
+- public/images/journal/safety-dates-2026.png: https://keirin.jp/pc/dfw/portal/guest/news/2026khn/10/news20261029_01.html の12月1日実画面。2つの適用日の説明。
+- public/images/journal/gp-inubushi-2026.jpg: https://keirin.jp/pc/dfw/portal/guest/news/2026khn/11/images/20261123_02_04.jpg 。公式発表 https://keirin.jp/pc/dfw/portal/guest/news/2026khn/11/news20261123_02a.html の犬伏湧也・オールスター優勝時写真。6048×4032原画像を1600pxへ縮小、内容変更なし。12月1日取得・目視。ユーザー許諾申告に基づく記事利用。グランプリ当日と混同しないキャプションを表示。
+- public/images/site-audits/charista-top.png: 同日公式トップの実画面。紹介画像用。記載内容の改変なし。
