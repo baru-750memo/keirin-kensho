@@ -58,11 +58,13 @@
   {
     "slug": "rio",
     "name": "競輪リオ",
-    "scope": "紹介記事の収支・紹介関係",
-    "summary": "インサイトの回収率と、複数媒体による紹介経路を照合。",
+    "scope": "公式料金・保証・実績と紹介関係",
+    "summary": "5,000〜500,000円相当、購入ポイント170日。上限額で算出する実績と、紹介ページのリンク不一致を検証。",
     "articles": [
+      "rio-price-terms-audit",
       "insight-chobi-referral-audit",
-      "paid-promoter-teams-and-contact"
+      "paid-promoter-teams-and-contact",
+      "paid-prediction-promoter-connections"
     ]
   },
   {

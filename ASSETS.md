@@ -85,3 +85,11 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - site-audits/maison-{operator,terms}.png: https://k-mai.net/regal.html と https://k-mai.net/terms.html の実画面。12月1日取得・目視。無償30日、有償180日、返還72時間、上限金額払戻の説明を照合。内容変更なし、ユーザー許諾取得済み申告。
 - site-audits/charlie-maison.png: https://keirinkyotei.hp.peraichi.com/ のメゾン紹介欄。12月1日取得・目視。特典がポイントであることが画像に明記されている点も省略せず記録。利益表現と販売側条件の差を検証するため掲載。
 - site-audits/charlie-referrals-20261201.svg: 編集部作成の直接リンク図。9販売先、URLパラメータを記録。代理店・所属の関係線は追加していない。
+
+## 2026-12-01 追加調査・第3便
+- journal/taira-bank.jpg：Iwsp6、2008-01-08、https://commons.wikimedia.org/wiki/File:Tairakeirin_2008-4.jpg 、CC BY-SA 3.0。資料写真、縮小圧縮。
+- journal/nara-bank.jpg：Cake6、2009-07、https://commons.wikimedia.org/wiki/File:Nara-keirin-2.jpg 、CC BY-SA 3.0。資料写真、縮小圧縮。
+- journal/gpfi-01.jpg・gpfi-02.jpg：KEIRIN.JP 2026-02-10発表の概定番組。https://keirin.jp/pc/dfw/portal/guest/news/2026khn/02/news20260210_01.html 。ユーザーの使用許諾取得済み申告。12月1日取得・目視確認、内容改変なし。
+- site-audits/rio-operator.png・rio-price.png：https://yoso-site.com/nonMember-company.html の実画面。rio-terms.png：https://yoso-site.com/nonMember-terms-of-service.html 。12月1日取得・目視確認。
+- site-audits/mimi-rio.png・mimi-rio-link.png：https://keirin-keirin.net/osusume/ のリオ欄。12月1日取得・目視確認。ユーザーの使用許諾取得済み申告、内容改変なし。
+- site-audits/mimi-referrals-20261201.svg：編集部作成。公開リンク9件のみ。会社・代理店を結ぶ線は根拠未確認のため掲載しない。
