@@ -4,13 +4,13 @@ const read=path=>readFileSync(`.next/server/app/${path}`,'utf8');
 assert(read('robots.txt.body').includes('Allow: /\n'));
 assert(!read('robots.txt.body').includes('Disallow: /\n'));
 const sitemap=read('sitemap.xml.body');
-assert.equal((sitemap.match(/<loc>/g)||[]).length,51);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,54);
 assert(!sitemap.includes('127.0.0.1'));
 assert(read('index.html').includes('name="robots" content="index, follow"'));
 assert(read('about.html').includes('href="https://lin.ee/5OeYxSk"'));
 assert(read('about.html').includes('競輪検証編集部'));
 assert(read('media/promoter-profit-claims-audit.html').includes('href="https://keirin-kensho.com/media/promoter-profit-claims-audit/"'));
-console.log('PASS: public build indexing, 51 sitemap URLs, canonical and LINE contact');
+console.log('PASS: public build indexing, 54 sitemap URLs, canonical and LINE contact');
 
 assert(sitemap.includes('https://keirin-kensho.com/directory/'));
 assert(read('directory.html').includes('クリアレーサー'));
@@ -34,3 +34,6 @@ assert(read('directory.html').includes('競輪メゾン'));
 
 for(const path of ['news/gp-series-fi-two-tournaments-2026','column/bank-length-cant-watching-guide','check/rio-price-terms-audit']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
 assert(read('media/paid-prediction-promoter-connections.html').includes('mimi-rio-link.png'));
+
+for(const path of ['check/strike-price-operator-audit','news/gp2026-press-conference-dec16','column/photo-finish-reading-guide']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
+assert(read('media/paid-promoter-teams-and-contact.html').includes('hal-operators-20261201.svg'));

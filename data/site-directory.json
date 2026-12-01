@@ -94,5 +94,15 @@
     "articles": [
       "paid-prediction-promoter-connections"
     ]
+  },
+  {
+    "slug": "strike",
+    "name": "競輪ストライク",
+    "scope": "公式料金・実績の算出条件・共通する運営表示",
+    "summary": "最大35万円相当、購入ポイント180日。掲載実績は試算。チャリスタと会社名・責任者・所在地が一致。",
+    "articles": [
+      "strike-price-operator-audit",
+      "paid-promoter-teams-and-contact"
+    ]
   }
 ]

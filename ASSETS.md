@@ -93,3 +93,9 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - site-audits/rio-operator.png・rio-price.png：https://yoso-site.com/nonMember-company.html の実画面。rio-terms.png：https://yoso-site.com/nonMember-terms-of-service.html 。12月1日取得・目視確認。
 - site-audits/mimi-rio.png・mimi-rio-link.png：https://keirin-keirin.net/osusume/ のリオ欄。12月1日取得・目視確認。ユーザーの使用許諾取得済み申告、内容改変なし。
 - site-audits/mimi-referrals-20261201.svg：編集部作成。公開リンク9件のみ。会社・代理店を結ぶ線は根拠未確認のため掲載しない。
+
+## 2026-12-01 追加調査・第4便
+- site-audits/strike-operator.png・strike-price.png・strike-trial.png：https://keirin-strike.com/ の特商法・規約モーダル。charista-operator-dec01.png：https://chari-sta.com/ の特商法モーダル。12月1日取得・目視確認。ユーザーの使用許諾取得済み申告。内容改変なし。
+- site-audits/hal-operators-20261201.svg：編集部作成。公表運営表示の一致だけを線で表現。
+- journal/gp2026-press-visual.webp：https://gp2026.tairakeirin.com/assets/images/top/kv_pc2.webp 。公式大会イラスト。12月1日取得・目視確認。ユーザーの使用許諾取得済み申告。
+- journal/nara-result-board.jpg：Cake6、2009年7月、https://commons.wikimedia.org/wiki/File:Nara-keirin-4.jpg 。CC BY-SA 3.0、https://creativecommons.org/licenses/by-sa/3.0/ 。資料写真、12月1日取得・目視確認。
