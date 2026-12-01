@@ -68,3 +68,12 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - public/images/journal/safety-dates-2026.png: https://keirin.jp/pc/dfw/portal/guest/news/2026khn/10/news20261029_01.html の12月1日実画面。2つの適用日の説明。
 - public/images/journal/gp-inubushi-2026.jpg: https://keirin.jp/pc/dfw/portal/guest/news/2026khn/11/images/20261123_02_04.jpg 。公式発表 https://keirin.jp/pc/dfw/portal/guest/news/2026khn/11/news20261123_02a.html の犬伏湧也・オールスター優勝時写真。6048×4032原画像を1600pxへ縮小、内容変更なし。12月1日取得・目視。ユーザー許諾申告に基づく記事利用。グランプリ当日と混同しないキャプションを表示。
 - public/images/site-audits/charista-top.png: 同日公式トップの実画面。紹介画像用。記載内容の改変なし。
+
+## 2026-12-01 ニュース2本・観戦コラム2本追加
+- girls-gp-sato-2026.jpg: https://keirin.jp/pc/dfw/portal/guest/news/2026khn/11/images/20261120_03_04.jpg 。出場予定発表の女子王座戦優勝・佐藤水菜写真。1981×1321。
+- young-gp-2026.jpg: https://keirin.jp/pc/dfw/portal/guest/news/2026khn/10/images/20261027_01.jpg 。公式掲載の年末シリーズポスター。600×852原寸。
+- official-lines.png: https://keirin.jp/pc/static/beginner/src/img/basics/pict_lines_03.png 。公式ガイドの3分戦の図。
+- official-racecard.png: https://keirin.jp/pc/static/beginner/src/img/basics/pict_racecard_01.png 。公式ガイドの例示出走表。現在の実在出走表と区別。
+- 上記4件はユーザー許諾取得済み申告に基づく使用。12月1日取得・原文照合・目視。数値/内容変更なし。記事末尾に原文リンク。
+- omiya-first-lap.jpg: https://commons.wikimedia.org/wiki/File:Omiya_keirin1.jpg 、Paulkeller、2008-08-07、大宮競輪場序盤の周回。CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/ 。1280px版を取得、本文に作者・ライセンス・資料写真と表示。カードで表示範囲調整、同ライセンス。既存記事のゴール前写真とは別作品。
+- 佐藤水菜写真は表示用に1600px・JPEG品質86へ縮小。写っている内容の変更なし。

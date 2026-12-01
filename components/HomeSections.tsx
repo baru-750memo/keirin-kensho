@@ -10,7 +10,7 @@ export function HomeSections(){
  const [query,setQuery]=useState('');
  const [showAll,setShowAll]=useState(false);
  const checks=articles.filter(a=>a.category==='check'||a.category==='media').sort((a,b)=>(b.updatedAt??b.date??'').localeCompare(a.updatedAt??a.date??''));
- const journalItems=articles.filter(a=>a.category===(journal==='research'?'check':journal)).sort((a,b)=>Number(Boolean(b.photo))-Number(Boolean(a.photo))).slice(0,4);
+ const journalItems=articles.filter(a=>a.category===(journal==='research'?'check':journal)).slice(0,4);
  const library=articles.filter(a=>(a.category==='news'||a.category==='column')&&(kind==='all'||a.category===kind)&&normalize(a.title+a.summary+(a.source?.label??'')).includes(normalize(query)));
  const visible=showAll||query.trim()||kind!=='all'?library:library.slice(0,7);
  const picked=['ridex','return-and-profit','official-guide'].map(slug=>articles.find(a=>a.slug===slug)).filter(a=>a!==undefined);
