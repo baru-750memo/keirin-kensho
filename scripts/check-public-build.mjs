@@ -4,13 +4,13 @@ const read=path=>readFileSync(`.next/server/app/${path}`,'utf8');
 assert(read('robots.txt.body').includes('Allow: /\n'));
 assert(!read('robots.txt.body').includes('Disallow: /\n'));
 const sitemap=read('sitemap.xml.body');
-assert.equal((sitemap.match(/<loc>/g)||[]).length,54);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,57);
 assert(!sitemap.includes('127.0.0.1'));
 assert(read('index.html').includes('name="robots" content="index, follow"'));
 assert(read('about.html').includes('href="https://lin.ee/5OeYxSk"'));
 assert(read('about.html').includes('競輪検証編集部'));
 assert(read('media/promoter-profit-claims-audit.html').includes('href="https://keirin-kensho.com/media/promoter-profit-claims-audit/"'));
-console.log('PASS: public build indexing, 54 sitemap URLs, canonical and LINE contact');
+console.log('PASS: public build indexing, 57 sitemap URLs, canonical and LINE contact');
 
 assert(sitemap.includes('https://keirin-kensho.com/directory/'));
 assert(read('directory.html').includes('クリアレーサー'));
@@ -26,7 +26,7 @@ for(const path of ['check/charista-price-terms-audit','column/safety-rule-effect
 assert(read('directory.html').includes('チャリスタ'));
 
 for(const path of ["news/girls-grand-prix-2026-roster","news/young-grand-prix-2026-roster","column/line-watching-guide","column/racecard-reading-guide"]){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
-assert(read('index.html').includes('/news/girls-grand-prix-2026-roster/'));
+assert(read('news.html').includes('/news/girls-grand-prix-2026-roster/'));
 
 for(const path of ['news/rainbow-cup-december-2026','column/race-tactics-watching-guide','check/maison-price-terms-audit']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
 assert(read('media/paid-prediction-promoter-connections.html').includes('charlie-maison.png'));
@@ -37,3 +37,7 @@ assert(read('media/paid-prediction-promoter-connections.html').includes('mimi-ri
 
 for(const path of ['check/strike-price-operator-audit','news/gp2026-press-conference-dec16','column/photo-finish-reading-guide']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
 assert(read('media/paid-promoter-teams-and-contact.html').includes('hal-operators-20261201.svg'));
+
+for(const path of ['media/grandslam-kaitaishinsho-rate-audit','news/beppu-december-weekend-events-2026','column/beppu-dutch-cup-history']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
+assert(read('directory.html').includes('競輪グランドスラム'));
+assert(read('index.html').includes('grandslam-kaitaishinsho-rate-audit'));

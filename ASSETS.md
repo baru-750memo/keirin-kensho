@@ -99,3 +99,8 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - site-audits/hal-operators-20261201.svg：編集部作成。公表運営表示の一致だけを線で表現。
 - journal/gp2026-press-visual.webp：https://gp2026.tairakeirin.com/assets/images/top/kv_pc2.webp 。公式大会イラスト。12月1日取得・目視確認。ユーザーの使用許諾取得済み申告。
 - journal/nara-result-board.jpg：Cake6、2009年7月、https://commons.wikimedia.org/wiki/File:Nara-keirin-4.jpg 。CC BY-SA 3.0、https://creativecommons.org/licenses/by-sa/3.0/ 。資料写真、12月1日取得・目視確認。
+
+## 2026-12-04 公開分
+- site-audits/grandslam-monthly-dec04.png：https://www.centresource.com/keirin-grandslam/ の月別戦績を開いて表の表示領域を撮影。原文と原画像を目視確認。数値の改変なし、表内スクロールで8月行は画像外。取得日12月4日、ユーザー許諾取得済み申告に基づく。
+- journal/beppu-stage-20261204.jpg：https://beppu-keirin.net/graderace76/img/events/ev_stage.jpg 。公式のステージ告知。12月4日取得・目視、日付・人物名・発売中レース番号を照合。
+- journal/beppu-main-20261204.jpg：https://beppu-keirin.net/graderace76/img/bg/kv_photo-1500.jpg 。2026年公式宣伝用合成ビジュアル。歴史当時や開催当日の写真ではない。12月4日取得・目視。別府2点はユーザー許諾取得済み申告に基づく。

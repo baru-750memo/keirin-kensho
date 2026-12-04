@@ -104,5 +104,14 @@
       "strike-price-operator-audit",
       "paid-promoter-teams-and-contact"
     ]
+  },
+  {
+    "slug": "grandslam",
+    "name": "競輪グランドスラム",
+    "scope": "紹介メディアの月別戦績・的中率",
+    "summary": "解体新書の総合38勝89戦に47.2％の表示。再計算42.7％との不一致を原画面で確認。",
+    "articles": [
+      "grandslam-kaitaishinsho-rate-audit"
+    ]
   }
 ]
