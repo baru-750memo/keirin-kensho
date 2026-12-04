@@ -138,7 +138,7 @@
   {
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "slug": "gp2026-press-conference-dec16",
     "category": "news",
@@ -212,14 +212,13 @@
   {
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "slug": "photo-finish-reading-guide",
     "category": "column",
-    "title": "ゴール写真は普通の写真と違う。スリット写真の読み方",
+    "title": "競輪の写真判定とは？スリット写真の読み方",
     "titleParts": [
-      "ゴール写真は",
-      "普通の写真と違う。",
+      "競輪の写真判定とは？",
       "スリット写真の読み方"
     ],
     "summary": "接戦のゴールで見る写真判定。横方向が時間を表す仕組みを知ると、通常映像と判定写真の違いが分かる。実際の掲示板の資料写真とともに読む。",
@@ -271,7 +270,7 @@
   {
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "slug": "gp-series-fi-two-tournaments-2026",
     "category": "news",
@@ -335,15 +334,16 @@
   {
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "slug": "bank-length-cant-watching-guide",
     "category": "column",
-    "title": "同じ競輪でも景色が違う。バンクの長さと傾斜からレースを見てみよう",
+    "title": "競輪場のバンクの長さと傾斜。会場による違いと観戦の見方",
     "titleParts": [
-      "同じ競輪でも景色が違う。",
-      "バンクの長さと傾斜から",
-      "レースを見てみよう"
+      "競輪場のバンクの",
+      "長さと傾斜。",
+      "会場による違いと",
+      "観戦の見方"
     ],
     "summary": "333.3m・400m・500mという周長、コーナーの傾斜、ホームとバック。買い目の決めつけにせず、映像を楽しむための地図として読む。",
     "image": "/images/journal/nara-bank.jpg",
@@ -405,7 +405,7 @@
     "alt": "資料写真：川崎競輪場のバンク（2009年8月）。2026年レインボーカップ当日の写真ではありません。",
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "announcementDate": "2026-10-29",
     "sourceClass": "公式発表の要約・編集部解説",
@@ -492,7 +492,7 @@
     },
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式ガイドに基づく編集部解説",
     "source": {
@@ -628,7 +628,7 @@
     ],
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式発表の要約・編集部解説"
   },
@@ -736,18 +736,17 @@
     ],
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式発表の要約・編集部解説"
   },
   {
     "slug": "line-watching-guide",
     "category": "column",
-    "title": "なぜ一列で走る？ラインが分かると競輪の途中が面白い",
+    "title": "競輪のラインとは？番手と仕掛けからレースを読む",
     "titleParts": [
-      "なぜ一列で走る？",
-      "ラインが分かると",
-      "競輪の途中が面白い"
+      "競輪のラインとは？",
+      "番手と仕掛けからレースを読む"
     ],
     "summary": "先頭だけを追っていると見逃してしまう、番手の役割と仕掛けの変化。実際の周回写真と公式の3分戦の図から、観戦の視点を増やす。",
     "image": "/images/journal/omiya-first-lap.jpg",
@@ -823,18 +822,17 @@
     ],
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式ガイドをもとにした編集部解説"
   },
   {
     "slug": "racecard-reading-guide",
     "category": "column",
-    "title": "出走表のB・H・Sって何？数字を眺めるだけで終わらない読み方",
+    "title": "競輪の出走表の見方。B・H・S・競走得点とは？",
     "titleParts": [
-      "出走表のB・H・Sって何？",
-      "数字を眺めるだけで",
-      "終わらない読み方"
+      "競輪の出走表の見方。",
+      "B・H・S・競走得点とは？"
     ],
     "summary": "競走得点、決まり手、B・H・S。公式の見本画像で場所を確かめ、数値が何を数えているのかを整理する。",
     "image": "/images/journal/official-racecard.png",
@@ -892,7 +890,7 @@
     ],
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式ガイドをもとにした編集部解説"
   },
@@ -911,7 +909,7 @@
     "status": "reviewed",
     "date": "2026-12-01",
     "announcementDate": "2026-11-23",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式発表の要約・編集部解説",
     "source": {
@@ -1009,7 +1007,7 @@
     "alt": "KEIRIN.JPの安全対策告知。11月30日と12月31日、2つの適用日が書かれている。",
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式告知の要約・編集部解説",
     "source": {
@@ -1156,7 +1154,8 @@
         "annotated": false
       }
     ],
-    "announcementDate": "2026-11-27"
+    "announcementDate": "2026-11-27",
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "wakimoto-keirinsai-2026",
@@ -1176,7 +1175,7 @@
     "status": "reviewed",
     "date": "2026-11-18",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "sourceClass": "公式取材レポートの要約・編集部解説",
     "source": {
       "label": "KEIRIN.JP 第68回競輪祭・前検日レポート（6R）",
@@ -1208,7 +1207,7 @@
   {
     "slug": "return-and-profit",
     "category": "column",
-    "title": "払戻3万円。手元に残るのは、いくら？",
+    "title": "競輪の払戻と利益の違い。払戻3万円の収支を計算",
     "summary": "レースが終わり、払戻を確認する。そのとき一緒に見たいのが、今日いくら使ったか。3万円の払戻を例に、手元に残る金額を整理します。",
     "sections": [
       {
@@ -1264,7 +1263,7 @@
     "alt": "資料写真：2008年8月7日、大宮競輪場のレース後。本文の計算例とは関係ありません。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "hit-and-return",
       "rollover-accounting",
@@ -1277,12 +1276,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:After_the_race_(2744319169).jpg",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0/"
-    }
+    },
+    "titleParts": [
+      "競輪の払戻と利益の違い。",
+      "払戻3万円の収支を計算"
+    ]
   },
   {
     "slug": "hit-and-return",
     "category": "column",
-    "title": "的中率80％でも赤字？ 回収率と分けて読む",
+    "title": "競輪の的中率と回収率の違い。的中率80％でも赤字？",
     "summary": "当たる回数と、お金が戻る割合は別の指標。10レースの仮例で違いを確かめます。",
     "sections": [
       {
@@ -1334,17 +1337,21 @@
     "alt": "編集部作成：的中率と回収率の違いを示す架空の10レース比較図。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "return-and-profit",
       "rollover-accounting",
       "plan-cost"
+    ],
+    "titleParts": [
+      "競輪の的中率と回収率の違い。",
+      "的中率80％でも赤字？"
     ]
   },
   {
     "slug": "rollover-accounting",
     "category": "column",
-    "title": "コロガシの収支、途中の払戻を二重に数えていない？",
+    "title": "競輪のコロガシ収支の計算方法。途中の払戻を二重に数えない",
     "summary": "1万円が3万円になり、次のレースへ再投票。成功と不的中の両方を、入出金表で整理します。",
     "sections": [
       {
@@ -1401,17 +1408,22 @@
     "alt": "編集部作成：初回1万円と情報料5千円、途中払戻3万円を再投票する仮の資金フロー。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "return-and-profit",
       "hit-and-return",
       "plan-cost"
+    ],
+    "titleParts": [
+      "競輪のコロガシ収支の",
+      "計算方法。",
+      "途中の払戻を二重に数えない"
     ]
   },
   {
     "slug": "plan-cost",
     "category": "column",
-    "title": "100pt＝1万円。それだけで参加費用は足りる？",
+    "title": "競輪予想サイトのポイントと料金。100pt＝1万円だけで足りる？",
     "summary": "情報料、車券代、ポイント購入単位を分ける。同じ価格のプランでも総支出が変わる理由を整理します。",
     "sections": [
       {
@@ -1458,7 +1470,7 @@
     "alt": "編集部作成：情報料と車券代を分けた仮の費用明細。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "return-and-profit",
       "rollover-accounting",
@@ -1486,12 +1498,17 @@
         "label": "NERO 利用規約",
         "url": "https://nero-keirin.jp/terms"
       }
+    ],
+    "titleParts": [
+      "競輪予想サイトの",
+      "ポイントと料金。",
+      "100pt＝1万円だけで足りる？"
     ]
   },
   {
     "slug": "official-guide",
     "category": "column",
-    "title": "ゴール前だけじゃもったいない。はじめての競輪観戦",
+    "title": "初めての競輪観戦ガイド。スタートからゴールまでの見方",
     "summary": "並んでいた選手たちが、いつ動き始めたのか。実際のレース写真を入口に、スタートからゴールまで楽しむ見方を紹介します。",
     "sections": [
       {
@@ -1547,7 +1564,7 @@
     "alt": "資料写真：2008年8月7日、大宮競輪場のゴール前。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "ticket-screen",
       "kokura",
@@ -1565,12 +1582,16 @@
       "source": "https://commons.wikimedia.org/wiki/File:Omiya_keirin_finish_2.jpg",
       "license": "CC BY-SA 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
-    }
+    },
+    "titleParts": [
+      "初めての競輪観戦ガイド。",
+      "スタートからゴールまでの見方"
+    ]
   },
   {
     "slug": "ticket-screen",
     "category": "column",
-    "title": "車番・点数・枚数。投票画面の3つの数字を区別する",
+    "title": "競輪の車番・点数・枚数とは？投票画面の読み方",
     "summary": "公式マニュアルの画面と仮例で、選んだ車番から合計金額までの確認順を説明します。",
     "sections": [
       {
@@ -1626,7 +1647,7 @@
     "alt": "資料写真：2010年1月3日、京都向日町競輪場の車券売場。当時の風景です。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "official-guide",
       "return-and-profit",
@@ -1674,7 +1695,11 @@
       "source": "https://commons.wikimedia.org/wiki/File:Kyoto_Mukomachi_Velodrome_Windows.jpg",
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
-    }
+    },
+    "titleParts": [
+      "競輪の車番・点数・枚数とは？",
+      "投票画面の読み方"
+    ]
   },
   {
     "slug": "official-keirinsai-2026",
@@ -1726,7 +1751,7 @@
     "alt": "資料写真：2024年11月24日、競輪祭の小倉競輪場。2026年大会の撮影ではありません。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "kokura",
       "official-guide",
@@ -1818,7 +1843,7 @@
     "alt": "編集部作成：2027年のワールドシリーズとルーキーシリーズの日程を表したカレンダー図。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "official-keirinsai-2026",
       "kokura",
@@ -1882,7 +1907,7 @@
     "alt": "編集部作成：小倉シロヤベーカリー杯の開催日と4階入口の開門時刻を示す案内図。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "kokura",
       "calendar-gift-2027",
@@ -1959,7 +1984,7 @@
     "alt": "編集部作成：カレンダー配布日28・29・30日と、各日15時・先着100人の案内図。",
     "status": "reviewed",
     "checkedAt": "2026-11-22",
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-04",
     "relatedSlugs": [
       "shiroya-2026",
       "kokura",

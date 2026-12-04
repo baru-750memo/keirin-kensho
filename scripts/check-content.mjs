@@ -106,3 +106,6 @@ assert.equal(3500*100,350000);
 for(const slug of ['spark-price-terms-audit','mega-dream-price-terms-audit']){const a=articles.find(a=>a.slug===slug);assert.equal(a.category,'check');assert(a.evidence.length>=2);assert(search(a.title.split('、')[0].split('の')[0]).some(hit=>hit.slug===slug));}
 
 for(const a of articles)if(a.titleParts)assert.equal(a.titleParts.join(''),a.title,'見出しの改行用区分はタイトル本文と一致する');
+
+const searchAnswers=JSON.parse(readFileSync("data/search-answers.json","utf8"));
+for(const article of articles){const answer=searchAnswers[article.slug];assert(answer?.length===2&&answer.every(x=>typeof x==="string"&&x.length>0),`Missing search answer: ${article.slug}`);assert.equal(article.summary,answer[1]);}

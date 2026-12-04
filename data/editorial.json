@@ -6,11 +6,12 @@
     "checkedAt": "2026-12-04",
     "slug": "grandslam-kaitaishinsho-rate-audit",
     "category": "media",
-    "title": "38勝89戦で47.2％？グランドスラム紹介記事の的中率が合わない",
+    "title": "競輪グランドスラムの紹介記事を検証。89戦38勝で47.2％は合わない",
     "titleParts": [
-      "38勝89戦で47.2％？",
-      "グランドスラム紹介記事の",
-      "的中率が合わない"
+      "競輪グランドスラムの",
+      "紹介記事を検証。",
+      "89戦38勝で47.2％は",
+      "合わない"
     ],
     "summary": "解体新書の現行表を再計算すると、総合は42.7％。月別にも3か所の不一致がある。情報料込みで整合する有料成績とは分けて検証した。",
     "image": "/images/site-audits/grandslam-monthly-dec04.png",
@@ -85,14 +86,14 @@
   {
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "slug": "strike-price-operator-audit",
     "category": "check",
-    "title": "競輪ストライクの実績は試算。チャリスタと運営表示も一致",
+    "title": "競輪ストライクの料金・規約を検証。チャリスタと運営表示も一致",
     "titleParts": [
       "競輪ストライクの",
-      "実績は試算。",
+      "料金・規約を検証。",
       "チャリスタと",
       "運営表示も一致"
     ],
@@ -233,16 +234,15 @@
   {
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "slug": "rio-price-terms-audit",
     "category": "check",
-    "title": "競輪リオは最大50万円相当。高額実績は利益の証拠にならない",
+    "title": "競輪リオの料金・保証を検証。最大50万円相当、実績は利益の証拠にならない",
     "titleParts": [
-      "競輪リオは",
-      "最大50万円相当。",
-      "高額実績は",
-      "利益の証拠にならない"
+      "競輪リオの料金・保証を検証。",
+      "最大50万円相当、",
+      "実績は利益の証拠にならない"
     ],
     "summary": "公式価格帯、170日・30日のポイント期限、上限金額で算出する実績を確認。高額表示だけでは、利用者の純利益も再現性も証明できない。",
     "image": "/images/site-audits/rio-operator.png",
@@ -341,19 +341,18 @@
   {
     "slug": "maison-price-terms-audit",
     "category": "check",
-    "title": "競輪メゾンの保証は現金ではない。返還ポイントは72時間、実績は上限額で算出",
+    "title": "競輪メゾンの料金・保証を検証。返還ポイントは72時間",
     "titleParts": [
-      "競輪メゾンの保証は",
-      "現金ではない。",
-      "返還ポイントは72時間、",
-      "実績は上限額で算出"
+      "競輪メゾンの",
+      "料金・保証を検証。",
+      "返還ポイントは72時間"
     ],
     "summary": "5,000〜100,000円相当の公開価格帯、ポイント3種の期限、上限金額で計算する実績。公式規約を読むと、高額表示と手元の利益は別だと分かる。",
     "image": "/images/site-audits/maison-operator.png",
     "alt": "競輪メゾンの特商法表示。販売会社欄は競輪メゾン運営事務局、販売責任者は坂口健斗と記載。2026年12月1日確認。",
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式公開ページ・料金表・規約の原文確認",
     "source": {
@@ -446,19 +445,18 @@
   {
     "slug": "charista-price-terms-audit",
     "category": "check",
-    "title": "チャリスタの高額実績は「試算」。購入証明にも利益の根拠にもならない",
+    "title": "チャリスタの料金・利用規約を検証。高額実績は試算",
     "titleParts": [
-      "チャリスタの高額実績は",
-      "「試算」。",
-      "購入証明にも",
-      "利益の根拠にもならない"
+      "チャリスタの",
+      "料金・利用規約を検証。",
+      "高額実績は試算"
     ],
     "summary": "公式規約は実績を試算と明記。0〜3,500ptの料金帯、購入後180日の期限、退会時のポイント失効まで原文画像で確認した。",
     "image": "/images/site-audits/charista-top.png",
     "alt": "チャリスタの公開トップ画面。2026年12月1日確認。",
     "status": "reviewed",
     "date": "2026-12-01",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-01",
     "sourceClass": "公式公開ページ・利用規約・販売条件の原文確認",
     "source": {
@@ -466,8 +464,8 @@
       "url": "https://chari-sta.com/"
     },
     "relatedSlugs": [
-      "spark-price-terms-audit",
-      "mega-dream-price-terms-audit",
+      "strike-price-operator-audit",
+      "paid-promoter-teams-and-contact",
       "return-and-profit"
     ],
     "sections": [
@@ -567,13 +565,13 @@
   {
     "slug": "spark-price-terms-audit",
     "category": "check",
-    "title": "競輪スパークの高額実績は「試算」。ポイント保証と返金も別だ",
+    "title": "競輪スパークの料金・保証を検証。高額実績は試算",
     "summary": "公式画面を確認。実績は購入した場合の試算、保証はポイント返還、価格帯は最大3,500pt。高額表示だけでは分からない費用と条件を整理する。",
     "image": "/images/site-audits/spark-results.jpg",
     "alt": "競輪スパークの公式実績欄。2026年11月17日・16日・15日の表示。",
     "status": "reviewed",
     "date": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-11-27",
     "sourceClass": "公式公開ページ・利用規約・販売条件の原文確認",
     "source": {
@@ -581,9 +579,9 @@
       "url": "https://keirin-spark.net/"
     },
     "relatedSlugs": [
-      "mega-dream-price-terms-audit",
-      "return-and-profit",
-      "clear-racer-kaitaishinsho-evidence-audit"
+      "strike-price-operator-audit",
+      "paid-promoter-teams-and-contact",
+      "return-and-profit"
     ],
     "sections": [
       {
@@ -687,22 +685,20 @@
     ],
     "titleParts": [
       "競輪スパークの",
-      "高額実績は",
-      "「試算」。",
-      "ポイント保証と",
-      "返金も別だ"
+      "料金・保証を検証。",
+      "高額実績は試算"
     ]
   },
   {
     "slug": "mega-dream-price-terms-audit",
     "category": "check",
-    "title": "競輪メガドリーム、購入ポイントは6か月以内。退会すれば残りも失効",
+    "title": "競輪メガドリームの料金・退会条件。購入ポイントは6か月以内",
     "summary": "公式の料金・規約を確認。1pt＝100円、車券代の目安は別途1万〜2万円。期限・換金不可・退会時の失効を画面で確かめる。",
     "image": "/images/site-audits/mega-prices.jpg",
     "alt": "競輪メガドリームの販売条件。ポイント単価・期限・返金方針。",
     "status": "reviewed",
     "date": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "checkedAt": "2026-11-27",
     "sourceClass": "公式公開ページ・利用規約・販売条件の原文確認",
     "source": {
@@ -805,19 +801,24 @@
         "label": "メガドリーム 公開FAQ",
         "url": "https://www.mega-dream.net/index.html"
       }
+    ],
+    "titleParts": [
+      "競輪メガドリームの",
+      "料金・退会条件。",
+      "購入ポイントは6か月以内"
     ]
   },
   {
     "slug": "trillion-kaitaishinsho-rate-audit",
     "category": "media",
-    "title": "4勝2敗で的中率100％？トリリオン紹介記事の数字は信用できない",
+    "title": "トリリオン競輪の紹介記事を検証。4勝2敗で的中率100％？",
     "summary": "競輪予想サイト解体新書の現行記事を再計算。6月・8月・総合欄で戦績と的中率が一致しません。優良評価の前提となる集計の問題を、原文画面で確認します。",
     "image": "/images/kaitaishinsho/trillion-monthly.jpg",
     "alt": "競輪予想サイト解体新書のトリリオン月別表。4勝2敗と100％、6勝4敗と70％を併記。2026年11月27日取得。",
     "status": "reviewed",
     "date": "2026-11-27",
     "checkedAt": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "sourceClass": "紹介メディアの原文表示・編集部による算術検証",
     "source": {
       "label": "競輪予想サイト解体新書：トリリオン競輪の紹介記事",
@@ -890,19 +891,24 @@
         "rightsBasis": "検証対象の記事画面を批評の根拠として必要な範囲で引用。出典は競輪予想サイト解体新書。数値の加工なし。",
         "annotated": false
       }
+    ],
+    "titleParts": [
+      "トリリオン競輪の",
+      "紹介記事を検証。",
+      "4勝2敗で的中率100％？"
     ]
   },
   {
     "slug": "clear-racer-kaitaishinsho-evidence-audit",
     "category": "media",
-    "title": "クリアレーサー「5戦4勝」で高額プランを推せるのか。紹介記事の根拠を点検",
+    "title": "クリアレーサーの紹介実績を検証。5戦4勝で高額プランを推せるのか",
     "summary": "旧記事で見つけた表記の食い違いは現行版では確認できず、指摘を取り下げました。一方、有料検証5回から高額プランを推奨する論拠は十分なのか。費用・不的中・検証期間を画像で確認します。",
     "image": "/images/kaitaishinsho/clear-summary.jpg",
     "alt": "競輪予想サイト解体新書のクリアレーサー記事。有料5戦4勝1敗の集計とゴールドクリアへの評価。2026年11月27日取得。",
     "status": "reviewed",
     "date": "2026-11-27",
     "checkedAt": "2026-11-27",
-    "updatedAt": "2026-11-27",
+    "updatedAt": "2026-12-04",
     "sourceClass": "紹介メディアの現行原文照合・費用と検証範囲の批評",
     "source": {
       "label": "競輪予想サイト解体新書：クリアレーサー紹介記事",
@@ -997,6 +1003,12 @@
         "rightsBasis": "検証対象の記事画面を批評の根拠として必要な範囲で引用。出典は競輪予想サイト解体新書。数値の加工なし。",
         "annotated": false
       }
+    ],
+    "titleParts": [
+      "クリアレーサーの",
+      "紹介実績を検証。",
+      "5戦4勝で高額プランを",
+      "推せるのか"
     ]
   },
   {
@@ -1009,7 +1021,7 @@
     "status": "reviewed",
     "checkedAt": "2026-11-25",
     "date": "2026-11-25",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-04",
     "source": {
       "label": "みんちゃり運営情報",
       "url": "https://minchari.com/about/"
@@ -1251,7 +1263,7 @@
     "status": "reviewed",
     "checkedAt": "2026-11-26",
     "date": "2026-11-25",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-04",
     "source": {
       "label": "インサイト：リオ紹介記事",
       "url": "https://krac.org/keirinrio/"
@@ -1448,7 +1460,7 @@
     "status": "reviewed",
     "checkedAt": "2026-11-26",
     "date": "2026-11-25",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-04",
     "source": {
       "label": "検証対象の公開記事",
       "url": "https://keirin-voyage.com/keirin-influencer/genkaikaigoshi/"
@@ -1557,7 +1569,7 @@
     "status": "reviewed",
     "checkedAt": "2026-11-25",
     "date": "2026-11-25",
-    "updatedAt": "2026-11-25",
+    "updatedAt": "2026-12-04",
     "source": {
       "label": "検証対象の公開記事",
       "url": "https://bicycle-select.jp/keirin/bicycle-race-ranking/"
@@ -1651,7 +1663,7 @@
     "status": "reviewed",
     "checkedAt": "2026-11-26",
     "date": "2026-11-23",
-    "updatedAt": "2026-11-26",
+    "updatedAt": "2026-12-04",
     "source": {
       "label": "競輪の案内係：リオ紹介記事",
       "url": "https://kikonai-kankou.net/excellent-site-ranking/keirin-rio/"
@@ -1880,7 +1892,7 @@
     "status": "reviewed",
     "checkedAt": "2026-11-23",
     "date": "2026-11-23",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "source": {
       "label": "競輪マンション：共同運営の説明",
       "url": "https://bluesdoodles.com/site-details-keirin-mansion/"
@@ -2101,7 +2113,7 @@
   {
     "slug": "kokura",
     "category": "guide",
-    "title": "小倉競輪場。400mバンクと公式案内の見方",
+    "title": "小倉競輪場のバンク・施設・アクセス。公式案内の見方",
     "summary": "バンクの構造、場内、アクセス。観戦前に確認する公式ページを整理。",
     "image": "/images/journal/festival-2024.jpg",
     "alt": "資料写真：2024年11月24日、競輪祭の小倉競輪場。2026年大会の撮影ではありません。",
@@ -2147,12 +2159,18 @@
       "source": "https://commons.wikimedia.org/wiki/File:66th_Asahi_Shimbun_Cup_KEIRIN_Festival.jpg",
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
-    }
+    },
+    "titleParts": [
+      "小倉競輪場の",
+      "バンク・施設・アクセス。",
+      "公式案内の見方"
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "kokura-history",
     "category": "guide",
-    "title": "競輪は小倉から。1948年の始まりをたどる",
+    "title": "競輪の発祥地は小倉。1948年の始まりをたどる",
     "summary": "競輪場の公式年表から、国体の競技場と競輪の始まりを読む。",
     "image": "/images/journal/festival-2024.jpg",
     "alt": "資料写真：2024年11月24日の小倉競輪場（Umako撮影）。競輪創設当時の写真ではありません。",
@@ -2189,12 +2207,17 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
-    "sources": []
+    "sources": [],
+    "titleParts": [
+      "競輪の発祥地は小倉。",
+      "1948年の始まりをたどる"
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "review-method",
     "category": "media",
-    "title": "紹介者の「おすすめ」は、何を根拠にしているか",
+    "title": "競輪予想サイトのおすすめを検証する方法。実績・費用・紹介関係の見方",
     "summary": "推薦文、対象プラン、費用と全参加記録を同じ範囲で照合する。",
     "image": "/images/hero-ticket-hall.jpg",
     "alt": "資料写真：京都向日町競輪場の車券売場（2010年1月3日）。紹介者や予想サイトの実績を示す写真ではありません。",
@@ -2233,12 +2256,18 @@
       "license": "CC BY 3.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
     },
-    "sources": []
+    "sources": [],
+    "titleParts": [
+      "競輪予想サイトの",
+      "おすすめを検証する方法。",
+      "実績・費用・紹介関係の見方"
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "ticket-screen",
     "category": "column",
-    "title": "買い目と合計はどこを見る？ 公式の操作図で確認",
+    "title": "競輪の車番・点数・枚数とは？投票画面の読み方",
     "summary": "Kドリームスの公式マニュアルを使い、入力と合計確認の場所を読む。",
     "image": "/images/data-art.svg",
     "alt": "操作図の読み方を案内する制作イラスト。実画面は記事本文に掲載。",
@@ -2300,7 +2329,12 @@
         "rightsBasis": "合計確認箇所を説明するための引用。図中の数値は変更しない。",
         "annotated": false
       }
-    ]
+    ],
+    "titleParts": [
+      "競輪の車番・点数・枚数とは？",
+      "投票画面の読み方"
+    ],
+    "updatedAt": "2026-12-04"
   },
   {
     "slug": "paid-prediction-promoter-connections",
@@ -2312,7 +2346,7 @@
     "status": "reviewed",
     "checkedAt": "2026-11-22",
     "date": "2026-11-23",
-    "updatedAt": "2026-12-01",
+    "updatedAt": "2026-12-04",
     "source": {
       "label": "チャーリー名義の予想サイト紹介ページ",
       "url": "https://keirinkyotei.hp.peraichi.com/"
