@@ -692,7 +692,7 @@
   {
     "slug": "mega-dream-price-terms-audit",
     "category": "check",
-    "title": "競輪メガドリームの料金・退会条件。購入ポイントは6か月以内",
+    "title": "競輪メガドリームの料金・利用規約を検証。購入ポイントは6か月以内",
     "summary": "公式の料金・規約を確認。1pt＝100円、車券代の目安は別途1万〜2万円。期限・換金不可・退会時の失効を画面で確かめる。",
     "image": "/images/site-audits/mega-prices.jpg",
     "alt": "競輪メガドリームの販売条件。ポイント単価・期限・返金方針。",
@@ -706,9 +706,9 @@
       "url": "https://www.mega-dream.net/common/tokusho.html"
     },
     "relatedSlugs": [
-      "spark-price-terms-audit",
+      "plan-cost",
       "return-and-profit",
-      "review-method"
+      "spark-price-terms-audit"
     ],
     "sections": [
       {
@@ -804,7 +804,7 @@
     ],
     "titleParts": [
       "競輪メガドリームの",
-      "料金・退会条件。",
+      "料金・利用規約を検証。",
       "購入ポイントは6か月以内"
     ]
   },
