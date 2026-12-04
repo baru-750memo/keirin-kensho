@@ -104,3 +104,9 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - site-audits/grandslam-monthly-dec04.png：https://www.centresource.com/keirin-grandslam/ の月別戦績を開いて表の表示領域を撮影。原文と原画像を目視確認。数値の改変なし、表内スクロールで8月行は画像外。取得日12月4日、ユーザー許諾取得済み申告に基づく。
 - journal/beppu-stage-20261204.jpg：https://beppu-keirin.net/graderace76/img/events/ev_stage.jpg 。公式のステージ告知。12月4日取得・目視、日付・人物名・発売中レース番号を照合。
 - journal/beppu-main-20261204.jpg：https://beppu-keirin.net/graderace76/img/bg/kv_photo-1500.jpg 。2026年公式宣伝用合成ビジュアル。歴史当時や開催当日の写真ではない。12月4日取得・目視。別府2点はユーザー許諾取得済み申告に基づく。
+
+## 2026-12-04 追加公開分
+- site-audits/gokuraku-*：公式規約と特商法表示をブラウザで12月4日撮影・目視確認。
+- journal/sasebo-race-calendar-2026.jpg：https://www.sasebokeirin.jp/wp/wp-content/uploads/2026/09/race_2026_10-11-12_01-1-1000x570.jpg 公式開催カレンダー。
+- journal/sasebo-facility-2026.png：https://www.sasebokeirin.jp/wp/wp-content/uploads/2026/07/ae8f97dc-68d0-460a-ac9e-bd135d7c184a.png 公式施設案内図。
+- いずれも12月4日取得、ユーザーの許諾取得済み申告に基づく。

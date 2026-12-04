@@ -113,5 +113,14 @@
     "articles": [
       "grandslam-kaitaishinsho-rate-audit"
     ]
+  },
+  {
+    "slug": "gokuraku",
+    "name": "競輪ゴクラク",
+    "scope": "公開規約・料金・退会条件",
+    "summary": "購入ポイント170日と60日未利用時の自動退会処理条件を確認。",
+    "articles": [
+      "gokuraku-price-terms-audit"
+    ]
   }
 ]

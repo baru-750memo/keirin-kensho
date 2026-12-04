@@ -4,6 +4,120 @@
     "date": "2026-12-04",
     "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-04",
+    "slug": "gokuraku-price-terms-audit",
+    "category": "check",
+    "title": "競輪ゴクラクの料金・退会条件を検証。購入ポイント170日でも60日未利用で退会処理可能",
+    "titleParts": [
+      "競輪ゴクラクの料金・退会条件を検証。",
+      "購入ポイント170日でも",
+      "60日未利用で退会処理可能"
+    ],
+    "summary": "競輪ゴクラクの購入ポイントは170日有効とされる一方、60日間利用がない場合は残ポイントの有無にかかわらず自動退会処理が可能。公開規約の条件を画像で確認した。",
+    "image": "/images/site-audits/gokuraku-terms-20261204.png",
+    "alt": "競輪ゴクラク公式利用規約第6条の退会・ポイント失効条件",
+    "sourceClass": "公式利用規約と特商法表示",
+    "source": {
+      "label": "競輪ゴクラク 利用規約",
+      "url": "https://k-gokuraku.com/rule-gokuraku"
+    },
+    "sources": [
+      {
+        "label": "競輪ゴクラク 特定商取引法に基づく表記",
+        "url": "https://k-gokuraku.com/outline-gokuraku"
+      }
+    ],
+    "relatedSlugs": [
+      "mega-dream-price-terms-audit",
+      "rio-price-terms-audit",
+      "plan-cost"
+    ],
+    "sections": [
+      {
+        "heading": "170日と60日を混同してはいけない",
+        "text": "公式規約第6条では購入ポイントの有効期間を170日と定める一方、60日間利用がない場合はポイント残高にかかわらず自動退会処理できるとしている。退会時には残ポイントが失効する。つまり、170日間残高を使えると一律に理解するのは危険だ。購入前に利用停止期間と退会条件を確認すべきである。ただし、60日経過時に必ず退会になるという規定ではなく、編集部は実際の退会処理を試していない。"
+      },
+      {
+        "heading": "1ポイント100円。個別プランの価格は未確認",
+        "text": "第13条には1ポイント100円、購入ポイント170日などの記載がある。有料キャンペーンはポイント以外の直接購入方式もあり、価格が異なる場合がある。確認した規約と特商法表示では、個別プランの全価格までは確認できなかった。",
+        "table": {
+          "headers": [
+            "確認項目",
+            "公開条件"
+          ],
+          "rows": [
+            [
+              "単価",
+              "1pt＝100円"
+            ],
+            [
+              "購入ポイント",
+              "170日"
+            ],
+            [
+              "無料ポイント",
+              "30日（例外あり）"
+            ],
+            [
+              "未利用期間",
+              "60日で自動退会処理可能"
+            ],
+            [
+              "退会",
+              "処理まで最大14日、残ポイント失効"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "返金・保証と外貨決済の注意点",
+        "text": "規約はポイントの現金への交換や購入後の返金を認めない方針を示す。保証がある場合もポイントによる対応と現金返金は区別が必要だ。特商法表示には一部カード決済で米ドル建てとなり為替により金額が変動する場合がある旨も記載されている。円建ての表示価格だけで支払いが確定すると決めつけられない。"
+      },
+      {
+        "heading": "運営者表記と実績の確認範囲",
+        "text": "公開表示の運営者は競輪ゴクラク運営事務局、責任者は高橋俊一郎。これはサイト上の表記であり法人登記や第三者との関係を確認したものではない。規約・特商法表示だけでは全参加記録や利用者の純利益を確認できない。実際の購入・登録・退会は行っておらず、不正や違法性の認定をするものではない。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "gokuraku-terms",
+        "afterHeading": "170日と60日を混同してはいけない",
+        "sourcePageUrl": "https://k-gokuraku.com/rule-gokuraku",
+        "capturedAt": "2026-12-04",
+        "publicFile": "/images/site-audits/gokuraku-terms-20261204.png",
+        "alt": "第6条の60日未利用・残ポイント失効条件",
+        "caption": "第6条の60日未利用・残ポイント失効条件",
+        "rightsBasis": "ユーザーの使用許諾取得済みの申告に基づく公式画面の検証。12月4日撮影、表示文言の改変なし。",
+        "annotated": false
+      },
+      {
+        "id": "gokuraku-price",
+        "afterHeading": "1ポイント100円。個別プランの価格は未確認",
+        "sourcePageUrl": "https://k-gokuraku.com/rule-gokuraku",
+        "capturedAt": "2026-12-04",
+        "publicFile": "/images/site-audits/gokuraku-price-20261204.png",
+        "alt": "第13条の単価と購入ポイント期限",
+        "caption": "第13条の単価と購入ポイント期限",
+        "rightsBasis": "ユーザーの使用許諾取得済みの申告に基づく公式画面の検証。12月4日撮影、表示文言の改変なし。",
+        "annotated": false
+      },
+      {
+        "id": "gokuraku-outline",
+        "afterHeading": "返金・保証と外貨決済の注意点",
+        "sourcePageUrl": "https://k-gokuraku.com/outline-gokuraku",
+        "capturedAt": "2026-12-04",
+        "publicFile": "/images/site-audits/gokuraku-outline-20261204.png",
+        "alt": "特商法表示の運営・決済・返金条件",
+        "caption": "特商法表示の運営・決済・返金条件",
+        "rightsBasis": "ユーザーの使用許諾取得済みの申告に基づく公式画面の検証。12月4日撮影、表示文言の改変なし。",
+        "annotated": false
+      }
+    ]
+  },
+  {
+    "status": "reviewed",
+    "date": "2026-12-04",
+    "updatedAt": "2026-12-04",
+    "checkedAt": "2026-12-04",
     "slug": "grandslam-kaitaishinsho-rate-audit",
     "category": "media",
     "title": "競輪グランドスラムの紹介記事を検証。89戦38勝で47.2％は合わない",
