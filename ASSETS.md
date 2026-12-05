@@ -110,3 +110,9 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - journal/sasebo-race-calendar-2026.jpg：https://www.sasebokeirin.jp/wp/wp-content/uploads/2026/09/race_2026_10-11-12_01-1-1000x570.jpg 公式開催カレンダー。
 - journal/sasebo-facility-2026.png：https://www.sasebokeirin.jp/wp/wp-content/uploads/2026/07/ae8f97dc-68d0-460a-ac9e-bd135d7c184a.png 公式施設案内図。
 - いずれも12月4日取得、ユーザーの許諾取得済み申告に基づく。
+
+## 2026-12-05公開分
+- site-audits/monogatari-*：https://keirin-monogatari.com/、https://keirin-monogatari.com/rule-keirinstory、https://keirin-monogatari.com/outline-keirinstory の公開画面を12月5日撮影、目視照合。
+- journal/kawasaki-roster-20261205.png：https://ctc.gr.jp/schedule/detail.php?id=3420261219 の12月5日8時50分更新の公式出場予定表。
+- journal/official-uniform-20261205.png、official-uniform-colors-20261205.png、official-racer-pants-20261205.png：公式ガイド pict_cyclists_01.png、03.png、05.png（https://www.keirin.jp/pc/static/beginner/src/img/abcs/）取得・目視。公式資料で当日の写真ではない。
+- 全画像はユーザーによる使用許諾取得済み申告に基づく。

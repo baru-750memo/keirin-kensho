@@ -1,6 +1,129 @@
 [
   {
     "status": "reviewed",
+    "date": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "slug": "monogatari-price-results-audit",
+    "category": "check",
+    "title": "ケイリン物語の払戻395,280円は利益ではない。料金と退会条件も検証",
+    "titleParts": [
+      "ケイリン物語の払戻395,280円は",
+      "利益ではない。",
+      "料金と退会条件も検証"
+    ],
+    "summary": "12月4日の別府10R→12Rの掲載例は1点2,000円、払戻395,280円。全買い目・情報料・不的中を含む収支は公開例だけでは計算できない。規約の購入170日・60日未利用時の退会条件も確認した。",
+    "image": "/images/site-audits/monogatari-results-20261205.png",
+    "alt": "ケイリン物語の12月4日別府10R→12Rの的中例、1点2,000円・払戻395,280円",
+    "sourceClass": "公式公開実績と利用規約・特商法表示",
+    "source": {
+      "label": "ケイリン物語 公開トップ",
+      "url": "https://keirin-monogatari.com/"
+    },
+    "sources": [
+      {
+        "label": "ケイリン物語 利用規約",
+        "url": "https://keirin-monogatari.com/rule-keirinstory"
+      },
+      {
+        "label": "ケイリン物語 特商法表示",
+        "url": "https://keirin-monogatari.com/outline-keirinstory"
+      },
+      {
+        "label": "競輪ゴクラク 利用規約（比較）",
+        "url": "https://k-gokuraku.com/rule-gokuraku"
+      }
+    ],
+    "relatedSlugs": [
+      "gokuraku-price-terms-audit",
+      "rio-price-terms-audit",
+      "return-and-profit",
+      "plan-cost"
+    ],
+    "sections": [
+      {
+        "heading": "395,280円は払戻額。収支として評価できない",
+        "text": "12月5日に公式トップで確認した12月4日の例では、別府10Rから12Rへの的中例に1点2,000円と395,280円の払戻を示している。掲載額を純利益として扱うべきではない。1点あたり金額は全投票額ではなく、初回・後続レースの総投票額、情報料や同期間の不的中分がこのカードには示されていない。掲載例は実際に利用者が購入して利益を得た証明でもない。"
+      },
+      {
+        "heading": "数字を検証するには何が足りないか",
+        "text": "表示が明確に「払戻額」となっている点は区別する。編集部は買い目、点数、実投票証明を取得しておらず、実績の捏造や金額の誤りを確認したわけではない。純利益を比較するには、全投票額と情報費用を全払戻から差し引いた履歴が必要だ。",
+        "table": {
+          "headers": [
+            "項目",
+            "本例の公開情報"
+          ],
+          "rows": [
+            [
+              "開催日",
+              "2026年12月4日"
+            ],
+            [
+              "対象",
+              "別府10R→12R"
+            ],
+            [
+              "投資金の表示",
+              "1点2,000円"
+            ],
+            [
+              "払戻額",
+              "395,280円"
+            ],
+            [
+              "全点数・情報料・全成績",
+              "このカードだけでは未確認"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "購入ポイントは170日、未利用60日で退会処理可能",
+        "text": "利用規約第6条は購入ポイント170日、無料ポイント30日（期間限定等は例外）とする。別項では60日利用がない場合、残ポイントの有無にかかわらず自動退会処理が可能と定め、退会時に残ポイントが失効する。170日の表示だけで安心できない。処理は最大14日とされ、現金返金・換金とは区別が必要だ。"
+      },
+      {
+        "heading": "料金と運営表記。ゴクラクとの規約共通点",
+        "text": "第13条で1pt＝100円と確認したが、会員向け個別商品価格は未確認。特商法表示はケイリン物語運営事務局、小早川人志を示し、一部カードは米ドル建てで為替により請求額が変動する場合がある。ゴクラクの12月4日確認規約にも購入170日、未利用60日、残ポイント失効という共通条件があった。ただし運営者表記は異なる。共通の条文があることだけで同一法人・代理店や共同運営とは判断できず、関係を確認できる公表資料は今回得られていない。登録・購入・退会の実操作は実施していない。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "monogatari-results",
+        "afterHeading": "395,280円は払戻額。収支として評価できない",
+        "sourcePageUrl": "https://keirin-monogatari.com/",
+        "capturedAt": "2026-12-05",
+        "publicFile": "/images/site-audits/monogatari-results-20261205.png",
+        "alt": "12月4日別府10R→12Rの払戻表示",
+        "caption": "12月4日別府10R→12Rの払戻表示",
+        "rightsBasis": "ユーザーの使用許諾取得済みの申告に基づく公開画面の検証。12月5日撮影・目視確認。表示の改変なし。",
+        "annotated": false
+      },
+      {
+        "id": "monogatari-rule",
+        "afterHeading": "購入ポイントは170日、未利用60日で退会処理可能",
+        "sourcePageUrl": "https://keirin-monogatari.com/rule-keirinstory",
+        "capturedAt": "2026-12-05",
+        "publicFile": "/images/site-audits/monogatari-rule-20261205.png",
+        "alt": "第6条の未利用60日、購入170日、退会時の失効条件",
+        "caption": "第6条の未利用60日、購入170日、退会時の失効条件",
+        "rightsBasis": "ユーザーの使用許諾取得済みの申告に基づく公開画面の検証。12月5日撮影・目視確認。表示の改変なし。",
+        "annotated": false
+      },
+      {
+        "id": "monogatari-outline",
+        "afterHeading": "料金と運営表記。ゴクラクとの規約共通点",
+        "sourcePageUrl": "https://keirin-monogatari.com/outline-keirinstory",
+        "capturedAt": "2026-12-05",
+        "publicFile": "/images/site-audits/monogatari-outline-20261205.png",
+        "alt": "特商法表示の販売者、責任者とカード決済条件",
+        "caption": "特商法表示の販売者、責任者とカード決済条件",
+        "rightsBasis": "ユーザーの使用許諾取得済みの申告に基づく公開画面の検証。12月5日撮影・目視確認。表示の改変なし。",
+        "annotated": false
+      }
+    ]
+  },
+  {
+    "status": "reviewed",
     "date": "2026-12-04",
     "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-04",

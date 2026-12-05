@@ -1,6 +1,194 @@
 [
   {
     "status": "reviewed",
+    "date": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "slug": "kawasaki-ouka-roster-december-2026",
+    "category": "news",
+    "title": "川崎記念2026の出場予定選手が12月5日更新。郡司浩平らの名前も",
+    "titleParts": [
+      "川崎記念2026の",
+      "出場予定選手が12月5日更新。",
+      "郡司浩平らの名前も"
+    ],
+    "summary": "12月19〜22日開催予定の川崎GIII桜花賞・海老澤清杯。12月5日8時50分更新の公式CTC出場予定表には郡司浩平、寺崎浩平、阿部拓真、坂井洋らが掲載されている。",
+    "image": "/images/journal/kawasaki-roster-20261205.png",
+    "alt": "公式CTCの川崎桜花賞・海老澤清杯出場予定選手表、12月5日8時50分更新",
+    "eventDate": "2026-12-19",
+    "sourceClass": "12月5日更新の公式出場予定表",
+    "source": {
+      "label": "競輪公式投票CTC 桜花賞・海老澤清杯",
+      "url": "https://ctc.gr.jp/schedule/detail.php?id=3420261219"
+    },
+    "sources": [
+      {
+        "label": "KEIRIN.JP グレードレース日程",
+        "url": "https://keirin.jp/pc/graderaceschedule?scyy=2026"
+      }
+    ],
+    "relatedSlugs": [
+      "rainbow-cup-december-2026",
+      "sasebo-anniversary-2026-december",
+      "2027-calendar"
+    ],
+    "sections": [
+      {
+        "heading": "川崎GIIIは12月19日から22日のナイター",
+        "text": "公式CTCの開催詳細に掲載された4日間の予定を12月5日に確認。出場予定選手表の更新日時は同日8時50分。今回の確認は開催前の出場予定情報であり、確定した出走表ではない。"
+      },
+      {
+        "heading": "地元神奈川の郡司浩平らが掲載",
+        "text": "予定表から一部の選手名と級班・登録府県を整理した。級班はこの資料の表示を転記したもので、将来の変更や当日の出走を保証するものではない。",
+        "table": {
+          "headers": [
+            "選手",
+            "級班",
+            "登録府県"
+          ],
+          "rows": [
+            [
+              "郡司浩平",
+              "SS",
+              "神奈川"
+            ],
+            [
+              "寺崎浩平",
+              "SS",
+              "福井"
+            ],
+            [
+              "阿部拓真",
+              "SS",
+              "宮城"
+            ],
+            [
+              "坂井洋",
+              "S1",
+              "栃木"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "同じ開催にレインボーカップの案内も",
+        "text": "公式ページには記念競輪の出場予定表とは別にレインボーカップA級ファイナルの欄がある。記念競輪の級班と異なる競走を同じ選手一覧として混同しないようにしたい。"
+      },
+      {
+        "heading": "確定番組は開催直前に確認",
+        "text": "選手の欠場や追加などで予定表が変わる場合がある。掲載画像はCTCの12月5日更新画面で、川崎記念の競走結果や当日のレース写真ではない。直前の確定出走表は公式情報で確認したい。"
+      }
+    ]
+  },
+  {
+    "status": "reviewed",
+    "date": "2026-12-05",
+    "updatedAt": "2026-12-05",
+    "checkedAt": "2026-12-05",
+    "slug": "uniform-number-class-guide",
+    "category": "column",
+    "title": "競輪のユニフォームの色は何を表す？車番と級班を見分ける",
+    "titleParts": [
+      "競輪のユニフォームの色は",
+      "何を表す？",
+      "車番と級班を見分ける"
+    ],
+    "summary": "競輪では上着・ヘルメットの色で車番を、レーサーパンツのデザインで級班を識別できる。公式ガイドの写真と色分け図で、レース観戦時の見方を整理する。",
+    "image": "/images/journal/official-uniform-20261205.png",
+    "alt": "KEIRIN.JP公式ガイド掲載の黄色5番車の選手写真",
+    "sourceClass": "公式競輪初心者ガイド",
+    "source": {
+      "label": "KEIRIN.JP 競輪選手とは",
+      "url": "https://www.keirin.jp/pc/static/beginner/abcs/cyclists.html"
+    },
+    "sources": [
+      {
+        "label": "KEIRIN.JP 選手に関するよくある質問",
+        "url": "https://keirin.jp/pc/dfw/portal/guest/guide/question/senshu.html"
+      },
+      {
+        "label": "KEIRINなび ユニフォームの色分け",
+        "url": "https://keirin.jp/pc/dfw/portal/guest/campaign/navi/2021/original.pdf#page=4"
+      }
+    ],
+    "relatedSlugs": [
+      "racecard-reading-guide",
+      "race-tactics-watching-guide",
+      "line-watching-guide"
+    ],
+    "sections": [
+      {
+        "heading": "上着とヘルメットは選手の車番の目印",
+        "text": "公式ガイドは車番によってユニフォームとヘルメットを色分けしていると説明する。冒頭の写真には黄色の5番車が写っている。実況で車番が呼ばれたとき、映像の色と出走表の番号を照合すると位置が追いやすい。"
+      },
+      {
+        "heading": "9車立ての色を覚える",
+        "text": "公式の競輪なびの色分けを車番順に整理した。7車立てでは通常1〜7の色を使う。欠場等がある場合には現れる車番が連続しないこともあるため、出走表との照合が大切だ。",
+        "table": {
+          "headers": [
+            "車番",
+            "色"
+          ],
+          "rows": [
+            [
+              "1",
+              "白"
+            ],
+            [
+              "2",
+              "黒"
+            ],
+            [
+              "3",
+              "赤"
+            ],
+            [
+              "4",
+              "青"
+            ],
+            [
+              "5",
+              "黄"
+            ],
+            [
+              "6",
+              "緑"
+            ],
+            [
+              "7",
+              "橙"
+            ],
+            [
+              "8",
+              "桃"
+            ],
+            [
+              "9",
+              "紫"
+            ]
+          ]
+        },
+        "illustration": {
+          "image": "/images/journal/official-uniform-colors-20261205.png",
+          "alt": "公式競輪ガイドの9色のユニフォーム図"
+        }
+      },
+      {
+        "heading": "パンツの色は車番ではなく級班の目印",
+        "text": "公式ガイドでは、レーサーパンツも級班によってデザインが異なる。赤地に黒いラインがS級S班、黒地に赤いラインがS級1・2班、黒地に緑のラインがA級の目印として掲載されている。ユニフォームの色と級班を混同しないようにしたい。",
+        "illustration": {
+          "image": "/images/journal/official-racer-pants-20261205.png",
+          "alt": "公式ガイドのS級S班、S級1・2班、A級のレーサーパンツ比較図"
+        }
+      },
+      {
+        "heading": "レース映像と出走表をセットで見る",
+        "text": "色は走っている選手の識別を助ける情報であり、その選手の着順や勝利を予測できる印ではない。競走中は位置取りが変わるため、車番・選手名・級班を出走表で確認してから映像を追うと観戦しやすい。写真と図は公式ガイド掲載資料で、特定開催の当日写真ではない。"
+      }
+    ]
+  },
+  {
+    "status": "reviewed",
     "date": "2026-12-04",
     "updatedAt": "2026-12-04",
     "checkedAt": "2026-12-04",
