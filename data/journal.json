@@ -1,5 +1,78 @@
 [
   {
+    "slug": "beppu-2026-abe-eito-champion",
+    "category": "news",
+    "status": "reviewed",
+    "date": "2026-12-07",
+    "updatedAt": "2026-12-07",
+    "checkedAt": "2026-12-07",
+    "announcementDate": "2026-12-06",
+    "eventDate": "2026-12-06",
+    "title": "阿部英斗が別府記念GIII初優勝。雨の決勝で寺崎浩平らを破る",
+    "titleParts": [
+      "阿部英斗が別府記念GIII初優勝。",
+      "雨の決勝で寺崎浩平らを破る"
+    ],
+    "summary": "12月6日の別府記念オランダ王国友好杯は、福岡の阿部英斗がGIII初優勝。寺崎浩平が2着、森田優弥が3着。公式レポートから決勝の展開を紹介する。",
+    "image": "/images/journal/beppu-abe-20261206.jpg",
+    "alt": "別府記念優勝後、賞金ボードを掲げる阿部英斗選手。KEIRIN.JP公式レポート掲載写真",
+    "sourceClass": "公式最終日レポート・週間優勝者一覧",
+    "source": {
+      "label": "KEIRIN.JP 別府記念最終日レポート（12月6日配信）",
+      "url": "https://keirin.jp/pc/dfw/portal/guest/report/GIII/86beppu/2026/report_4.html"
+    },
+    "sources": [
+      {
+        "label": "KEIRIN.JP 週間優勝者一覧",
+        "url": "https://www.keirin.jp/pc/weeklywinnerlist"
+      }
+    ],
+    "relatedSlugs": [
+      "beppu-dutch-cup-history",
+      "beppu-december-weekend-events-2026",
+      "young-grand-prix-2026-roster",
+      "sasebo-anniversary-2026-december"
+    ],
+    "sections": [
+      {
+        "heading": "12月6日、記念初決勝で初優勝",
+        "text": "別府競輪の開設76周年記念オランダ王国友好杯は12月6日に最終日を迎えた。公式レポートでは、雨の決勝で単騎の阿部英斗が直線で抜け出し、初めてのGIII優勝を飾った。"
+      },
+      {
+        "heading": "優勝は阿部英斗、2着に寺崎浩平",
+        "text": "公式最終日レポートの上位3人は次のとおり。阿部英斗は福岡、125期。決勝の九州勢は阿部英斗のみだった。",
+        "table": {
+          "headers": [
+            "着順",
+            "選手"
+          ],
+          "rows": [
+            [
+              "1着",
+              "阿部英斗"
+            ],
+            [
+              "2着",
+              "寺崎浩平"
+            ],
+            [
+              "3着",
+              "森田優弥"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "最後方から位置を上げ、直線で抜け出す",
+        "text": "公式によると、阿部英斗は周回中は最後方。打鐘時点で6番手となり、最終ホーム手前で5番手に上がった。先行する森田を追って、最後の直線で首位に立った。寺崎の追撃を退けた。これは終了した競走の経過であり、今後の着順予測ではない。"
+      },
+      {
+        "heading": "次は年末のヤンググランプリへ",
+        "text": "公式レポートでは阿部英斗が年末のヤンググランプリを控えることにも触れている。今後の出場予定と確定番組は別途公式情報で確認したい。冒頭写真は12月6日配信の公式優勝写真。"
+      }
+    ]
+  },
+  {
     "status": "reviewed",
     "date": "2026-12-05",
     "updatedAt": "2026-12-05",

@@ -116,3 +116,5 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - journal/kawasaki-roster-20261205.png：https://ctc.gr.jp/schedule/detail.php?id=3420261219 の12月5日8時50分更新の公式出場予定表。
 - journal/official-uniform-20261205.png、official-uniform-colors-20261205.png、official-racer-pants-20261205.png：公式ガイド pict_cyclists_01.png、03.png、05.png（https://www.keirin.jp/pc/static/beginner/src/img/abcs/）取得・目視。公式資料で当日の写真ではない。
 - 全画像はユーザーによる使用許諾取得済み申告に基づく。
+
+- 2026-12-07: journal/beppu-abe-20261206.jpg — https://keirin.jp/pc/dfw/portal/guest/report/GIII/86beppu/2026/report_4.html の公式掲載写真 images/20261206_12R_1.jpg。12/7取得、阿部英斗選手の表彰時の写真を目視。ユーザーの許諾取得済み申告に基づく。
