@@ -31,3 +31,7 @@ body:has(.home-page) .preview-strip{display:none}body:has(.home-page) .site-head
 
 .editorial-home-copy{font-family:var(--sans,system-ui),sans-serif}
 .editorial-home-copy .ed-button{background:linear-gradient(#138567,#065440);border-color:#13785d}.editorial-home-copy .ed-logo[src*="shiva"]{background:#102b25;border-radius:8px;padding:8px}
+
+.review-opening{margin:12px 0 28px!important}.review-opening-answer{border:2px solid #bd183a;background:#fff7f8;padding:16px;font-size:19px;line-height:1.75;color:#172c3b}.review-opening-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:16px 0}.review-opening-facts>div{background:#eef5f8;padding:12px;min-width:0}.review-opening-facts dt{font-size:13px}.review-opening-facts dd{margin:4px 0 0;color:#b51837;font-size:21px;font-weight:800;overflow-wrap:anywhere}.review-opening-note,.review-opening figcaption{font-size:13px;line-height:1.7;color:#536673}.review-opening figure{margin:16px 0}.review-opening img{display:block;width:100%;height:auto;object-fit:contain}.review-opening+.article-body{padding-top:0}@media(max-width:600px){.review-opening-answer{padding:12px;font-size:17px}.review-opening-facts>div{padding:10px}.review-opening-facts dd{font-size:20px}}
+
+.review-opening .review-opening-facts>div{display:block}.review-opening .review-opening-facts dt,.review-opening .review-opening-facts dd{width:auto;max-width:none;flex:none;text-align:left}.review-opening .review-opening-facts dd{display:block;margin:4px 0 0}

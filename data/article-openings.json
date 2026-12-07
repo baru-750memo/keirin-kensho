@@ -1,0 +1,353 @@
+{
+  "/check/strike-price-operator-audit": {
+    "answer": "0〜3,500pt、購入ポイント180日、掲載実績は推奨購入額に基づく試算。チャリスタとの会社名・責任者・所在地の一致を公式画面で確認した。",
+    "facts": [
+      [
+        "運営表記",
+        "合同会社HAL／本部美由紀"
+      ],
+      [
+        "料金帯",
+        "0〜350,000円相当"
+      ],
+      [
+        "ポイント期限",
+        "購入後180日"
+      ],
+      [
+        "返金・退会",
+        "情報料返金不可の方針。通常3日以内、退会時失効"
+      ]
+    ],
+    "image": "/images/site-audits/strike-price.png",
+    "caption": "0〜3,500pt、1pt＝100円、購入ポイント180日の公開表示。／保存日 2026-12-01",
+    "url": "https://keirin-strike.com/",
+    "note": ""
+  },
+  "/check/rio-price-terms-audit": {
+    "answer": "公式価格帯、170日・30日のポイント期限、上限金額で算出する実績を確認。高額表示だけでは、利用者の純利益も再現性も証明できない。",
+    "facts": [
+      [
+        "運営表記",
+        "競輪リオ運営事務局／沢田和義"
+      ],
+      [
+        "料金帯",
+        "5,000〜500,000円相当"
+      ],
+      [
+        "ポイント期限",
+        "購入170日、ボーナス30日"
+      ],
+      [
+        "返金・退会",
+        "ポイント返還保証、現金返金不可の方針。退会時失効"
+      ]
+    ],
+    "image": "/images/site-audits/rio-price.png",
+    "caption": "特商法表示の価格欄。50〜5,000pt、1pt＝100円と記載し、車券代は別としている。／保存日 2026-12-01",
+    "url": "https://yoso-site.com/nonMember-company.html",
+    "note": ""
+  },
+  "/check/maison-price-terms-audit": {
+    "answer": "5,000〜100,000円相当の公開価格帯、ポイント3種の期限、上限金額で計算する実績。公式規約を読むと、高額表示と手元の利益は別だと分かる。",
+    "facts": [
+      [
+        "運営表記",
+        "競輪メゾン運営事務局／坂口健斗"
+      ],
+      [
+        "料金帯",
+        "5,000〜100,000円相当"
+      ],
+      [
+        "ポイント期限",
+        "購入180日、返還72時間"
+      ],
+      [
+        "返金・退会",
+        "ポイント返還。退会通常20日以内、残ポイント消滅"
+      ]
+    ],
+    "image": "/images/site-audits/maison-terms.png",
+    "caption": "規約第10条の実画面。保証はポイント返還、実績は上限金額で算出、返還ポイントの期限は72時間と記載。／保存日 2026-12-01",
+    "url": "https://k-mai.net/terms.html",
+    "note": ""
+  },
+  "/check/charista-price-terms-audit": {
+    "answer": "公式規約は実績を試算と明記。0〜3,500ptの料金帯、購入後180日の期限、退会時のポイント失効まで原文画像で確認した。",
+    "facts": [
+      [
+        "運営表記",
+        "合同会社HAL／本部美由紀"
+      ],
+      [
+        "料金帯",
+        "0〜350,000円相当"
+      ],
+      [
+        "ポイント期限",
+        "購入後180日"
+      ],
+      [
+        "退会",
+        "残ポイント失効。窓口の説明に違いあり"
+      ]
+    ],
+    "image": "/images/site-audits/charista-simulation.png",
+    "caption": "規約第10条の実画面。的中実績は推奨金額で購入した場合の試算と説明している。／保存日 2026-12-01",
+    "url": "https://chari-sta.com/",
+    "note": ""
+  },
+  "/check/spark-price-terms-audit": {
+    "answer": "公式画面を確認。実績は購入した場合の試算、保証はポイント返還、価格帯は最大3,500pt。高額表示だけでは分からない費用と条件を整理する。",
+    "facts": [
+      [
+        "運営表記",
+        "合同会社HAL／村田哲司"
+      ],
+      [
+        "料金帯",
+        "0〜350,000円相当"
+      ],
+      [
+        "保証",
+        "不的中時のポイント返還"
+      ],
+      [
+        "返金・退会",
+        "現金返金とは異なる。退会約3日以内、ポイント失効"
+      ]
+    ],
+    "image": "/images/site-audits/spark-simulation.jpg",
+    "caption": "ページ末尾には、掲載実績は車券購入した場合の試算と記載。／保存日 2026-11-27",
+    "url": "https://keirin-spark.net/",
+    "note": ""
+  },
+  "/check/mega-dream-price-terms-audit": {
+    "answer": "公式の料金・規約を確認。1pt＝100円、車券代の目安は別途1万〜2万円。期限・換金不可・退会時の失効を画面で確かめる。",
+    "facts": [
+      [
+        "運営表記",
+        "競輪メガドリーム運営事務局／今村涼介"
+      ],
+      [
+        "料金",
+        "1pt＝100円。個別プラン価格未確認"
+      ],
+      [
+        "ポイント期限",
+        "購入後6か月以内"
+      ],
+      [
+        "退会",
+        "手数料なし、残ポイント失効・換金不可"
+      ]
+    ],
+    "image": "/images/site-audits/mega-budget.jpg",
+    "caption": "公式FAQの車券代。1レースあたりの目安として1万〜2万円程度と案内。／保存日 2026-11-27",
+    "url": "https://www.mega-dream.net/index.html",
+    "note": ""
+  },
+  "/media/trillion-kaitaishinsho-rate-audit": {
+    "answer": "4勝2敗で的中率100％は成り立ちません。掲載勝敗からの計算は66.7％。おすすめの根拠となる成績表が、計算と合っていません。",
+    "facts": [
+      [
+        "記事の勝敗",
+        "4勝2敗"
+      ],
+      [
+        "記事の的中率",
+        "100％"
+      ],
+      [
+        "掲載勝敗で再計算",
+        "66.7％"
+      ]
+    ],
+    "image": "/images/kaitaishinsho/trillion-monthly.jpg",
+    "caption": "原文の月別表：6月・8月と総合の的中率を照合／保存日 2026-11-27",
+    "url": "https://www.centresource.com/trillion-keirin/",
+    "note": ""
+  },
+  "/media/clear-racer-kaitaishinsho-evidence-audit": {
+    "answer": "旧記事で見つけた表記の食い違いは現行版では確認できず、指摘を取り下げました。一方、有料検証5回から高額プランを推奨する論拠は十分なのか。費用・不的中・検証期間を画像で確認します。",
+    "facts": [
+      [
+        "11/13 クリアワン",
+        "10,000＋7,000＝17,000円 ／ 30,300円"
+      ],
+      [
+        "11/10 ブロンズクリア",
+        "10,000＋20,000＝30,000円 ／ 236,380円"
+      ],
+      [
+        "11/9 シルバークリア",
+        "10,000＋50,000＝60,000円 ／ 510,300円"
+      ],
+      [
+        "11/8 ブロンズクリア",
+        "10,000＋20,000＝30,000円 ／ 0円"
+      ]
+    ],
+    "image": "/images/kaitaishinsho/clear-summary.jpg",
+    "caption": "原文の累計結果とプラン評価：掲載5戦の集計／保存日 2026-11-27",
+    "url": "https://www.centresource.com/clear-racer/",
+    "note": ""
+  },
+  "/media/operator-disclosure-followup": {
+    "answer": "まよたん名義の2つのXが同じLINEへ案内する経路を追加確認。3媒体の運営窓口、発信者の所属・代理店の確認状況を整理した。",
+    "facts": [
+      [
+        "@Tensyou2_Win",
+        "lin.ee/odwLoFq ／ LINE @095mmpmh"
+      ],
+      [
+        "@umamero_cha",
+        "lin.ee/odwLoFq ／ LINE @095mmpmh"
+      ]
+    ],
+    "image": "/images/paid-promoters/minchari-operator.jpg",
+    "caption": "公開責任者名と窓口の照合に使用した運営表／保存日 2026-11-25",
+    "url": "https://minchari.com/about/",
+    "note": ""
+  },
+  "/media/insight-chobi-referral-audit": {
+    "answer": "インサイトのリオ記事は投資640,000円・回収3,227,260円に対し回収率496.5％と記載。計算結果は504.3％で一致しない。優良認定の根拠となる数値には訂正か集計条件の説明が必要だ。",
+    "facts": [
+      [
+        "インサイト／二宮澪",
+        "@523tzpzk ／ リオ：yoso-site.com／修羅：keirin-racesite.com"
+      ],
+      [
+        "競輪チョビ",
+        "@749epztw（短縮URL2件が一致） ／ リオ：yoso-site.com／修羅：keirin-racesite.com"
+      ]
+    ],
+    "image": "/images/paid-promoters/insight-rio-summary.jpg",
+    "caption": "出典記事の結果表。表示回収率と投資額の対応を照合（画像は記載の取得日時点。関連する原文の数値・記述を2026年11月26日に再確認。）／保存日 2026-11-25",
+    "url": "https://krac.org/keirinrio/",
+    "note": ""
+  },
+  "/media/voyage-influencer-review-audit": {
+    "answer": "みゆの記事に、ホークの名を掲げた調査結果まとめが残る。紹介先を特定した記述と「知ることができなかった」という説明も併存。対象者も調査範囲も整わない結論を、他人の信用性を判定する根拠にはできない。",
+    "facts": [
+      [
+        "LINE調査の説明",
+        "二つの紹介先を把握したという記述"
+      ],
+      [
+        "後段の注意喚起",
+        "紹介先を把握できなかったという記述"
+      ],
+      [
+        "みゆ記事の結論欄",
+        "ホーク名義のまとめが表示される"
+      ]
+    ],
+    "image": "/images/paid-promoters/voyage-miyu-name.jpg",
+    "caption": "みゆ記事の結論見出しの下に、ホーク名義のまとめ欄がある（画像は記載の取得日時点。関連する原文の数値・記述を2026年11月26日に再確認。）／保存日 2026-11-25",
+    "url": "https://keirin-voyage.com/keirin-influencer/genkaikaigoshi/",
+    "note": ""
+  },
+  "/media/korokuri-ken-referral-audit": {
+    "answer": "ケン名義の記事から同じLINE窓口へ。4サイトへの紹介と、現在の内容と合わない競艇リンクを確認。所属会社・代理店は未確認。",
+    "facts": [
+      [
+        "コロクリの紹介文",
+        "万車師ケン名義でサイトを推薦"
+      ],
+      [
+        "著者欄のInstagram",
+        "mansyashi_ken_01 を案内"
+      ],
+      [
+        "著者欄のLINE",
+        "lin.ee/s3P1x2Yz → @066cxjzu"
+      ],
+      [
+        "ページ内の別形式のLINEリンク",
+        "accountId=066cxjzu を指定"
+      ]
+    ],
+    "image": "/images/paid-promoters/korokuri-profile.jpg",
+    "caption": "コロクリの著者欄に掲載されたSNSアイコンと2023年の獲得額／保存日 2026-11-25",
+    "url": "https://bicycle-select.jp/keirin/bicycle-race-ranking/",
+    "note": ""
+  },
+  "/media/promoter-profit-claims-audit": {
+    "answer": "無料予想の利益は掲載表より42,900円多い。有料予想では払戻総額を「利益」と説明。案内係とマンションの原文・費用・収支を突き合わせ、推薦の根拠に使えない数字を指摘する。",
+    "facts": [
+      [
+        "払戻相当額の合計",
+        "150,400円"
+      ],
+      [
+        "車券代の合計",
+        "65,000円"
+      ],
+      [
+        "差額",
+        "85,400円"
+      ],
+      [
+        "本文の合計利益",
+        "128,300円"
+      ]
+    ],
+    "image": "/images/paid-promoters/free-table.png",
+    "caption": "案内係：無料予想13行の掲載表（画像は記載の取得日時点。関連する原文の数値・記述を2026年11月26日に再確認。）／保存日 2026-11-23",
+    "url": "https://kikonai-kankou.net/excellent-site-ranking/keirin-rio/",
+    "note": ""
+  },
+  "/media/paid-promoter-teams-and-contact": {
+    "answer": "ジェシーとキャメロン、霧島・星・小泉、Voyageの3人。共同運営の説明とLINEの一致、リオ・修羅への紹介先重複を照合した。",
+    "facts": [
+      [
+        "競輪マンション",
+        "競輪リオ ／ yoso-site.com/?ka=2"
+      ],
+      [
+        "競輪の案内係",
+        "競輪リオ ／ yoso-site.com/?ka=6"
+      ],
+      [
+        "競輪チョビ",
+        "競輪リオ ／ yoso-site.com/?ka=18"
+      ],
+      [
+        "Keirin Voyage",
+        "競輪修羅 ／ keirin-racesite.com/?ka=4"
+      ]
+    ],
+    "image": "/images/paid-promoters/mansion-team.png",
+    "caption": "競輪マンションの共同運営表記／保存日 2026-11-23",
+    "url": "https://bluesdoodles.com/site-details-keirin-mansion/",
+    "note": ""
+  },
+  "/media/paid-prediction-promoter-connections": {
+    "answer": "チャーリー・マーヴェリック・ウサ木ミミから共通の5ドメインへの紹介リンクを確認。推薦の根拠と広告関係を問う。共通所属・代理店は未確認。",
+    "facts": [
+      [
+        "クリアレーサー\nclear-racer.com",
+        "ka=14／表示： ／ ka=10／表示：クリアレーサー ／ ka=8／表示：【クリアレーサー】"
+      ],
+      [
+        "競輪ミリタリー\nk-keirin.com",
+        "ka=16／表示：ミリタリー”に登録して稼ぐ ／ ka=10／表示：競輪ミリタリー ／ ka=8／表示：【競輪ミリタリー】"
+      ],
+      [
+        "競輪メゾン\nk-mai.net",
+        "ka=14／表示：競輪メゾン”に登録して稼ぐ ／ ka=10／表示：競輪メゾン ／ ka=8／表示：【競輪メゾン】"
+      ],
+      [
+        "競輪修羅\nkeirin-racesite.com",
+        "ka=16／表示：競輪修羅”に登録して稼ぐ ／ ka=10／表示：競輪修羅 ／ ka=8／表示：【競輪修羅】"
+      ]
+    ],
+    "image": "/images/paid-promoters/01-charlie.png",
+    "caption": "チャーリー：登録へ誘導する公開ページの画面／保存日 2026-11-22",
+    "url": "https://keirinkyotei.hp.peraichi.com/",
+    "note": ""
+  }
+}

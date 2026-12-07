@@ -1,0 +1,5 @@
+import records from '@/data/article-openings.json';
+type Opening={answer:string;facts:string[][];image:string;caption:string;url:string;note:string};
+const openings:Record<string,Opening>=records;
+export function hasArticleOpening(href:string){return !!openings[href.replace(/\/$/,'')];}
+export function ArticleOpening({href}:{href:string}){const o=openings[href.replace(/\/$/,'')];if(!o)return null;return <section className="review-opening" aria-label="結論・数字・証拠"><p className="review-opening-answer"><strong>{o.answer}</strong></p>{o.facts.length>0&&<dl className="review-opening-facts">{o.facts.map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value}</dd></div>)}</dl>}{o.note&&<p className="review-opening-note">{o.note}</p>}<figure><a href={o.image} target="_blank" rel="noopener noreferrer"><img src={o.image} alt={o.caption} loading="eager" fetchPriority="high"/></a><figcaption>{o.caption} ／ <a href={o.url} target="_blank" rel="noopener noreferrer">出典 ↗</a> ／ 画像を押すと拡大</figcaption></figure></section>}
