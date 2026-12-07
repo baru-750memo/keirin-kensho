@@ -51,9 +51,9 @@ console.log(`PASS: ${articles.length}記事・出典・画像・検索・証拠�
 
 for(const site of sites){assert.equal(new URL(site.url).protocol,"https:");assert(existsSync(`public${site.logo}`));assert(existsSync(`public${site.screen}`));assert(site.visualNote);}
 
-for(const site of sites){assert.equal(site.review.slug,site.slug);assert.equal(site.review.checkedAt,'2026-11-22');for(const f of [...site.review.facts,...site.review.operator])assert.equal(new URL(f.source).protocol,'https:');for(const p of site.review.plans)assert(p.points===null||(Number.isSafeInteger(p.points)&&p.points>0));}
-assert.equal(sites.find(s=>s.slug==='shiva').review.plans.length,12);
-assert.equal(sites.find(s=>s.slug==='ridex').review.plans.length,15);
+for(const site of sites){assert.equal(site.review.slug,site.slug);assert.equal(site.review.checkedAt,site.slug==='nero'?'2026-11-22':'2026-12-07');for(const f of [...site.review.facts,...site.review.operator])assert.equal(new URL(f.source).protocol,'https:');for(const p of site.review.plans)assert(p.points===null||(Number.isSafeInteger(p.points)&&p.points>0));}
+assert.equal(sites.find(s=>s.slug==='shiva').review.plans.length,18);
+assert.equal(sites.find(s=>s.slug==='ridex').review.plans.length,16);
 assert(sites.find(s=>s.slug==='nero').review.plans.every(p=>p.points===null));
 
 for(const a of journal){if(a.photo){assert.equal(a.photo.image,a.image);assert(a.photo.caption&&a.photo.author);assert.equal(new URL(a.photo.source).protocol,"https:");assert.equal(new URL(a.photo.licenseUrl).hostname,"creativecommons.org");}for(const s of a.sections)if(s.illustration)assert(existsSync(`public${s.illustration.image}`));}
