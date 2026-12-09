@@ -52,3 +52,7 @@ assert(read('directory.html').includes('競輪ゴクラク'));
 
 for(const path of ['check/monogatari-price-results-audit','news/kawasaki-ouka-roster-december-2026','column/uniform-number-class-guide']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
 assert(read('directory.html').includes('ケイリン物語'));
+
+for(const [slug,url] of [['shiva','https://keirin-shiva.com?m=2Yauo'],['ridex','https://ride-x.net?m=vX41a'],['nero','https://nero-keirin.jp?m=vncm']]){
+  for(const page of ['index.html','sites.html',`check/${slug}.html`,`sites/${slug}.html`])assert(read(page).includes('href="'+url+'"'),page);
+}
