@@ -70,9 +70,10 @@
   {
     "slug": "shura",
     "name": "競輪修羅",
-    "scope": "紹介関係",
-    "summary": "マンション・Voyageなどの紹介経路と、発信者に共通する販売先を確認。",
+    "scope": "料金・規約・紹介関係",
+    "summary": "公式規約のポイント期限・払戻算出・返還条件を確認。発信者の共通紹介先も別記事で調査。",
     "articles": [
+      "shura-price-terms-audit",
       "paid-promoter-teams-and-contact",
       "paid-prediction-promoter-connections"
     ]

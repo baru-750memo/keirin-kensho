@@ -118,3 +118,7 @@ hero.webp / article-evidence.webp / category-news.webp / category-column.webp / 
 - 全画像はユーザーによる使用許諾取得済み申告に基づく。
 
 - 2026-12-07: journal/beppu-abe-20261206.jpg — https://keirin.jp/pc/dfw/portal/guest/report/GIII/86beppu/2026/report_4.html の公式掲載写真 images/20261206_12R_1.jpg。12/7取得、阿部英斗選手の表彰時の写真を目視。ユーザーの許諾取得済み申告に基づく。
+
+- 2026-12-09: journal/shura-price-20261209.webp — https://keirin-racesite.com/assets/img/nonMember-top-price.webp（公式掲載画像を取得・目視、使用許諾取得済み申告）。
+- journal/morning-official-20261209.png — https://keirin.jp/pc/dfw/portal/guest/campaign/morning/images/top2018.png（公式バナー取得・目視）。
+- journal/weekly-winners-dec08-2026.svg — 公式一覧を基に編集部作図。

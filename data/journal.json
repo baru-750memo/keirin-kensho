@@ -1,5 +1,138 @@
 [
   {
+    "slug": "weekly-winners-december-8-2026",
+    "category": "news",
+    "status": "reviewed",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "checkedAt": "2026-12-09",
+    "title": "12月8日更新の競輪週間優勝者一覧｜杉浦侑吾・三浦雄大ら",
+    "summary": "KEIRIN.JPの12月8日23時57分更新の週間優勝者一覧から、西武園FI・取手FIIなどの優勝者を整理。",
+    "image": "/images/journal/weekly-winners-dec08-2026.svg",
+    "alt": "編集部作成：公式週間優勝者一覧の一部を整理した結果カード。",
+    "sourceClass": "公開一次資料を確認",
+    "source": {
+      "label": "KEIRIN.JP 週間優勝者一覧",
+      "url": "https://www.keirin.jp/pc/weeklywinnerlist"
+    },
+    "sections": [
+      {
+        "heading": "12月2日から8日の公式一覧",
+        "text": "12月8日23時57分更新の一覧を12月9日に確認した。西武園ではS級の杉浦侑吾、取手ではA級の三浦雄大が優勝者として掲載されている。"
+      },
+      {
+        "heading": "確認した優勝者",
+        "text": "公式一覧のうち、終了した開催の一部を整理した。",
+        "table": {
+          "headers": [
+            "会場・終了日",
+            "優勝者",
+            "区分・決まり手"
+          ],
+          "rows": [
+            [
+              "西武園・12/6",
+              "杉浦侑吾",
+              "S1・捲り"
+            ],
+            [
+              "西武園・12/6",
+              "筒井裕哉",
+              "A1・差し"
+            ],
+            [
+              "取手・12/7",
+              "三浦雄大",
+              "A1・差し"
+            ],
+            [
+              "前橋・12/5",
+              "田沼龍弥",
+              "A3・捲り"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "開催終了日と一覧更新日",
+        "text": "12月8日は週間一覧の更新日であり、すべてのレースが8日に行われた意味ではない。個別開催の最終日を確認して区別した。"
+      },
+      {
+        "heading": "一覧に含まれない競走",
+        "text": "公式ページは250競走の結果は週間一覧に反映しないと案内する。ここで取り上げたのは一覧の一部で、全開催・全競走の統計ではない。"
+      }
+    ],
+    "relatedSlugs": [
+      "beppu-2026-abe-eito-champion",
+      "racecard-reading-guide"
+    ],
+    "announcementDate": "2026-12-08",
+    "eventDate": "2026-12-07"
+  },
+  {
+    "slug": "morning-keirin-seven-races-guide",
+    "category": "column",
+    "status": "reviewed",
+    "date": "2026-12-09",
+    "updatedAt": "2026-12-09",
+    "checkedAt": "2026-12-09",
+    "title": "モーニング競輪は何レース？2025年度から7レース制に統一",
+    "summary": "公式案内によるとモーニング競輪は2025年度から7レース制。開催日・ガールズケイリンの有無を公式日程で確認する方法を紹介。",
+    "image": "/images/journal/morning-official-20261209.png",
+    "alt": "KEIRIN.JP公式モーニング競輪の案内バナー。過去のレース写真を含む。",
+    "sourceClass": "公開一次資料を確認",
+    "source": {
+      "label": "KEIRIN.JP モーニング競輪開催案内",
+      "url": "https://keirin.jp/pc/dfw/portal/guest/campaign/morning/index.html"
+    },
+    "sections": [
+      {
+        "heading": "朝の開催、7レース制",
+        "text": "KEIRIN.JPのモーニング競輪案内では、2025年度から7レースに統一したと説明している。開催名だけでなく当日の番組で開始時刻と最終競走を確認したい。"
+      },
+      {
+        "heading": "12月の開催日程の例",
+        "text": "12月9日に公式日程を確認。次は公表予定の一部で、開催結果ではない。",
+        "table": {
+          "headers": [
+            "会場",
+            "開催期間"
+          ],
+          "rows": [
+            [
+              "防府",
+              "12月8〜10日"
+            ],
+            [
+              "小田原",
+              "12月10〜12日"
+            ],
+            [
+              "立川",
+              "12月13〜15日"
+            ],
+            [
+              "防府",
+              "12月15〜17日"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "ガールズを含むかは開催ごとに確認",
+        "text": "公式開催表ではガールズケイリンを含む開催に印を付けている。すべてのモーニング開催にガールズの番組があるという意味ではない。"
+      },
+      {
+        "heading": "観戦前に公式の当日案内を見る",
+        "text": "開催予定と確定番組は別で、変更や中止もあり得る。現地観戦の入場可否・開門時間などは各競輪場の最新情報で確認する。冒頭の画像は公式案内バナーであり、12月9日当日の写真ではない。"
+      }
+    ],
+    "relatedSlugs": [
+      "racecard-reading-guide",
+      "official-guide"
+    ]
+  },
+  {
     "slug": "beppu-2026-abe-eito-champion",
     "category": "news",
     "status": "reviewed",
