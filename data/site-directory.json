@@ -81,9 +81,10 @@
   {
     "slug": "military",
     "name": "競輪ミリタリー",
-    "scope": "紹介関係",
-    "summary": "発信者3者の紹介先の重複を確認。推薦の人数と独立した検証の数を分けて読む。",
+    "scope": "紹介関係・紹介メディアの成績表",
+    "summary": "85戦61勝と78.8％の不一致、F2行の戦数不一致を原表で検証。予想サイト本体の成績とは区別。",
     "articles": [
+      "military-kaitaishinsho-rate-audit",
       "paid-prediction-promoter-connections"
     ]
   },

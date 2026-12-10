@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {articles,sites,search,articleHref,relatedArticles} from '../lib/content.ts';
 import {validateSettings} from '../lib/settings.ts';
 assert.equal(new Set(articles.map(articleHref)).size,articles.length);
-assert.equal(articles.length,58);
+assert.equal(articles.length,59);
 assert(articles.every(a=>a.status==='reviewed'));
 const journal=articles.filter(a=>['news','column'].includes(a.category));
 assert.equal(journal.length,33);
@@ -109,3 +109,6 @@ for(const a of articles)if(a.titleParts)assert.equal(a.titleParts.join(''),a.tit
 
 const searchAnswers=JSON.parse(readFileSync("data/search-answers.json","utf8"));
 for(const article of articles){const answer=searchAnswers[article.slug];assert(answer?.length===2&&answer.every(x=>typeof x==="string"&&x.length>0),`Missing search answer: ${article.slug}`);assert.equal(article.summary,answer[1]);}
+
+// Source-table arithmetic checked on 2026-12-10.
+assert.equal(rate(61,85),71.8);assert.equal(35+8,43);assert.equal(rate(23,26),88.5);
