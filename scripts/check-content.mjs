@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {articles,sites,search,articleHref,relatedArticles} from '../lib/content.ts';
 import {validateSettings} from '../lib/settings.ts';
 assert.equal(new Set(articles.map(articleHref)).size,articles.length);
-assert.equal(articles.length,59);
+assert.equal(articles.length,60);
 assert(articles.every(a=>a.status==='reviewed'));
 const journal=articles.filter(a=>['news','column'].includes(a.category));
 assert.equal(journal.length,33);
@@ -112,3 +112,7 @@ for(const article of articles){const answer=searchAnswers[article.slug];assert(a
 
 // Source-table arithmetic checked on 2026-12-10.
 assert.equal(rate(61,85),71.8);assert.equal(35+8,43);assert.equal(rate(23,26),88.5);
+
+// Published Heaven table: distinguish the two denominators.
+for(const [payout,fee,displayed,recalculated] of [[169400,20000,1494,564.7],[768600,40000,7286,1537.2],[708920,80000,6289.2,787.7]]){assert.equal(Number(((payout-fee)/10000*100).toFixed(1)),displayed);assert.equal(Number((payout/(10000+fee)*100).toFixed(1)),recalculated);}
+assert.equal(Number((1646920/170000*100).toFixed(1)),968.8);

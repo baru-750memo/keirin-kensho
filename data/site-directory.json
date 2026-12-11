@@ -91,9 +91,10 @@
   {
     "slug": "heaven",
     "name": "競輪ヘブン",
-    "scope": "紹介関係・リンク表示",
-    "summary": "紹介先ドメインの重複と、一部リンクの表示名と到着先タイトルの不一致を確認。",
+    "scope": "紹介記事の回収率・計算基準",
+    "summary": "比較表7,286％と累計968.8％は計算基準が異なる。掲載初回車券代・情報料から同じルールで再計算。",
     "articles": [
+      "heaven-kaitaishinsho-return-audit",
       "paid-prediction-promoter-connections"
     ]
   },
