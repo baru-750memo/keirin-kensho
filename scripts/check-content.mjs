@@ -116,3 +116,5 @@ assert.equal(rate(61,85),71.8);assert.equal(35+8,43);assert.equal(rate(23,26),88
 // Published Heaven table: distinguish the two denominators.
 for(const [payout,fee,displayed,recalculated] of [[169400,20000,1494,564.7],[768600,40000,7286,1537.2],[708920,80000,6289.2,787.7]]){assert.equal(Number(((payout-fee)/10000*100).toFixed(1)),displayed);assert.equal(Number((payout/(10000+fee)*100).toFixed(1)),recalculated);}
 assert.equal(Number((1646920/170000*100).toFixed(1)),968.8);
+
+assert.deepEqual([[1494,169400,30000],[7286,768600,50000],[6289.2,708920,90000]].map(([shown,payout,investment])=>Number((shown/(payout/investment*100)).toFixed(2))),[2.65,4.74,7.98]);
