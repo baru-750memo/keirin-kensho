@@ -96,7 +96,7 @@ const clearPayouts=clearRows.slice(0,5).map(r=>amount(r[2]));
 assert.equal(clearPayouts.reduce((a,b)=>a+b,0),1884120);
 assert.equal(17000+30000+60000+30000+80000,217000);
 assert.equal(1884120-217000,1667120);assert.equal(rate(1107140,1884120),58.8);
-assert.equal(articles.find(a=>a.slug==='trillion-kaitaishinsho-rate-audit').sections[1].table.rows[2][3],'68.8％');
+assert.equal(articles.find(a=>a.slug==='trillion-kaitaishinsho-rate-audit').sections[1].table.rows[2][3],'69.4％');
 
 const directory=JSON.parse(readFileSync('data/site-directory.json','utf8'));
 assert.equal(new Set(directory.map(s=>s.slug)).size,directory.length);
@@ -118,3 +118,6 @@ for(const [payout,fee,displayed,recalculated] of [[169400,20000,1494,564.7],[768
 assert.equal(Number((1646920/170000*100).toFixed(1)),968.8);
 
 assert.deepEqual([[1494,169400,30000],[7286,768600,50000],[6289.2,708920,90000]].map(([shown,payout,investment])=>Number((shown/(payout/investment*100)).toFixed(2))),[2.65,4.74,7.98]);
+
+// December 11 source tables: updated totals and unchanged monthly contradictions.
+assert.equal(rate(109,157),69.4);assert.equal(rate(44,92),47.8);assert.equal(rate(6,12),50);assert.equal(rate(10,23),43.5);assert.equal(rate(3,5),60);assert.equal(rate(1,4),25);

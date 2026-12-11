@@ -40,7 +40,7 @@ assert(read('media/paid-promoter-teams-and-contact.html').includes('hal-operator
 
 for(const path of ['media/grandslam-kaitaishinsho-rate-audit','news/beppu-december-weekend-events-2026','column/beppu-dutch-cup-history']){assert(sitemap.includes('/'+path+'/'));assert(read(path+'.html').includes('name="robots" content="index, follow"'));}
 assert(read('directory.html').includes('競輪グランドスラム'));
-assert(read('index.html').includes('heaven-kaitaishinsho-return-audit'));
+assert(read('index.html').includes('trillion-kaitaishinsho-rate-audit'));
 
 for(const path of [...sitemap.matchAll(/<loc>https:\/\/keirin-kensho.com\/((?:check|media|news|column|guide)\/[^<]+)\/<\/loc>/g)].map(m=>m[1])){const html=read(path+".html");assert(html.includes("よくある質問"),path);assert(html.includes("競輪検証編集部"),path);}
 assert.equal((sitemap.match(/<lastmod>/g)||[]).length,61); assert(sitemap.includes("<lastmod>2026-12-04</lastmod>"));
