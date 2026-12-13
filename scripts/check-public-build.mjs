@@ -62,14 +62,14 @@ for(const [slug,url] of [['shiva','https://keirin-shiva.com?m=2Yauo'],['ridex','
   for(const page of ['index.html','sites.html',`check/${slug}.html`,`sites/${slug}.html`])assert(read(page).includes('href="'+url+'"'),page);
 }
 
-for(const [slug,payout,base] of [['shiva',724300,500000],['ridex',414520,640000],['nero',533390,370000]]){
+for(const [slug,payout,base,average] of [['shiva',1310670,810000,30.3],['ridex',686820,920000,5.8],['nero',763940,550000,27.6]]){
   for(const page of ['sites','check/'+slug]){
     const html=read(page+'.html');
     assert(html.includes('id="returns"')&&html.includes((100*payout/base).toFixed(1)),page);
-    assert(html.includes((payout-base).toLocaleString('ja-JP')),page);
+    assert(html.includes(payout.toLocaleString('ja-JP')),page);
     assert(!html.includes('docs.google.com/spreadsheets'),page);
-    assert(html.includes('参加費を含めない回収率') && !html.includes('試算平均'),page);
-    assert(html.includes((12000/13000*100).toFixed(1)+'％'),page);
+    assert(html.includes('6週間の試算を表で見る') && html.includes('試算平均'),page);
+    assert(html.includes(String(average)) && !html.includes('集計で確認が必要な点'),page);
   }
 }
-assert(read('check/ridex.html').includes(((414520+284050)/660000*100).toFixed(1)+'％'));
+assert.equal(read('sites.html').match(/<polyline /g)?.length,3);

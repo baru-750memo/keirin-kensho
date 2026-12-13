@@ -78,20 +78,36 @@ body:has(.home-page) .preview-strip{display:none}body:has(.home-page) .site-head
 #consultation>a:hover{background:#005831}
 .consult>a:focus-visible{outline:3px solid #b05b00;outline-offset:4px}
 
-.returns{margin:32px 0;padding:clamp(14px,3vw,30px);background:#edf4f2;border-radius:14px;border-top:4px solid #006550;scroll-margin-top:90px}
+.returns{margin:32px 0;padding:clamp(10px,2vw,24px);background:#eff5f4;color:#122e2c;border-radius:14px;border-top:4px solid #006550;scroll-margin-top:90px;font-variant-numeric:tabular-nums;container-type:inline-size}
 .returns h2{font-size:clamp(21px,3vw,28px);margin:6px 0 12px;text-wrap:balance}
-.returns p{font-size:15px;line-height:1.9;margin:10px 0}
-.returns small{font-size:12px;color:#415c54;font-weight:700}
-.return-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:14px;margin:18px 0}
-.return-grid article{background:white;padding:clamp(14px,2vw,22px);border:1px solid #ccddd8;border-radius:10px;min-width:0}
-.return-grid h3{display:flex;align-items:center;justify-content:space-between;font-size:21px;gap:8px;margin:0}
-.return-rate{display:block;text-align:right;color:#005643;font-size:34px;font-weight:900;line-height:1.4}
-.return-grid dl{margin:6px 0}
-.return-grid dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;padding:7px 0;border-top:1px solid #e1eae7;font-size:14px}
-.return-grid dd{font-weight:800;margin:0;font-variant-numeric:tabular-nums}
-.return-grid h4{margin:20px 0 8px;line-height:1.6;font-size:17px;border-left:3px solid #a52a38;padding-left:10px;text-wrap:pretty}
-.returns a,.returns summary{font-size:15px;color:#00523f;font-weight:800;padding:12px 0;cursor:pointer}
-.returns a{display:inline-block;text-decoration:underline;text-underline-offset:3px}
-.returns .return-method{font-size:13px;color:#3d534e}
-.returns details{border-top:1px solid #bdcfca}
-@media(max-width:380px){.return-grid dl div{font-size:13px}}
+.returns p{font-size:15px;line-height:1.8;margin:10px 0}
+.returns small,.weekly-grid p{font-size:14px;color:#415c54}
+.weekly-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr));gap:16px;margin:18px 0}
+.weekly-grid section,.returns details{background:white;border:1px solid #dbe4e2;border-radius:14px;padding:clamp(12px,2.2cqw,24px);min-width:0}
+.weekly-grid section>b{display:inline-block;background:#def5ec;color:#006449;font-size:13px;padding:3px 8px;border-radius:5px}
+.weekly-grid section+section>b{background:#fff0d8;color:#8d460d}
+.returns .weekly-grid h3{font-size:20px;line-height:1.5;margin:10px 0;padding:0;border:0}
+.weekly-entry{margin:20px 0}
+.weekly-entry>div:first-child{display:flex;align-items:center;gap:9px;font-size:18px;font-weight:800}
+.returns .weekly-entry img{width:70px;height:42px;object-fit:contain;border-radius:6px;margin:0;border:1px solid #eee}
+.weekly-entry strong{font-size:26px;margin-left:auto}
+.weekly-bar{height:10px;background:#edf2f2;border-radius:8px;position:relative;margin:10px 0 5px}
+.weekly-bar:after{content:"";position:absolute;left:50%;height:20px;top:-5px;border-left:2px dashed #526360}
+.weekly-bar span{display:block;height:100%;border-radius:8px}
+.weekly-grid section>small{display:block;text-align:center;font-size:13px;margin-top:14px}
+#returns .weekly-grid svg{display:block;width:100%;height:auto;margin:12px auto 3px;max-width:435px}
+.weekly-grid text{font:11px Arial;fill:#49605e}
+.weekly-legend{display:flex;justify-content:space-around;text-align:center;font-weight:bold;font-size:14px}
+.weekly-legend strong{display:block;font-size:21px}
+.returns a,.returns summary{font-size:15px;color:#00523f;font-weight:800;cursor:pointer}
+.returns a{display:block;text-decoration:underline;text-underline-offset:3px;margin-top:12px}
+.returns details{margin-bottom:12px;padding:14px}
+.returns details table{width:100%;border-collapse:collapse;margin:10px 0;min-width:0}
+.returns details :is(td,th){text-align:right;font-size:14px;border-bottom:1px solid #dae4e1;padding:7px 0}
+.returns details th:first-child{text-align:left}
+@container (max-width:345px){
+.weekly-entry>div:first-child{font-size:15px;gap:5px}
+.returns .weekly-entry img{width:48px;height:32px}
+.weekly-entry strong,.weekly-legend strong{font-size:18px}
+.returns small,.weekly-grid section>b,.weekly-legend,.returns details :is(td,th){font-size:12px}
+}
