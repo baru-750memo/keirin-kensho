@@ -24,13 +24,14 @@ try {
   const all = (from,path) => ['nero','ridex','shiva'].map(site=>['referral_'+site,from,origin+path]);
   await page.click('.compare-banner');
   await page.waitForFunction(()=>location.pathname==='/sites/' && window.dataLayer?.length);
-  const comparison = all(article,'/sites/');
+  // Each site has a summary link and a detailed link. Exercise both.
+  const comparison = [...all(article,'/sites/'),...all(article,'/sites/')].sort();
   assert.deepEqual(await click(),comparison);
   assert.deepEqual(await click(),[...comparison,...comparison].sort());
   for (const path of ['/',article,'/check/shiva/','/check/ridex/']) {
     await page.goto(origin+path);
     await page.waitForFunction(()=>window.dataLayer?.length);
-    assert.deepEqual(await click(),path==='/' ? all('/','/') : [['referral_'+path.split('/')[2],path,origin+path]]);
+    assert.deepEqual(await click(),path==='/' ? all('/','/') : Array(2).fill(['referral_'+path.split('/')[2],path,origin+path]));
   }
   console.log('PASS: home, all reviews, comparison attribution, source links excluded. No external requests sent.');
 } finally { await browser.close(); }
