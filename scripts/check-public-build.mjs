@@ -68,6 +68,8 @@ for(const [slug,payout,base] of [['shiva',724300,500000],['ridex',414520,640000]
     assert(html.includes('id="returns"')&&html.includes((100*payout/base).toFixed(1)),page);
     assert(html.includes((payout-base).toLocaleString('ja-JP')),page);
     assert(!html.includes('docs.google.com/spreadsheets'),page);
+    assert(html.includes('参加費を含めない回収率') && !html.includes('試算平均'),page);
+    assert(html.includes((12000/13000*100).toFixed(1)+'％'),page);
   }
 }
 assert(read('check/ridex.html').includes(((414520+284050)/660000*100).toFixed(1)+'％'));
