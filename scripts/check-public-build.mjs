@@ -61,3 +61,13 @@ assert(read('directory.html').includes('ケイリン物語'));
 for(const [slug,url] of [['shiva','https://keirin-shiva.com?m=2Yauo'],['ridex','https://ride-x.net?m=vX41a'],['nero','https://nero-keirin.jp?m=vncm']]){
   for(const page of ['index.html','sites.html',`check/${slug}.html`,`sites/${slug}.html`])assert(read(page).includes('href="'+url+'"'),page);
 }
+
+for(const [slug,payout,base] of [['shiva',724300,500000],['ridex',414520,640000],['nero',533390,370000]]){
+  for(const page of ['sites','check/'+slug]){
+    const html=read(page+'.html');
+    assert(html.includes('id="returns"')&&html.includes((100*payout/base).toFixed(1)),page);
+    assert(html.includes((payout-base).toLocaleString('ja-JP')),page);
+    assert(!html.includes('docs.google.com/spreadsheets'),page);
+  }
+}
+assert(read('check/ridex.html').includes(((414520+284050)/660000*100).toFixed(1)+'％'));
