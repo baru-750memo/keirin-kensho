@@ -68,8 +68,7 @@ for(const [slug,payout,base,average] of [['shiva',1310670,810000,30.3],['ridex',
     assert(html.includes('id="returns"')&&html.includes((100*payout/base).toFixed(1)),page);
     assert(html.includes(payout.toLocaleString('ja-JP')),page);
     assert(!html.includes('docs.google.com/spreadsheets'),page);
-    assert(html.includes('6週間の試算を表で見る') && html.includes('試算平均'),page);
+    assert(!html.includes('6週間の平均回収率の推移') && html.includes('6週間の試算を表で見る') && html.includes('試算平均'),page);
     assert(html.includes(String(average)) && !html.includes('集計で確認が必要な点'),page);
   }
 }
-assert.equal(read('sites.html').match(/<polyline /g)?.length,3);
