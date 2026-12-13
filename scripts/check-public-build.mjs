@@ -8,6 +8,11 @@ assert.equal((sitemap.match(/<loc>/g)||[]).length,70);
 assert(!sitemap.includes('127.0.0.1'));
 assert(read('index.html').includes('name="robots" content="index, follow"'));
 assert(read('about.html').includes('href="https://lin.ee/5OeYxSk"'));
+for(const page of ['about','sites',...['shiva','ridex','nero'].flatMap(slug=>['check/'+slug,'sites/'+slug])]){
+  const html=read(page+'.html');
+  assert.equal(html.split('href="https://lin.ee/Q4zfZre6"').length,2,page);
+  assert(!html.includes('LINE相談は設定待ち'),page);
+}
 assert(read('about.html').includes('競輪検証編集部'));
 assert(read('media/promoter-profit-claims-audit.html').includes('href="https://keirin-kensho.com/media/promoter-profit-claims-audit/"'));
 console.log('PASS: public build indexing, 70 sitemap URLs, canonical and LINE contact');
