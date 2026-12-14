@@ -4,10 +4,10 @@ import {createHash} from 'node:crypto';
 import {articles,sites,search,articleHref,relatedArticles} from '../lib/content.ts';
 import {validateSettings} from '../lib/settings.ts';
 assert.equal(new Set(articles.map(articleHref)).size,articles.length);
-assert.equal(articles.length,61);
+assert.equal(articles.length,63);
 assert(articles.every(a=>a.status==='reviewed'));
 const journal=articles.filter(a=>['news','column'].includes(a.category));
-assert.equal(journal.length,33);
+assert.equal(journal.length,34);
 assert.equal(new Set(journal.map(a=>a.image)).size,journal.length);
 for(const a of journal){assert(a.sections.length>=4);assert(!a.image.includes('category-'));for(const s of a.sections)if(s.table)assert(s.table.rows.every(row=>row.length===s.table.headers.length));}
 assert.equal(30000-12000-10000,8000);
@@ -123,3 +123,5 @@ assert.deepEqual([[1494,169400,30000],[7286,768600,50000],[6289.2,708920,90000]]
 assert.equal(rate(109,157),69.4);assert.equal(rate(44,92),47.8);assert.equal(rate(6,12),50);assert.equal(rate(10,23),43.5);assert.equal(rate(3,5),60);assert.equal(rate(1,4),25);
 
 assert.equal(articles.find(a=>a.slug==='insight-monogatari-trial-audit').sections[0].table.rows[3][2],(833600-21*(60*100+12000)).toLocaleString('ja-JP')+'円');
+
+assert.equal((73/105*100).toFixed(1),'69.5');

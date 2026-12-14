@@ -1,5 +1,14 @@
 [
   {
+    "slug": "rich",
+    "name": "競輪リッチ",
+    "scope": "紹介記事の無料予想・月別戦績",
+    "summary": "総合105戦73勝から求めた的中率と掲載値を照合。",
+    "articles": [
+      "rich-monthly-hit-rate-audit"
+    ]
+  },
+  {
     "slug": "maison",
     "name": "競輪メゾン",
     "scope": "公開料金・保証・実績の算出条件",
