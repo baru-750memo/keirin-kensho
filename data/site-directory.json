@@ -1,5 +1,14 @@
 [
   {
+    "slug": "aquamarine",
+    "name": "競輪アクアマリン",
+    "scope": "紹介記事の無料予想・平均払戻",
+    "summary": "無料5戦の明細と総合表の平均払戻を照合。",
+    "articles": [
+      "aquamarine-average-payout-audit"
+    ]
+  },
+  {
     "slug": "rich",
     "name": "競輪リッチ",
     "scope": "紹介記事の無料予想・月別戦績",
