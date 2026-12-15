@@ -1,5 +1,14 @@
 [
   {
+    "slug": "heroes",
+    "name": "競輪HEROES",
+    "scope": "紹介記事の参加料金と収支",
+    "summary": "大宮2レースの再投票と参加料10万円を分けて再計算。",
+    "articles": [
+      "heroes-bronze-jack-cost"
+    ]
+  },
+  {
     "slug": "aquamarine",
     "name": "競輪アクアマリン",
     "scope": "紹介記事の無料予想・平均払戻",
