@@ -1,5 +1,14 @@
 [
   {
+    "slug": "masters",
+    "name": "競輪マスターズ",
+    "scope": "紹介記事の払戻金・参加料金",
+    "summary": "松戸と西武園で示された払戻と収支の違いを検証。",
+    "articles": [
+      "masters-payout-vs-profit"
+    ]
+  },
+  {
     "slug": "heroes",
     "name": "競輪HEROES",
     "scope": "紹介記事の参加料金と収支",
