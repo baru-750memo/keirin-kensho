@@ -150,6 +150,7 @@
     },
     "relatedSlugs": [
       "sasebo-2026-mitani-final",
+      "uniform-number-class-guide",
       "race-tactics-watching-guide"
     ],
     "titleParts": [
@@ -694,17 +695,17 @@
   {
     "status": "reviewed",
     "date": "2026-12-05",
-    "updatedAt": "2026-12-15",
+    "updatedAt": "2026-12-17",
     "checkedAt": "2026-12-15",
     "slug": "uniform-number-class-guide",
     "category": "column",
-    "title": "競輪の車番と色一覧｜1番は白、7番は橙。7車と9車の違いは？",
+    "title": "競輪の色分け一覧｜車番1〜9の色と7車・9車の違い",
     "titleParts": [
-      "競輪の車番と色一覧｜",
-      "1番は白、7番は橙。",
-      "7車と9車の違いは？"
+      "競輪の色分け一覧｜",
+      "車番1〜9の色と",
+      "7車・9車の違い"
     ],
-    "summary": "競輪の車番は1白・2黒・3赤・4青・5黄・6緑・7橙（オレンジ）・8桃（ピンク）・9紫。通常の7車立ては1〜7番で、9車立てと同じ色を使います。",
+    "summary": "競輪のユニフォームとヘルメットは車番で色分けされます。1白・2黒・3赤・4青・5黄・6緑・7橙（オレンジ）までが通常の7車立て。9車立てでは8桃（ピンク）と9紫が加わります。",
     "image": "/images/journal/official-uniform-20261205.png",
     "alt": "KEIRIN.JP公式ガイド掲載の黄色5番車の選手写真",
     "sourceClass": "公式競輪初心者ガイド",
@@ -720,22 +721,26 @@
       {
         "label": "KEIRINなび ユニフォームの色分け",
         "url": "https://keirin.jp/pc/dfw/portal/guest/campaign/navi/2021/original.pdf#page=4"
+      },
+      {
+        "label": "日刊スポーツ｜12月16日の共同会見と車番",
+        "url": "https://www.nikkansports.com/m/public_race/news/amp/202612160001202.html"
+      },
+      {
+        "label": "日刊スポーツ｜12月16日の共同会見と車番",
+        "url": "https://www.nikkansports.com/m/public_race/news/amp/202612160001273.html"
       }
     ],
     "relatedSlugs": [
-      "keirin-blue-red-bell",
+      "gp2026-press-conference-dec16",
       "racecard-reading-guide",
-      "race-tactics-watching-guide",
-      "line-watching-guide"
+      "line-watching-guide",
+      "keirin-blue-red-bell"
     ],
     "sections": [
       {
-        "heading": "上着とヘルメットは選手の車番の目印",
-        "text": "公式ガイドは車番によってユニフォームとヘルメットを色分けしていると説明する。冒頭の写真には黄色の5番車が写っている。実況で車番が呼ばれたとき、映像の色と出走表の番号を照合すると位置が追いやすい。"
-      },
-      {
-        "heading": "9車立ての色を覚える",
-        "text": "公式の競輪なびの色分けを車番順に整理した。7車立てでは通常1〜7の色を使う。欠場等がある場合には現れる車番が連続しないこともあるため、出走表との照合が大切だ。",
+        "heading": "車番と色の早見表",
+        "text": "7車立てなら通常は7番の橙まで。欠場で選手が減った場合は、残った人数だけで判断せず、出走表にある車番を確認してください。",
         "table": {
           "headers": [
             "車番",
@@ -783,6 +788,68 @@
         "illustration": {
           "image": "/images/journal/official-uniform-colors-20261205.png",
           "alt": "公式競輪ガイドの9色のユニフォーム図"
+        }
+      },
+      {
+        "heading": "同じ橙でも、29日は尾崎、30日は吉田",
+        "text": "いわき平のグランプリで橙の7番を探すと、12月29日のガールズは尾崎睦、30日の男子は吉田拓矢。車番は選手固有の番号ではありません。12月16日の共同会見で発表された車番で、同じ色を着る選手を比べてみましょう。",
+        "table": {
+          "headers": [
+            "色",
+            "29日 女子",
+            "30日 男子"
+          ],
+          "rows": [
+            [
+              "白",
+              "佐藤水菜",
+              "古性優作"
+            ],
+            [
+              "黒",
+              "太田りゆ",
+              "犬伏湧也"
+            ],
+            [
+              "赤",
+              "児玉碧衣",
+              "山口拳矢"
+            ],
+            [
+              "青",
+              "梅川風子",
+              "眞杉匠"
+            ],
+            [
+              "黄",
+              "吉川美穂",
+              "石原颯"
+            ],
+            [
+              "緑",
+              "山原さくら",
+              "松浦悠士"
+            ],
+            [
+              "橙",
+              "尾崎睦",
+              "吉田拓矢"
+            ],
+            [
+              "桃",
+              "―",
+              "深谷知広"
+            ],
+            [
+              "紫",
+              "―",
+              "脇本雄太"
+            ]
+          ]
+        },
+        "illustration": {
+          "image": "/images/journal/male17-20261217.jpg",
+          "alt": "12月16日の共同会見。右端は古性優作、左端は脇本雄太（日刊スポーツ・足立雅史撮影）"
         }
       },
       {
@@ -1634,6 +1701,7 @@
     },
     "relatedSlugs": [
       "line-watching-guide",
+      "uniform-number-class-guide",
       "racecard-reading-guide",
       "sasebo-2026-mitani-final"
     ],
@@ -2117,6 +2185,7 @@
     },
     "relatedSlugs": [
       "line-watching-guide",
+      "uniform-number-class-guide",
       "ticket-screen",
       "hit-and-return"
     ],
