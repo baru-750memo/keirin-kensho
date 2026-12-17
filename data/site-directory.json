@@ -1,5 +1,14 @@
 [
   {
+    "slug": "charikatsu",
+    "name": "チャリ活",
+    "scope": "紹介記事の的中率と黒字率",
+    "summary": "高松11Rの払戻と無料5戦の黒字件数を照合。",
+    "articles": [
+      "charikatsu-hit-vs-win"
+    ]
+  },
+  {
     "slug": "masters",
     "name": "競輪マスターズ",
     "scope": "紹介記事の払戻金・参加料金",
