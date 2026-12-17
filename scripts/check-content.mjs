@@ -4,10 +4,10 @@ import {createHash} from 'node:crypto';
 import {articles,sites,search,articleHref,relatedArticles} from '../lib/content.ts';
 import {validateSettings} from '../lib/settings.ts';
 assert.equal(new Set(articles.map(articleHref)).size,articles.length);
-assert.equal(articles.length,70);
+assert.equal(articles.length,72);
 assert(articles.every(a=>a.status==='reviewed'));
 const journal=articles.filter(a=>['news','column'].includes(a.category));
-assert.equal(journal.length,37);
+assert.equal(journal.length,38);
 assert.equal(new Set(journal.map(a=>a.image)).size,journal.length);
 for(const a of journal){assert(a.sections.length>=4);assert(!a.image.includes('category-'));for(const s of a.sections)if(s.table)assert(s.table.rows.every(row=>row.length===s.table.headers.length));}
 assert.equal(30000-12000-10000,8000);
@@ -125,3 +125,9 @@ assert.equal(rate(109,157),69.4);assert.equal(rate(44,92),47.8);assert.equal(rat
 assert.equal(articles.find(a=>a.slug==='insight-monogatari-trial-audit').sections[0].table.rows[3][2],(833600-21*(60*100+12000)).toLocaleString('ja-JP')+'円');
 
 assert.equal((73/105*100).toFixed(1),'69.5');
+
+const impact=articles.find(a=>a.slug==='keirin-impact-return-audit');
+const payouts=impact.sections[2].table.rows.map(row=>Number(row[1].replace(/[,円]/g,'')));
+assert.equal(payouts[0]+payouts[1]+payouts[2],payouts[3]);
+assert.equal(payouts[3]-1640960,50000);
+assert.equal(impact.sections[0].table.rows[2][1],(1640960/90000*100).toLocaleString('ja-JP',{maximumFractionDigits:1})+'％');

@@ -1,5 +1,14 @@
 [
   {
+    "slug": "keirin-impact",
+    "name": "競輪インパクト",
+    "scope": "紹介記事の総合成績",
+    "summary": "9戦の回収率と個別の払戻額を検算。",
+    "articles": [
+      "keirin-impact-return-audit"
+    ]
+  },
+  {
     "slug": "charikatsu",
     "name": "チャリ活",
     "scope": "紹介記事の的中率と黒字率",
