@@ -1,5 +1,14 @@
 [
   {
+    "slug": "topgear",
+    "name": "トップギア",
+    "scope": "紹介記事の総合表と伊東の払戻",
+    "summary": "掲載の回収率768.2％と投資・払戻から求めた583.3％の差を検証。",
+    "articles": [
+      "topgear-return-audit"
+    ]
+  },
+  {
     "slug": "keirin-impact",
     "name": "競輪インパクト",
     "scope": "紹介記事の総合成績",
