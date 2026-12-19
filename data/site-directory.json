@@ -1,5 +1,14 @@
 [
   {
+    "slug": "olympia",
+    "name": "競輪オリンピア",
+    "scope": "紹介記事のレース番号と払戻",
+    "summary": "6月20日の7Rと11Rを照合。4万800円に一致するのは11R。",
+    "articles": [
+      "olympia-nagoya-race-audit"
+    ]
+  },
+  {
     "slug": "topgear",
     "name": "トップギア",
     "scope": "紹介記事の総合表と伊東の払戻",

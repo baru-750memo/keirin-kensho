@@ -1,5 +1,137 @@
 [
   {
+    "slug": "olympia-nagoya-race-audit",
+    "category": "media",
+    "date": "2026-12-19",
+    "status": "reviewed",
+    "image": "/images/site-audits/ol19-3-20261219.png",
+    "alt": "紹介記事の無料予想結果表。6月20日の欄は名古屋11R",
+    "sourceClass": "紹介記事の本文・集計表と当日の3連単払戻を照合",
+    "source": {
+      "label": "競輪予想サイト解体新書｜競輪オリンピア",
+      "url": "https://www.centresource.com/keirin-orinpia/"
+    },
+    "sources": [
+      {
+        "label": "Kドリームス｜2023年6月20日 名古屋の払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/06/20/"
+      },
+      {
+        "label": "Kドリームス｜7月6日 武雄の払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/07/06/"
+      },
+      {
+        "label": "競輪オリンピア｜特商法表記",
+        "url": "https://keirin-olympia.com/outline"
+      },
+      {
+        "label": "競輪オリンピア｜利用規約",
+        "url": "https://keirin-olympia.com/rule"
+      }
+    ],
+    "relatedSlugs": [
+      "korokuri-ken-referral-audit",
+      "topgear-return-audit",
+      "rollover-accounting"
+    ],
+    "titleParts": [
+      "競輪オリンピアの",
+      "無料予想を照合｜",
+      "4万800円は",
+      "名古屋7Rか11Rか"
+    ],
+    "title": "競輪オリンピアの無料予想を照合｜4万800円は名古屋7Rか11Rか",
+    "summary": "2023年6月20日の名古屋11Rです。競輪予想サイト解体新書の分析本文は7Rとしていますが、掲載の3連単7−5−3と払戻4万800円に合うのは結果表の11Rです。",
+    "updatedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "sections": [
+      {
+        "heading": "結果表は11R、分析本文は7R",
+        "text": "同じ名古屋でも翌21日の結果表は7R。日付を20日に固定し、記事が買い目の分析に使ったレースを追うと、表と本文で番号が変わってしまう。これでは本文の案内どおりに結果を探しても的中を確認できない。"
+      },
+      {
+        "heading": "1点2,000円で照合すると差は明白",
+        "text": "掲載された5点はすべて7番車が1着。7Rは1番車が勝っており、どの組み合わせも外れる。11Rなら100円あたり2,040円の20口で40,800円になる。紹介メディアは分析対象の番号を訂正すべきだ。この不一致だけで予想サイトによる実績の捏造とは判断できない。",
+        "table": {
+          "headers": [
+            "6月20日",
+            "3連単",
+            "100円の払戻",
+            "掲載5点の払戻"
+          ],
+          "rows": [
+            [
+              "名古屋7R",
+              "1−4−5",
+              "1,240円",
+              "0円"
+            ],
+            [
+              "名古屋11R",
+              "7−5−3",
+              "2,040円",
+              "40,800円"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "無料5戦の回収率246％は計算が合う",
+        "text": "結果表の5戦を古い順に足すと、40,800円＋12,000円＋24,200円＋0円＋46,200円で123,200円。外れた日も含めて投資は50,000円。差額は73,200円、回収率は246.4％で、整数表示と一致する。これは掲載分の集計で、全配信の収支は分からない。"
+      },
+      {
+        "heading": "武雄の15万2,640円は手取りか",
+        "text": "7月6日の有料プラン「約束」は武雄5Rから6Rへの転がし。5Rの7−2−5は100円あたり2,410円で、2,000円分なら48,200円。6Rの1−5−4は1,590円。最終払戻152,640円から逆算すると的中分は9,600円になる。途中の48,200円を最終払戻に足せば、再投資した資金を二重に数えてしまう。"
+      },
+      {
+        "heading": "掲載例だけで継続的に稼げるとは言えない",
+        "text": "オリンピアの料金表は50ptが5,000円。規約では退会時に残ったポイントが失効し、返金・換金はできない。無料5戦と有料の成功例から、情報料を払い続けた場合まで利益が出ると結論づけるのは飛躍だ。配信前の記録、見送った回を含む全提供履歴、実際に支払った情報料がなければ、利用者の収支は再現できない。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ol19-3-20261219",
+        "publicFile": "/images/site-audits/ol19-3-20261219.png",
+        "alt": "結果表の6月20日欄は名古屋11R、7−5−3。",
+        "caption": "結果表の6月20日欄は名古屋11R、7−5−3。",
+        "sourcePageUrl": "https://www.centresource.com/keirin-orinpia/",
+        "capturedAt": "2026-12-19",
+        "rightsBasis": "許諾申告あり。解説に必要な箇所を引用。",
+        "afterHeading": "結果表は11R、分析本文は7R"
+      },
+      {
+        "id": "ol19-text-20261219",
+        "publicFile": "/images/site-audits/ol19-text-20261219.png",
+        "alt": "買い目を説明する本文では同じ6月20日を名古屋7Rと記載。",
+        "caption": "買い目を説明する本文では同じ6月20日を名古屋7Rと記載。",
+        "sourcePageUrl": "https://www.centresource.com/keirin-orinpia/",
+        "capturedAt": "2026-12-19",
+        "rightsBasis": "許諾申告あり。解説に必要な箇所を引用。",
+        "afterHeading": "1点2,000円で照合すると差は明白"
+      },
+      {
+        "id": "ol19-4-20261219",
+        "publicFile": "/images/site-audits/ol19-4-20261219.png",
+        "alt": "5戦4勝1敗の集計欄。投資5万円、払戻12万3,200円。",
+        "caption": "5戦4勝1敗の集計欄。投資5万円、払戻12万3,200円。",
+        "sourcePageUrl": "https://www.centresource.com/keirin-orinpia/",
+        "capturedAt": "2026-12-19",
+        "rightsBasis": "許諾申告あり。解説に必要な箇所を引用。",
+        "afterHeading": "無料5戦の回収率246％は計算が合う"
+      },
+      {
+        "id": "ol19-6-20261219",
+        "publicFile": "/images/site-audits/ol19-6-20261219.png",
+        "alt": "武雄5Rから6Rへの転がし。表の金額は払戻金。",
+        "caption": "武雄5Rから6Rへの転がし。表の金額は払戻金。",
+        "sourcePageUrl": "https://www.centresource.com/keirin-orinpia/",
+        "capturedAt": "2026-12-19",
+        "rightsBasis": "許諾申告あり。解説に必要な箇所を引用。",
+        "afterHeading": "武雄の15万2,640円は手取りか"
+      }
+    ]
+  },
+  {
     "slug": "topgear-return-audit",
     "category": "media",
     "date": "2026-12-18",
