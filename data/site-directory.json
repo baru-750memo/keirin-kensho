@@ -1,5 +1,14 @@
 [
   {
+    "slug": "takarabako",
+    "name": "ケイリン宝箱",
+    "scope": "紹介記事の7戦の集計",
+    "summary": "無料5戦と有料の最終払戻の合計は、総合表を10,600円上回る。",
+    "articles": [
+      "takarabako-return-audit"
+    ]
+  },
+  {
     "slug": "olympia",
     "name": "競輪オリンピア",
     "scope": "紹介記事のレース番号と払戻",
