@@ -16,14 +16,19 @@ const conditions:Record<string,string> = {
 };
 
 export function SiteChoices(){
-  return <div className="site-choices">{sites.map(site=>
-    <div className="site-choice" key={site.slug}>
-      <a href={`/check/${site.slug}/`} className="choice-review">
-        <img src={site.logo} style={{backgroundColor:site.logoBackground}} alt="" width="88" height="44"/>
-        <span><b>{site.name}</b> <u>料金・規約を読む</u></span>
-        <small>{conditions[site.slug]}</small>
-      </a>
-      <a className="choice-action" data-referral={site.slug} href={site.referralUrl} target="_blank" rel="sponsored noopener noreferrer" aria-label={site.name+'の公式サイトを開く（広告・新しいタブ）'}>公式へ ↗<small>広告</small></a>
-    </div>
-  )}</div>
+  return <div className="review-path">
+    <p className="review-disclosure">広告を含みます。情報料と車券代は別です。掲載順は成績順ではありません。</p>
+    <div className="review-trio">{sites.map(site=>
+      <div className="review-option" key={site.slug}>
+        <a href={'/check/'+site.slug+'/'} className="review-detail">
+          <img src={site.screen} alt="" loading="lazy"/>
+          <div><strong>{site.name}</strong><small>{conditions[site.slug]}</small>
+          <small>購入ポイント期限　{site.slug==='shiva'?'30':'180'}日</small>
+          <b>検証記事を読む →</b></div>
+        </a>
+        <a className="review-visit" data-referral={site.slug} data-placement="comparison_cards" href={site.referralUrl} target="_blank" rel="sponsored noopener noreferrer" aria-label={site.name+'の公式で登録条件を確認（広告・新しいタブ）'}>公式で登録条件を確認 ↗</a>
+      </div>
+    )}</div>
+    <a className="review-all" href="/sites/#returns">3サイトの回収率・料金・退会条件を比較 →</a>
+  </div>
 }

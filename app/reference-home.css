@@ -55,3 +55,68 @@ img.editorial-photo[src*="wakimoto"]{object-fit:contain!important;background:#17
 
 /* ponytail: 引用語は一まとまりで改行。画面幅より長い引用だけ内部で折り返す。 */
 .article-heading h1 .headline-phrase{display:inline-block;width:max-content;max-width:100%;vertical-align:bottom}
+
+/* Grand Prix special and reader navigation */
+.gp-page{max-width:1060px;width:92%;margin:28px auto 96px;color:#132b28;line-height:1.8}
+.gp-page a,.review-all{color:#006552;font-weight:700;text-underline-offset:4px}
+.gp-page a:hover,.review-path a:hover{text-decoration:underline}
+.gp-back{display:inline-block;margin-bottom:18px;font-size:14px}
+.gp-page>header{background:#0a2021;color:white;border-radius:18px;overflow:hidden}
+.gp-page>header b{display:block;color:#9fedcb;font-size:13px;letter-spacing:.1em;margin:26px 5% 0}
+.gp-page>header h1{font-size:clamp(23px,5vw,54px);margin:4px 5%;line-height:1.35;color:white;font-weight:900}
+.gp-page>header p{margin:8px 5% 22px}
+.gp-page>header img{display:block;width:100%;height:auto}
+.gp-nav,.gp-guide{display:flex;flex-wrap:wrap;gap:8px;margin:18px auto}
+.gp-nav a,.gp-guide a{background:#d8f1e7;padding:11px 5px;border-radius:8px;flex:auto;text-align:center;font-size:clamp(12px,2vw,16px)}
+.gp-page>section{background:white;margin:20px 0;padding:clamp(15px,3.2vw,36px);border-radius:16px;scroll-margin-top:104px}
+.gp-page h2,.review-recommend h2{font-size:clamp(20px,3vw,28px);line-height:1.45;margin:0 0 15px;font-weight:900;border-left:5px solid #008269;padding-left:12px}
+.gp-page table{width:100%;border-collapse:collapse;font-size:clamp(11px,2.95vw,16px);margin:18px 0;font-variant-numeric:tabular-nums}
+.gp-page th,.gp-page td{padding:10px 2px;text-align:center;border-bottom:1px solid #dee6e3}
+.gp-page thead{background:#163333;color:white}
+.gp-page tbody tr:nth-child(even){background:#f1f6f4}
+.gp-days,.review-trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:20px auto}
+.gp-days a{display:flex;flex-direction:column;padding:18px;background:#102927;color:white;border-radius:12px}
+.gp-days strong{font-size:22px}.gp-days span{font-size:14px;margin-bottom:12px}.gp-days b,.gp-days em{color:#9ff0ce;font-style:normal}.gp-days em{margin-top:auto;font-size:14px}
+.gp-promo{display:flex;align-items:center;justify-content:space-between;gap:16px;background:#102926;color:white;margin:0 auto 20px;padding:22px 4%;border-bottom:4px solid #21cd94}
+.gp-promo>a{color:white;font-weight:900;font-size:20px;line-height:1.5}
+.gp-promo small{display:block;font:700 11px/2 system-ui;color:#8cf5c8;letter-spacing:.13em}
+.gp-promo nav{display:flex;gap:9px;flex:1;max-width:590px}
+.gp-promo nav a{flex:1;display:grid;text-align:center;align-content:center;min-height:60px;background:#203e3a;color:#fff;border-radius:9px;font-size:14px;font-weight:700}
+.gp-promo nav b{color:#97f7c9;font:750 15px/1.6 system-ui}
+.gp-promo nav a:hover{background:#006752}
+.gp-inline{display:block;border-radius:10px;padding:14px 18px;margin:20px 0;background:#dcf5e9;color:#005944!important;font-weight:900}
+.review-recommend{margin:34px 0;padding:20px 0;border-top:1px solid #d5e1de}
+.review-path .review-disclosure{font-size:13px;color:#4d625e;line-height:1.65;margin:8px 0}
+.review-option{background:#fff;display:flex;flex-direction:column;border:1px solid #d9e4e1;border-radius:14px;padding:12px;min-width:0}
+.review-path a.review-detail{display:block;color:#132b28;text-decoration:none;flex:1}
+.review-path .review-detail img{width:100%;height:clamp(105px,12vw,164px);object-fit:cover;object-position:center 12%;border-radius:8px;margin:0;display:block}
+.review-detail strong{display:block;font:900 23px/1.4 system-ui,sans-serif;margin-top:10px}
+.review-detail small{display:block;font-size:13px;line-height:1.65;color:#485854;font-weight:500}
+.review-detail b{display:block;color:#006551;font-size:14px;margin:9px 0}
+.review-path a.review-visit{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;margin-top:6px;background:#006a54;color:white;font-weight:900;font-size:14px;border-radius:9px;text-decoration:none;padding:6px}
+.review-path a.review-visit:hover{background:#004939}
+.review-path a.review-all{display:block;text-align:center;font-size:15px;color:#006551;text-decoration:underline}
+.home-page .hero-copy .hero-link{width:fit-content;padding:10px 18px;background:#a6f7d4;color:#072c25;border:0;border-radius:8px;text-shadow:none}
+.home-page .hero-copy .hero-link span{color:inherit}
+@media(max-width:760px){
+ .gp-promo{display:block;padding:15px}.gp-promo nav{margin-top:12px;max-width:none}.gp-promo nav a{font-size:12px}
+ .gp-days,.review-trio{grid-template-columns:1fr;gap:10px}
+ .gp-days a{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;align-items:center;padding:13px}
+ .gp-days strong{font-size:18px}.gp-days span{grid-column:1/-1;margin:0}.gp-days em{grid-column:1/-1}
+ .review-path a.review-detail{display:grid;align-items:center;grid-template-columns:30% 1fr;gap:12px}
+ .review-path .review-detail img{height:108px}.review-detail strong{margin:0;font-size:21px}.review-detail b{margin:3px 0}
+ .gp-page>header p{font-size:14px}.gp-nav{gap:5px}.gp-nav a{padding:12px 3px}
+ .review-option{padding:11px}.review-path a.review-visit{margin-top:10px}
+}
+
+.hero-shortcuts{display:flex;align-items:center;gap:12px}
+.home-page .hero-shortcuts a:last-child:not(:first-child){border:1px solid #ffffff91;border-radius:8px;background:#091f21ab;color:white;font-weight:900;font-size:14px;padding:11px 16px}
+.home-page .hero-shortcuts a.hero-link{margin:0;min-height:44px;display:inline-flex;align-items:center}
+.home-page .hero-copy:has(.hero-shortcuts) h1{font-size:clamp(26px,3.6vw,52px);line-height:1.13}
+.ed-news h3 span{display:inline-block;max-width:100%}
+#selected-sites{scroll-margin-top:80px}
+@media(max-width:600px){
+.home-page .hero-shortcuts{gap:6px}
+.home-page .hero-shortcuts a.hero-link,.home-page .hero-shortcuts a:last-child:not(:first-child){font-size:12px;padding:10px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+.home-page .hero-copy:has(.hero-shortcuts){width:calc(100% - 35px)}
+}

@@ -28,7 +28,7 @@ export function Analytics() {
   useEffect(() => {
     if (!enabled) return;
     const page = path.replace(/\/?$/, '/');
-    const article = /^\/(check|media|news|guide|column)\/[a-z0-9-]+\/$/;
+    const article = /^\/(?:(check|media|news|guide|column)\/[a-z0-9-]+|gp2026)\/$/;
     if (page === '/sites/') {
       if (source.current === null && document.referrer) {
         const from = new URL(document.referrer);
@@ -43,6 +43,7 @@ export function Analytics() {
       if (!link || !link.dataset.referral) return;
       gtag('event', 'referral_' + link.dataset.referral, {
         source_article: source.current || page,
+        link_placement: link.dataset.placement || (link.closest('.sticky-site-banner') ? 'sticky' : 'article'),
         page_location: location.origin + page,
         send_to: id
       });

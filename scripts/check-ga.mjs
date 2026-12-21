@@ -28,10 +28,10 @@ try {
   const comparison = [...all(article,'/sites/'),...all(article,'/sites/')].sort();
   assert.deepEqual(await click(),comparison);
   assert.deepEqual(await click(),[...comparison,...comparison].sort());
-  for (const path of ['/',article,'/check/shiva/','/check/ridex/']) {
+  for (const path of ['/','/gp2026/','/media/oudou-aomori-return-audit/','/check/mega-dream-price-terms-audit/',article,'/check/shiva/','/check/ridex/']) {
     await page.goto(origin+path);
     await page.waitForFunction(()=>window.dataLayer?.length);
-    assert.deepEqual(await click(),path==='/' ? all('/','/') : Array(2).fill(['referral_'+path.split('/')[2],path,origin+path]));
+    assert.deepEqual(await click(),['/','/gp2026/','/media/oudou-aomori-return-audit/','/check/mega-dream-price-terms-audit/'].includes(path) ? all(path,path) : Array(2).fill(['referral_'+path.split('/')[2],path,origin+path]));
   }
   console.log('PASS: home, all reviews, comparison attribution, source links excluded. No external requests sent.');
 } finally { await browser.close(); }
