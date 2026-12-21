@@ -40,7 +40,14 @@
       "olympia-nagoya-race-audit"
     ],
     "screenHost": "keirin-olympia.com",
-    "screenDate": "2026-12-21"
+    "screenDate": "2026-12-21",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "営業継続を確認できず",
+      "note": "公式トップは表示されますが、実績欄で確認できた最後の日付は5月31日です。みんちゃりは2026年8月、実績更新と営業活動を確認できなかったことから閉鎖と判断しています。これは紹介媒体の判断で、運営側の終了発表ではありません。",
+      "report": "https://minchari.com/keirin-olympia/",
+      "lastResult": "5月31日"
+    }
   },
   {
     "slug": "topgear",
@@ -67,7 +74,14 @@
       "keirin-impact-return-audit"
     ],
     "screenHost": "impact-k.com",
-    "screenDate": "2026-12-21"
+    "screenDate": "2026-12-21",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "営業継続を確認できず",
+      "note": "公式トップは表示されますが、実績欄で確認できた最後の日付は2026年7月12日です。みんちゃりは2026年8月、実績更新と営業活動を確認できなかったことから閉鎖と判断しています。これは紹介媒体の判断で、運営側の終了発表ではありません。",
+      "report": "https://minchari.com/impact-k/",
+      "lastResult": "2026年7月12日"
+    }
   },
   {
     "slug": "charikatsu",
@@ -138,7 +152,14 @@
       "rich-monthly-hit-rate-audit"
     ],
     "screenHost": "keirin-richi.net",
-    "screenDate": "2026-12-21"
+    "screenDate": "2026-12-21",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "営業継続を確認できず",
+      "note": "公式トップは表示されますが、実績欄で確認できた最後の日付は9月30日です。みんちゃりは2026年10月、実績更新と営業活動を確認できなかったことから閉鎖と判断しています。これは紹介媒体の判断で、運営側の終了発表ではありません。",
+      "report": "https://minchari.com/keirin-richi/",
+      "lastResult": "9月30日"
+    }
   },
   {
     "slug": "maison",
