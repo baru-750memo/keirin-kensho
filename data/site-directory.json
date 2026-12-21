@@ -8,7 +8,12 @@
       "oudou-aomori-return-audit"
     ],
     "screenHost": "k-royal.net",
-    "archiveSource": "https://minchari.com/k-royal/"
+    "archiveSource": "https://minchari.com/k-royal/",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "旧URLに接続できず",
+      "note": "旧ドメインの接続先を取得できませんでした。みんちゃりは2025年11月に営業実績を確認できず、閉鎖と判断しています。"
+    }
   },
   {
     "slug": "takarabako",
@@ -19,7 +24,12 @@
       "takarabako-return-audit"
     ],
     "screenHost": "keirinbox.com",
-    "archiveSource": "https://minchari.com/keirinbox/"
+    "archiveSource": "https://minchari.com/keirinbox/",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "旧URLはドメイン販売業者へ転送",
+      "note": "旧URLからドメイン販売業者のHugeDomainsに転送されました。転送先はケイリン宝箱の会員ページではありません。"
+    }
   },
   {
     "slug": "olympia",
@@ -40,8 +50,13 @@
     "articles": [
       "topgear-return-audit"
     ],
-    "screenHost": "keirin-olympia.com",
-    "archiveSource": "https://minchari.com/keirin-topgear/"
+    "screenHost": "keirin-topgear.com",
+    "archiveSource": "https://minchari.com/keirin-topgear/",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "旧URLに接続できず",
+      "note": "旧ドメインの接続先を取得できませんでした。みんちゃりは2025年11月に営業実績を確認できず、閉鎖と判断しています。"
+    }
   },
   {
     "slug": "keirin-impact",
@@ -62,8 +77,13 @@
     "articles": [
       "charikatsu-hit-vs-win"
     ],
-    "screenHost": "keirin-topgear.com",
-    "archiveSource": "https://minchari.com/charikatu/"
+    "screenHost": "charikatu.net",
+    "archiveSource": "https://minchari.com/charikatu/",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "旧ドメインに期限切れ表示",
+      "note": "旧URLにはドメインの期限切れを知らせる英文と広告が表示され、競輪予想やログイン画面はありません。ドメインの期限切れとサービスの終了日は区別しています。"
+    }
   },
   {
     "slug": "masters",
@@ -73,8 +93,14 @@
     "articles": [
       "masters-payout-vs-profit"
     ],
-    "screenHost": "impact-k.com",
-    "archiveSource": "https://minchari.com/keirin-masters/"
+    "screenHost": "keirin-masters.com",
+    "archiveSource": "https://minchari.com/keirin-masters/",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "10月31日付で従来サービス終了の告知あり",
+      "note": "競輪マスターズ名義のLINE告知画像に、運営体制の変更と10月31日での従来サービス終了が明記されています。みんちゃりも2026年10月31日に通知を受けたと記録しています。旧トップはエラー（503）を返しました。告知の全文や、その後の別サービスの運営状況までは確認できません。",
+      "notice": "https://keirin-guide.jp/keirin-ride-x"
+    }
   },
   {
     "slug": "heroes",
@@ -95,8 +121,13 @@
     "articles": [
       "aquamarine-average-payout-audit"
     ],
-    "screenHost": "charikatu.net",
-    "archiveSource": "https://minchari.com/keirin-aquamarine/"
+    "screenHost": "keirin-aquamarine.net",
+    "archiveSource": "https://minchari.com/keirin-aquamarine/",
+    "availability": {
+      "date": "2026-12-21",
+      "label": "旧サイトは接続エラー",
+      "note": "旧URLは接続がタイムアウトし、エラー（522）を確認しました。みんちゃりは2026年8月にアクセスできないことを理由に閉鎖と判断しています。一時的な障害でも同じエラーは起こります。"
+    }
   },
   {
     "slug": "rich",

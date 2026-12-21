@@ -129,3 +129,10 @@ img.editorial-photo[src*="wakimoto"]{object-fit:contain!important;background:#17
 .review-screen a img,.directory-card .directory-screen img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0}
 .directory-screen{margin-bottom:14px;border-radius:10px;overflow:hidden}
 .directory-card .directory-screen img{height:160px}
+
+.service-status{margin:16px 0;padding:16px 18px;background:#fff6e8;border-left:4px solid #b76316;border-radius:4px 12px 12px 4px;color:#443122;line-height:1.7;font-size:15px}
+.service-status strong,.service-status small{display:block;color:#833e0c}
+.service-status small{font-size:12px;margin-top:4px}
+.service-status p{margin:8px 0 0}
+.service-status a{display:inline-block;margin-top:10px;color:#006552;text-decoration:underline}
+.directory-card .service-status{padding:10px 12px;margin:10px 0;font-size:14px}

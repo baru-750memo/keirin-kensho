@@ -103,6 +103,7 @@ assert.equal(articles.find(a=>a.slug==='trillion-kaitaishinsho-rate-audit').sect
 
 const directory=JSON.parse(readFileSync('data/site-directory.json','utf8'));
 assert.equal(new Set(directory.map(s=>s.slug)).size,directory.length);
+assert.equal(new Set(directory.map(s=>s.screenHost)).size,directory.length,'Duplicate screen domain: check site assignment');
 for(const site of directory){
  assert(site.screenHost && Boolean(site.screenDate)!==Boolean(site.archiveSource),`Missing screen date or archive source: ${site.slug}`);
  assert.equal(readFileSync(`public/images/site-tops/${site.slug}.webp`).toString('ascii',8,12),'WEBP',site.slug);
