@@ -6,7 +6,13 @@ export function ReviewScreen({slug}:{slug:string}){
  if(!entry)return null;
  const src='/images/site-tops/'+entry.slug+'.webp';
  return <figure className="review-screen">
-  <figcaption><strong>{entry.name}</strong><span>{entry.screenHost?<>公式トップ画面 ｜ {entry.screenHost} <time style={{whiteSpace:'nowrap'}} dateTime="2026-12-21">（2026年12月21日）</time></>:'紹介記事の掲載画像（過去資料）'}</span></figcaption>
+  <figcaption>
+   <strong>{entry.name}</strong>
+   <span>{entry.archiveSource?'旧トップ画面':'公式トップ画面'} ｜ {entry.screenHost}</span>
+   {entry.archiveSource
+    ? <small>撮影日不明・<a href={entry.archiveSource} target="_blank" rel="noopener noreferrer">みんちゃり掲載の保存画像 ↗</a></small>
+    : <time dateTime={entry.screenDate}>撮影日 {entry.screenDate}</time>}
+  </figcaption>
   <a href={src} target="_blank" rel="noopener noreferrer"><img src={src} alt={entry.name+'の掲載画面'}/><span>画像を拡大 ↗</span></a>
  </figure>
 }

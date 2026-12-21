@@ -6,7 +6,9 @@
     "summary": "無料分の利益52,200円のうち47,400円が大宮7R。参加料5万円の有料例も検算。",
     "articles": [
       "oudou-aomori-return-audit"
-    ]
+    ],
+    "screenHost": "k-royal.net",
+    "archiveSource": "https://minchari.com/k-royal/"
   },
   {
     "slug": "takarabako",
@@ -15,7 +17,9 @@
     "summary": "無料5戦と有料の最終払戻の合計は、総合表を10,600円上回る。",
     "articles": [
       "takarabako-return-audit"
-    ]
+    ],
+    "screenHost": "keirinbox.com",
+    "archiveSource": "https://minchari.com/keirinbox/"
   },
   {
     "slug": "olympia",
@@ -25,7 +29,8 @@
     "articles": [
       "olympia-nagoya-race-audit"
     ],
-    "screenHost": "keirin-olympia.com"
+    "screenHost": "keirin-olympia.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "topgear",
@@ -34,7 +39,9 @@
     "summary": "掲載の回収率768.2％と投資・払戻から求めた583.3％の差を検証。",
     "articles": [
       "topgear-return-audit"
-    ]
+    ],
+    "screenHost": "keirin-olympia.com",
+    "archiveSource": "https://minchari.com/keirin-topgear/"
   },
   {
     "slug": "keirin-impact",
@@ -44,7 +51,8 @@
     "articles": [
       "keirin-impact-return-audit"
     ],
-    "screenHost": "impact-k.com"
+    "screenHost": "impact-k.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "charikatsu",
@@ -53,7 +61,9 @@
     "summary": "高松11Rの払戻と無料5戦の黒字件数を照合。",
     "articles": [
       "charikatsu-hit-vs-win"
-    ]
+    ],
+    "screenHost": "keirin-topgear.com",
+    "archiveSource": "https://minchari.com/charikatu/"
   },
   {
     "slug": "masters",
@@ -62,7 +72,9 @@
     "summary": "松戸と西武園で示された払戻と収支の違いを検証。",
     "articles": [
       "masters-payout-vs-profit"
-    ]
+    ],
+    "screenHost": "impact-k.com",
+    "archiveSource": "https://minchari.com/keirin-masters/"
   },
   {
     "slug": "heroes",
@@ -72,7 +84,8 @@
     "articles": [
       "heroes-bronze-jack-cost"
     ],
-    "screenHost": "keirin-heroes.com"
+    "screenHost": "keirin-heroes.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "aquamarine",
@@ -81,7 +94,9 @@
     "summary": "無料5戦の明細と総合表の平均払戻を照合。",
     "articles": [
       "aquamarine-average-payout-audit"
-    ]
+    ],
+    "screenHost": "charikatu.net",
+    "archiveSource": "https://minchari.com/keirin-aquamarine/"
   },
   {
     "slug": "rich",
@@ -90,7 +105,9 @@
     "summary": "総合105戦73勝から求めた的中率と掲載値を照合。",
     "articles": [
       "rich-monthly-hit-rate-audit"
-    ]
+    ],
+    "screenHost": "keirin-richi.net",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "maison",
@@ -101,7 +118,8 @@
       "maison-price-terms-audit",
       "paid-prediction-promoter-connections"
     ],
-    "screenHost": "k-mai.net"
+    "screenHost": "k-mai.net",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "charista",
@@ -111,7 +129,8 @@
     "articles": [
       "charista-price-terms-audit"
     ],
-    "screenHost": "chari-sta.com"
+    "screenHost": "chari-sta.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "spark",
@@ -121,7 +140,8 @@
     "articles": [
       "spark-price-terms-audit"
     ],
-    "screenHost": "keirin-spark.net"
+    "screenHost": "keirin-spark.net",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "mega-dream",
@@ -131,7 +151,8 @@
     "articles": [
       "mega-dream-price-terms-audit"
     ],
-    "screenHost": "www.mega-dream.net"
+    "screenHost": "www.mega-dream.net",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "trillion",
@@ -141,7 +162,8 @@
     "articles": [
       "trillion-kaitaishinsho-rate-audit"
     ],
-    "screenHost": "trillionkeirin.com"
+    "screenHost": "trillionkeirin.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "clear-racer",
@@ -152,7 +174,8 @@
       "clear-racer-kaitaishinsho-evidence-audit",
       "paid-prediction-promoter-connections"
     ],
-    "screenHost": "clear-racer.com"
+    "screenHost": "clear-racer.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "rio",
@@ -165,7 +188,8 @@
       "paid-promoter-teams-and-contact",
       "paid-prediction-promoter-connections"
     ],
-    "screenHost": "yoso-site.com"
+    "screenHost": "yoso-site.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "shura",
@@ -177,7 +201,8 @@
       "paid-promoter-teams-and-contact",
       "paid-prediction-promoter-connections"
     ],
-    "screenHost": "keirin-racesite.com"
+    "screenHost": "keirin-racesite.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "military",
@@ -188,7 +213,8 @@
       "military-kaitaishinsho-rate-audit",
       "paid-prediction-promoter-connections"
     ],
-    "screenHost": "k-keirin.com"
+    "screenHost": "k-keirin.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "heaven",
@@ -199,7 +225,8 @@
       "heaven-kaitaishinsho-return-audit",
       "paid-prediction-promoter-connections"
     ],
-    "screenHost": "yosou-keirin.net"
+    "screenHost": "yosou-keirin.net",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "strike",
@@ -210,7 +237,8 @@
       "strike-price-operator-audit",
       "paid-promoter-teams-and-contact"
     ],
-    "screenHost": "keirin-strike.com"
+    "screenHost": "keirin-strike.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "grandslam",
@@ -220,7 +248,8 @@
     "articles": [
       "grandslam-kaitaishinsho-rate-audit"
     ],
-    "screenHost": "keirin-grandslam.com"
+    "screenHost": "keirin-grandslam.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "gokuraku",
@@ -230,7 +259,8 @@
     "articles": [
       "gokuraku-price-terms-audit"
     ],
-    "screenHost": "k-gokuraku.com"
+    "screenHost": "k-gokuraku.com",
+    "screenDate": "2026-12-21"
   },
   {
     "slug": "monogatari",
@@ -241,6 +271,7 @@
       "monogatari-price-results-audit",
       "insight-monogatari-trial-audit"
     ],
-    "screenHost": "keirin-monogatari.com"
+    "screenHost": "keirin-monogatari.com",
+    "screenDate": "2026-12-21"
   }
 ]

@@ -103,7 +103,10 @@ assert.equal(articles.find(a=>a.slug==='trillion-kaitaishinsho-rate-audit').sect
 
 const directory=JSON.parse(readFileSync('data/site-directory.json','utf8'));
 assert.equal(new Set(directory.map(s=>s.slug)).size,directory.length);
-for(const site of directory){assert(site.articles.length>0);for(const slug of site.articles)assert(articles.some(a=>a.slug===slug&&a.status==='reviewed'),`Missing reviewed report: ${slug}`);}
+for(const site of directory){
+ assert(site.screenHost && Boolean(site.screenDate)!==Boolean(site.archiveSource),`Missing screen date or archive source: ${site.slug}`);
+ assert.equal(readFileSync(`public/images/site-tops/${site.slug}.webp`).toString('ascii',8,12),'WEBP',site.slug);
+ assert(site.articles.length>0);for(const slug of site.articles)assert(articles.some(a=>a.slug===slug&&a.status==='reviewed'),`Missing reviewed report: ${slug}`);}
 
 assert.equal(3500*100,350000);
 for(const slug of ['spark-price-terms-audit','mega-dream-price-terms-audit']){const a=articles.find(a=>a.slug===slug);assert.equal(a.category,'check');assert(a.evidence.length>=2);assert(search(a.title.split('、')[0].split('の')[0]).some(hit=>hit.slug===slug));}

@@ -124,7 +124,7 @@ img.editorial-photo[src*="wakimoto"]{object-fit:contain!important;background:#17
 .review-screen{margin:20px 0 28px;border:1px solid #dce5e4;border-radius:16px;overflow:hidden;background:white}
 .review-screen figcaption,.review-screen a span{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;padding:12px 16px;color:#345654;font-size:13px}
 .review-screen strong{color:#113831;font-size:19px}
-.review-screen a,.directory-screen{display:block;background:#edf3f2}
+.review-screen figcaption a{text-decoration:underline}.directory-screen small{display:block;text-align:center;padding:4px}.review-screen>a,.directory-screen{display:block;background:#edf3f2}
 .review-screen a span{background:white;justify-content:center;color:#006754;font-weight:800;min-height:44px}
 .review-screen a img,.directory-card .directory-screen img{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;margin:0}
 .directory-screen{margin-bottom:14px;border-radius:10px;overflow:hidden}
