@@ -1,5 +1,169 @@
 [
   {
+    "slug": "oudou-aomori-return-audit",
+    "category": "media",
+    "date": "2026-12-21",
+    "status": "reviewed",
+    "image": "/images/site-audits/ou21-2-20261221.png",
+    "alt": "競輪の王道の紹介記事。無料5戦の払戻10万2,200円、投資5万円",
+    "sourceClass": "紹介記事の無料5戦と有料2レースを当日の3連単払戻と照合",
+    "source": {
+      "label": "競輪予想サイト解体新書｜競輪の王道",
+      "url": "https://www.centresource.com/keirinnooudou/"
+    },
+    "sources": [
+      {
+        "label": "Kドリームス｜2023年7月19日 払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/07/19/"
+      },
+      {
+        "label": "Kドリームス｜2023年7月20日 払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/07/20/"
+      },
+      {
+        "label": "Kドリームス｜2023年7月21日 払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/07/21/"
+      },
+      {
+        "label": "Kドリームス｜2023年7月22日 払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/07/22/"
+      },
+      {
+        "label": "Kドリームス｜2023年7月23日 払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/07/23/"
+      },
+      {
+        "label": "Kドリームス｜2023年7月24日 払戻",
+        "url": "https://keirin.kdreams.jp/harailist/2023/07/24/"
+      },
+      {
+        "label": "悪徳ガチ検証Z｜競輪の王道",
+        "url": "https://gamblereview.net/k-royal-net-20230922/"
+      },
+      {
+        "label": "悪徳ガチ検証Z｜運営情報",
+        "url": "https://gamblereview.net/company/"
+      }
+    ],
+    "relatedSlugs": [
+      "takarabako-return-audit",
+      "rollover-accounting",
+      "paid-prediction-promoter-connections"
+    ],
+    "titleParts": [
+      "競輪の王道の",
+      "回収率204％を検証｜",
+      "払戻の半分以上が",
+      "大宮の1戦に集中"
+    ],
+    "title": "競輪の王道の回収率204％を検証｜払戻の半分以上が大宮の1戦に集中",
+    "summary": "競輪予想サイト解体新書が掲載した2023年7月の無料5戦は投資5万円、払戻10万2,200円で回収率204.4％。うち5万7,400円は大宮7Rの1戦です。有料の青森2戦も当日の配当と照合しました。",
+    "updatedAt": "2026-12-21",
+    "checkedAt": "2026-12-21",
+    "sections": [
+      {
+        "heading": "大宮7Rは100円あたり2,870円",
+        "text": "掲載額からみると、的中した4戦はどれも当たり目に2,000円を投じた計算になる。大宮なら2,870円の20口で57,400円。表の中央は当日の3連単の配当、右端は紹介記事の払戻で、同じ金額を表す列ではない。",
+        "table": {
+          "headers": [
+            "2023年7月",
+            "100円あたり",
+            "記事の払戻"
+          ],
+          "rows": [
+            [
+              "19日 大宮7R",
+              "2,870円",
+              "57,400円"
+            ],
+            [
+              "20日 玉野9R",
+              "730円",
+              "14,600円"
+            ],
+            [
+              "21日 平塚10R",
+              "670円",
+              "13,400円"
+            ],
+            [
+              "22日 平塚4R",
+              "3,300円",
+              "0円"
+            ],
+            [
+              "23日 平塚4R",
+              "840円",
+              "16,800円"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "平塚4Rで配当が出ても払戻は0円",
+        "text": "22日の3−2−5は当日の決着。紹介表にはその組み合わせと0円が並ぶ。結果欄に正しい車番があっても、事前にその組み合わせを買っていたことにはならない。集計では22日も1万円を投じた不的中として扱った。"
+      },
+      {
+        "heading": "大宮を除く4戦でも黒字だが、利益は4,800円",
+        "text": "5戦の利益52,200円のうち、大宮だけで47,400円。残り4戦は投資40,000円、払戻44,800円で回収率112.0％だ。この比較は1戦の影響を見るためのもの。5戦の計算は正しくても、これだけで継続的に利益が出ると評価するのは早い。"
+      },
+      {
+        "heading": "有料プラン「王女」の69万6,960円を逆算",
+        "text": "7月24日の青森8Rは1−5−2で3,620円。記事どおり的中分が2,000円なら払戻は72,400円だ。9Rは7−2−3で4,840円。最終払戻696,960円には144口、つまり当たり目への14,400円が必要になる。8Rの払戻を再投資した分は、最後にもう一度足せない。"
+      },
+      {
+        "heading": "投資欄の1万円だけでは参加できない",
+        "text": "紹介記事が記す参加料は5万円。満額を払った場合の最初の持ち出しは車券代込みで6万円になる。仮に9Rを5点均等で買えば再投資は72,000円、手元に400円が残る。この場合の差額は696,960円＋400円−60,000円で637,360円。購入配分や値引きの有無は確認できず、本人の実収支とは断定できない。"
+      },
+      {
+        "heading": "別媒体の5戦5勝とは対象が違う",
+        "text": "悪徳ガチ検証Zも競輪の王道を紹介しているが、同記事の検証には前橋のレースも登場する。今回照合した無料5戦に前橋はない。別々の検証を同じ5戦の裏付けには使えない。両媒体の共同運営や共通の広告代理店は確認できていない。予想サイトの現行料金と利用規約も未確認で、ここで扱った5万円は掲載例の条件だ。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "ou21-1-20261221",
+        "publicFile": "/images/site-audits/ou21-1-20261221.png",
+        "alt": "大宮と玉野の2戦。大宮の払戻は5万7,400円。",
+        "caption": "大宮と玉野の2戦。大宮の払戻は5万7,400円。",
+        "sourcePageUrl": "https://www.centresource.com/keirinnooudou/",
+        "capturedAt": "2026-12-21",
+        "rightsBasis": "許諾申告あり。検証・解説に必要な範囲で引用。",
+        "afterHeading": "大宮7Rは100円あたり2,870円"
+      },
+      {
+        "id": "ou21-0-20261221",
+        "publicFile": "/images/site-audits/ou21-0-20261221.png",
+        "alt": "平塚の3戦。22日の投資は1万円、払戻は0円。",
+        "caption": "平塚の3戦。22日の投資は1万円、払戻は0円。",
+        "sourcePageUrl": "https://www.centresource.com/keirinnooudou/",
+        "capturedAt": "2026-12-21",
+        "rightsBasis": "許諾申告あり。検証・解説に必要な範囲で引用。",
+        "afterHeading": "平塚4Rで配当が出ても払戻は0円"
+      },
+      {
+        "id": "ou21-2-20261221",
+        "publicFile": "/images/site-audits/ou21-2-20261221.png",
+        "alt": "5戦4勝1敗の総計。表示は整数で204％。",
+        "caption": "5戦4勝1敗の総計。表示は整数で204％。",
+        "sourcePageUrl": "https://www.centresource.com/keirinnooudou/",
+        "capturedAt": "2026-12-21",
+        "rightsBasis": "許諾申告あり。検証・解説に必要な範囲で引用。",
+        "afterHeading": "大宮を除く4戦でも黒字だが、利益は4,800円"
+      },
+      {
+        "id": "ou21-5-20261221",
+        "publicFile": "/images/site-audits/ou21-5-20261221.png",
+        "alt": "青森8Rから9Rへの転がし。表示された金額は最終払戻。",
+        "caption": "青森8Rから9Rへの転がし。表示された金額は最終払戻。",
+        "sourcePageUrl": "https://www.centresource.com/keirinnooudou/",
+        "capturedAt": "2026-12-21",
+        "rightsBasis": "許諾申告あり。検証・解説に必要な範囲で引用。",
+        "afterHeading": "有料プラン「王女」の69万6,960円を逆算"
+      }
+    ]
+  },
+  {
     "slug": "takarabako-return-audit",
     "category": "media",
     "date": "2026-12-20",

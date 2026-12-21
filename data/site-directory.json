@@ -1,5 +1,14 @@
 [
   {
+    "slug": "oudou",
+    "name": "競輪の王道",
+    "scope": "無料5戦と青森2戦の払戻",
+    "summary": "無料分の利益52,200円のうち47,400円が大宮7R。参加料5万円の有料例も検算。",
+    "articles": [
+      "oudou-aomori-return-audit"
+    ]
+  },
+  {
     "slug": "takarabako",
     "name": "ケイリン宝箱",
     "scope": "紹介記事の7戦の集計",
