@@ -24,7 +24,8 @@
     "summary": "6月20日の7Rと11Rを照合。4万800円に一致するのは11R。",
     "articles": [
       "olympia-nagoya-race-audit"
-    ]
+    ],
+    "screenHost": "keirin-olympia.com"
   },
   {
     "slug": "topgear",
@@ -42,7 +43,8 @@
     "summary": "9戦の回収率と個別の払戻額を検算。",
     "articles": [
       "keirin-impact-return-audit"
-    ]
+    ],
+    "screenHost": "impact-k.com"
   },
   {
     "slug": "charikatsu",
@@ -69,7 +71,8 @@
     "summary": "大宮2レースの再投票と参加料10万円を分けて再計算。",
     "articles": [
       "heroes-bronze-jack-cost"
-    ]
+    ],
+    "screenHost": "keirin-heroes.com"
   },
   {
     "slug": "aquamarine",
@@ -97,7 +100,8 @@
     "articles": [
       "maison-price-terms-audit",
       "paid-prediction-promoter-connections"
-    ]
+    ],
+    "screenHost": "k-mai.net"
   },
   {
     "slug": "charista",
@@ -106,7 +110,8 @@
     "summary": "掲載実績は試算。購入後180日のポイント期限と、退会時の失効・案内の違いを原文で確認。",
     "articles": [
       "charista-price-terms-audit"
-    ]
+    ],
+    "screenHost": "chari-sta.com"
   },
   {
     "slug": "spark",
@@ -115,7 +120,8 @@
     "summary": "掲載実績は購入した場合の試算。ポイント返還保証と現金返金の違い、0〜3,500ptの価格帯を確認。",
     "articles": [
       "spark-price-terms-audit"
-    ]
+    ],
+    "screenHost": "keirin-spark.net"
   },
   {
     "slug": "mega-dream",
@@ -124,7 +130,8 @@
     "summary": "購入ポイントは6か月以内、退会時は全失効。車券代の目安と情報料を分けて確認。",
     "articles": [
       "mega-dream-price-terms-audit"
-    ]
+    ],
+    "screenHost": "www.mega-dream.net"
   },
   {
     "slug": "trillion",
@@ -133,7 +140,8 @@
     "summary": "12月11日も6月欄は4勝2敗なのに的中率100％。総合も157戦109勝で72.6％と表示されていますが、再計算は69.4％です。勝敗と合わない率を掲げた表は、優良評価の根拠として信用できません。",
     "articles": [
       "trillion-kaitaishinsho-rate-audit"
-    ]
+    ],
+    "screenHost": "trillionkeirin.com"
   },
   {
     "slug": "clear-racer",
@@ -143,7 +151,8 @@
     "articles": [
       "clear-racer-kaitaishinsho-evidence-audit",
       "paid-prediction-promoter-connections"
-    ]
+    ],
+    "screenHost": "clear-racer.com"
   },
   {
     "slug": "rio",
@@ -155,7 +164,8 @@
       "insight-chobi-referral-audit",
       "paid-promoter-teams-and-contact",
       "paid-prediction-promoter-connections"
-    ]
+    ],
+    "screenHost": "yoso-site.com"
   },
   {
     "slug": "shura",
@@ -166,7 +176,8 @@
       "shura-price-terms-audit",
       "paid-promoter-teams-and-contact",
       "paid-prediction-promoter-connections"
-    ]
+    ],
+    "screenHost": "keirin-racesite.com"
   },
   {
     "slug": "military",
@@ -176,7 +187,8 @@
     "articles": [
       "military-kaitaishinsho-rate-audit",
       "paid-prediction-promoter-connections"
-    ]
+    ],
+    "screenHost": "k-keirin.com"
   },
   {
     "slug": "heaven",
@@ -186,7 +198,8 @@
     "articles": [
       "heaven-kaitaishinsho-return-audit",
       "paid-prediction-promoter-connections"
-    ]
+    ],
+    "screenHost": "yosou-keirin.net"
   },
   {
     "slug": "strike",
@@ -196,7 +209,8 @@
     "articles": [
       "strike-price-operator-audit",
       "paid-promoter-teams-and-contact"
-    ]
+    ],
+    "screenHost": "keirin-strike.com"
   },
   {
     "slug": "grandslam",
@@ -205,7 +219,8 @@
     "summary": "12月11日の総合表は92戦44勝48敗・52.2％。再計算は47.8％です。12月・10月・9月の月別率も勝敗と不一致。半数を超える的中率という印象を与える表ですが、掲載勝敗では裏付けられません。",
     "articles": [
       "grandslam-kaitaishinsho-rate-audit"
-    ]
+    ],
+    "screenHost": "keirin-grandslam.com"
   },
   {
     "slug": "gokuraku",
@@ -214,7 +229,8 @@
     "summary": "購入ポイント170日と60日未利用時の自動退会処理条件を確認。",
     "articles": [
       "gokuraku-price-terms-audit"
-    ]
+    ],
+    "screenHost": "k-gokuraku.com"
   },
   {
     "slug": "monogatari",
@@ -224,6 +240,7 @@
     "articles": [
       "monogatari-price-results-audit",
       "insight-monogatari-trial-audit"
-    ]
+    ],
+    "screenHost": "keirin-monogatari.com"
   }
 ]
