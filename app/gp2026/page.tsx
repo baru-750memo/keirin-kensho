@@ -34,7 +34,7 @@ export default function GrandPrix(){
   <p>29日は7車、28日と30日は9車です。30日の並びは12月16日の会見時点で近畿が9 → 1、中四国が5 → 2 → 6、関東が4 → 7。3と8は単騎です。</p>
   <a href="/news/gp2026-press-conference-dec16/">共同会見の写真と並びの詳細 →</a>　<a href="/column/uniform-number-class-guide/">色分けの早見表 →</a></section>
   <section id="venue"><h2>いわき平で観戦するなら</h2><p>寺内大吉記念杯の仁王賞・韋駄天賞は1Rから10R。両大会を最初から見る場合は10時45分の発走に合わせて移動を計画しましょう。</p>
-  <div className="gp-guide"><a href="/column/iwaki-gp2026-shuttle-guide/">いわき駅からの無料バス →</a><a href="/column/gp2026-parking-access/">臨時駐車場とアクセス →</a><a href="/news/gp-series-fi-two-tournaments-2026/">仁王賞・韋駄天賞の選手と番組 →</a></div></section>
+  <div className="gp-guide"><a href="/news/gp2026-open-practice/">公開練習と選手紹介の時間 →</a><a href="/column/gp2026-admission/">一般入場・クロークの場所 →</a><a href="/column/gp2026-sales-deadline/">11Rの窓口別締切 →</a><a href="/column/iwaki-gp2026-shuttle-guide/">いわき駅からの無料バス →</a><a href="/column/gp2026-parking-access/">臨時駐車場とアクセス →</a><a href="/news/gp-series-fi-two-tournaments-2026/">仁王賞・韋駄天賞の選手と番組 →</a></div></section>
   <section id="results"><h2>結果の確認と賞金</h2><p>30日のKEIRINグランプリは1着1億5,400万円、2着3,260万円、3着2,000万円。レース後は公式のレース検索で開催年を2026年、競輪場をいわき平に絞り、各日の11Rを確認してください。</p>
   <a href="https://keirin.jp/pc/search">KEIRIN.JPでレース結果を確認 ↗</a>
   <h3>過去10大会の優勝者と3連単</h3><table><thead><tr><th>年</th><th>場</th><th>優勝</th><th>着順</th><th>払戻金</th></tr></thead><tbody>{past.map(([y,v,n,o,p])=><tr key={y}><th scope="row">{y}</th><td>{v}</td><td>{n}</td><td>{o}</td><td>{p+'円'}</td></tr>)}</tbody></table>
