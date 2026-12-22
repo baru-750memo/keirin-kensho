@@ -1,5 +1,16 @@
 [
   {
+    "slug": "bandwagon",
+    "name": "バンドワゴン",
+    "scope": "紹介記事の勝敗・平均投資",
+    "summary": "総合8戦に対して内訳は7戦。平均投資にも1万円の差。",
+    "articles": [
+      "bandwagon-total-audit"
+    ],
+    "screenHost": "www.reach-vision.net",
+    "screenDate": "2026-12-22"
+  },
+  {
     "slug": "oudou",
     "name": "競輪の王道",
     "scope": "無料5戦と青森2戦の払戻",
