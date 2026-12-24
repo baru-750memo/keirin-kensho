@@ -1,5 +1,199 @@
 [
   {
+    "slug": "nagoya-girls-final-dec23",
+    "category": "news",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "checkedAt": "2026-12-24",
+    "status": "reviewed",
+    "image": "/images/journal/result_table-d24.webp",
+    "alt": "名古屋6Rの着順。2番半田水晶、1番永禮美瑠、6番伊藤優里の順。",
+    "sourceClass": "名古屋6Rの着順と払戻表を照合",
+    "source": {
+      "url": "https://keirin.kdreams.jp/nagoya/racedetail/4220261221030006/",
+      "label": "楽天Kドリームス｜12月23日 名古屋6R ガールズ決勝 結果・払戻金"
+    },
+    "sources": [
+      {
+        "label": "名古屋競輪｜最終日の全レース結果",
+        "url": "https://keirin.kdreams.jp/nagoya/raceresult/42202612210300/"
+      }
+    ],
+    "relatedSlugs": [
+      "wide-three-pairs",
+      "photo-finish-reading-guide",
+      "refund-frame-vs-bike"
+    ],
+    "titleParts": [
+      "名古屋ガールズ決勝は",
+      "半田水晶が優勝。",
+      "永禮美瑠に2車身差"
+    ],
+    "summary": "12月23日の名古屋競輪6Rガールズ決勝は、2番の半田水晶が差し切って優勝。2着は永禮美瑠、3着は伊藤優里で、3連単2−1−6の払戻金は5,520円でした。",
+    "sections": [
+      {
+        "heading": "半田の上がりは12秒8",
+        "text": "ウィンチケット杯・サンボルトＣ最終日の決勝で、半田の決まり手は「差」。7人のうち上がりが12秒台だったのは半田だけでした。",
+        "table": {
+          "headers": [
+            "着順",
+            "車番・選手",
+            "上がり"
+          ],
+          "rows": [
+            [
+              "1",
+              "2 半田水晶",
+              "12秒8"
+            ],
+            [
+              "2",
+              "1 永禮美瑠",
+              "13秒0"
+            ],
+            [
+              "3",
+              "6 伊藤優里",
+              "13秒0"
+            ],
+            [
+              "4",
+              "3 高橋梨香",
+              "13秒0"
+            ],
+            [
+              "5",
+              "7 小原乃亜",
+              "13秒3"
+            ],
+            [
+              "6",
+              "5 橋本のこ",
+              "13秒0"
+            ],
+            [
+              "7",
+              "4 金田舞夏",
+              "13秒1"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "2着と3着の差は4分の3車輪",
+        "text": "半田と永禮の差は2車身。永禮と伊藤はともに上がり13秒0でしたが、ゴールでは永禮が4分の3車輪先着しました。3着の伊藤と4着の高橋の差は半車身でした。"
+      },
+      {
+        "heading": "ワイドの最高額は2着と3着の組",
+        "text": "1番と6番の組が1,170円。半田を含む2組は、永禮との組が230円、伊藤との組が360円でした。"
+      },
+      {
+        "heading": "2車単は2−1で610円",
+        "text": "2車複1＝2は570円、3連複1＝2＝6は2,590円でした。着順を指定する3連単は2番を先頭に読むのに対し、3連複の欄では同じ3人が車番の小さい順に並びます。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "nagoya-girls-final-dec23-table",
+        "publicFile": "/images/journal/refund_table-d24.webp",
+        "alt": "ワイドの払戻は1＝2が230円、1＝6が1,170円、2＝6が360円。",
+        "caption": "右端はワイド。3連単の払戻はその左下にあります。",
+        "sourcePageUrl": "https://keirin.kdreams.jp/nagoya/racedetail/4220261221030006/",
+        "capturedAt": "2026-12-24",
+        "rightsBasis": "許諾申告あり。着順と払戻を照合するため該当表を引用。",
+        "afterHeading": "2着と3着の差は4分の3車輪"
+      }
+    ],
+    "title": "名古屋ガールズ決勝は半田水晶が優勝。永禮美瑠に2車身差"
+  },
+  {
+    "slug": "wide-three-pairs",
+    "category": "column",
+    "date": "2026-12-24",
+    "updatedAt": "2026-12-24",
+    "checkedAt": "2026-12-24",
+    "status": "reviewed",
+    "image": "/images/journal/refund_table-d24.webp",
+    "alt": "ワイドの払戻は1＝2が230円、1＝6が1,170円、2＝6が360円。",
+    "sourceClass": "名古屋6Rの着順と払戻表を照合",
+    "source": {
+      "url": "https://keirin.kdreams.jp/nagoya/racedetail/4220261221030006/",
+      "label": "楽天Kドリームス｜12月23日 名古屋6R ガールズ決勝 結果・払戻金"
+    },
+    "sources": [
+      {
+        "label": "KEIRIN.JP｜競輪場に関する質問・ワイドの成立条件",
+        "url": "https://www.keirin.jp/pc/dfw/portal/guest/guide/question/keirinjo.html"
+      }
+    ],
+    "relatedSlugs": [
+      "nagoya-girls-final-dec23",
+      "refund-frame-vs-bike",
+      "photo-finish-reading-guide"
+    ],
+    "titleParts": [
+      "競輪のワイドは",
+      "なぜ3通り？",
+      "1着を含まない組の読み方"
+    ],
+    "summary": "ワイドは3着以内の2人を車番で照合します。同着がなければ、1着と2着、1着と3着、2着と3着の3組。名古屋6Rでは優勝した2番を含まない「1＝6」にも1,170円の払戻がありました。",
+    "sections": [
+      {
+        "heading": "右端の3行を着順に戻す",
+        "text": "12月23日の名古屋ガールズ決勝を例にします。払戻表の右端を上から読むと、真ん中の行だけ2番がありません。各行を着順に置き換えると理由が分かります。",
+        "table": {
+          "headers": [
+            "ワイド",
+            "着順の組",
+            "払戻金"
+          ],
+          "rows": [
+            [
+              "1＝2",
+              "2着と1着",
+              "230円"
+            ],
+            [
+              "1＝6",
+              "2着と3着",
+              "1,170円"
+            ],
+            [
+              "2＝6",
+              "1着と3着",
+              "360円"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "「1」は1着を指す？",
+        "text": "1番は永禮美瑠選手で、着順は2着。6番は3着の伊藤優里選手です。表の「1＝6」はこの2人の組です。「＝」の左右に着順の指定はありません。"
+      },
+      {
+        "heading": "2車複の欄にはなぜ1組だけ？",
+        "text": "2車複では1着と2着の組だけが対象です。同じレースの1＝2でも、2車複の欄は570円、ワイドの欄は230円です。照合するときは、まず券種を合わせ、次に車番を探すと読み違いを防げます。"
+      },
+      {
+        "heading": "3組の金額が違う理由",
+        "text": "KEIRIN.JPの解説によると、ワイドの払戻金は総額を的中した組に分け、組ごとに計算します。3行の金額を合計すると、自分の1組に対応する金額とは違ってしまいます。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "wide-three-pairs-table",
+        "publicFile": "/images/journal/result_table-d24.webp",
+        "alt": "名古屋6Rの着順。2番半田水晶、1番永禮美瑠、6番伊藤優里の順。",
+        "caption": "着順は左から2列目。すぐ右の車番を上から3人分拾います。",
+        "sourcePageUrl": "https://keirin.kdreams.jp/nagoya/racedetail/4220261221030006/",
+        "capturedAt": "2026-12-24",
+        "rightsBasis": "許諾申告あり。着順と払戻を照合するため該当表を引用。",
+        "afterHeading": "「1」は1着を指す？"
+      }
+    ],
+    "title": "競輪のワイドはなぜ3通り？1着を含まない組の読み方"
+  },
+  {
     "slug": "refund-frame-vs-bike",
     "category": "column",
     "date": "2026-12-23",
@@ -20,6 +214,7 @@
       }
     ],
     "relatedSlugs": [
+      "wide-three-pairs",
       "kawasaki-ouka-final-2026",
       "uniform-number-class-guide",
       "racecard-reading-guide"
@@ -2601,6 +2796,7 @@
       }
     ],
     "relatedSlugs": [
+      "nagoya-girls-final-dec23",
       "kawasaki-ouka-roster-december-2026",
       "race-tactics-watching-guide",
       "racecard-reading-guide",
