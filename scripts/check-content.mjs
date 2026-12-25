@@ -4,13 +4,13 @@ import {createHash} from 'node:crypto';
 import {articles,sites,search,articleHref,relatedArticles} from '../lib/content.ts';
 import {validateSettings} from '../lib/settings.ts';
 assert.equal(new Set(articles.map(articleHref)).size,articles.length);
-assert.equal(articles.length,91);
+assert.equal(articles.length,92);
 assert.equal(articles.find(a=>a.slug==='oudou-aomori-return-audit').sections[0].table.rows.reduce((n,r)=>n+Number(r[2].replace(/[,円]/g,'')),0),102200);
 assert.equal(articles.find(a=>a.slug==='takarabako-return-audit').sections[0].table.rows[4][1],(32200+241670-263270).toLocaleString('ja-JP')+'円');
 assert.equal(articles.find(a=>a.slug==='olympia-nagoya-race-audit').sections[1].table.rows[1][3],(2040*2000/100).toLocaleString('ja-JP')+'円');
 assert(articles.every(a=>a.status==='reviewed'));
 const journal=articles.filter(a=>['news','column'].includes(a.category));
-assert.equal(journal.length,51);
+assert.equal(journal.length,52);
 assert.equal(new Set(journal.map(a=>a.image)).size,journal.length);
 for(const a of journal){assert(a.sections.length>=4);assert(!a.image.includes('category-'));for(const s of a.sections)if(s.table)assert(s.table.rows.every(row=>row.length===s.table.headers.length));}
 assert.equal(30000-12000-10000,8000);
@@ -46,7 +46,7 @@ for(const a of articles){
  if(a.metrics){assert(a.metrics.period&&Number.isInteger(a.metrics.sampleSize)&&a.metrics.sampleSize>0);for(const k of ['stakeYen','payoutYen','informationFeeYen'])assert(Number.isSafeInteger(a.metrics[k])&&a.metrics[k]>=0);}
  const related=relatedArticles(a);assert(related.every(b=>b.status==='reviewed'&&b.slug!==a.slug));assert.equal(new Set(related.map(b=>b.slug)).size,related.length);
 }
-assert.equal(articles.find(a=>a.slug==='ticket-screen').evidence.length,2);
+assert.equal(articles.find(a=>a.slug==='ticket-screen').evidence.length,3);
 assert(articles.some(a=>a.category==='guide'));
 assert(articles.some(a=>a.category==='media'));
 assert.deepEqual(sites.map(s=>s.slug),['shiva','ridex','nero']);
