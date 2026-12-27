@@ -1,5 +1,21 @@
 [
   {
+    "slug": "emperor",
+    "name": "ケイリンエンペラー",
+    "scope": "紹介記事の無料予想5戦と6戦",
+    "summary": "解体新書の明細は5戦で払戻321,000円。直後の本文は6戦で296,800円です。1戦増えて払戻が24,200円減るため、同じ5戦に1戦を加えた累計としては成立しません。",
+    "articles": [
+      "emperor-free-total-audit"
+    ],
+    "screenHost": "keirin-emperor.com",
+    "archiveSource": "https://gamblereview.net/keirin-emperor-com/",
+    "availability": {
+      "date": "2026-12-27",
+      "label": "旧URLに接続できず",
+      "note": "旧トップは2025年3月掲載の保存画像です。撮影日は不明です。"
+    }
+  },
+  {
     "slug": "bandwagon",
     "name": "バンドワゴン",
     "scope": "紹介記事の勝敗・平均投資",
