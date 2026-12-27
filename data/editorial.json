@@ -1,5 +1,126 @@
 [
   {
+    "slug": "concierge-stake-audit",
+    "category": "media",
+    "titleParts": [
+      "競輪コンシェルジュの",
+      "回収率724.8％は",
+      "どの金額で計算した？"
+    ],
+    "title": "競輪コンシェルジュの回収率724.8％はどの金額で計算した？",
+    "date": "2026-12-27",
+    "checkedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "reviewed",
+    "sourceClass": "紹介記事の成績表と参加条件を照合",
+    "source": {
+      "label": "競輪予想サイト解体新書｜競輪コンシェルジュの検証結果",
+      "url": "https://www.centresource.com/keirin-concierge/"
+    },
+    "sources": [
+      {
+        "label": "悪徳ガチ検証Z｜2025年4月掲載の旧トップ画面",
+        "url": "https://gamblereview.net/keirin-concierge-com/"
+      }
+    ],
+    "summary": "解体新書が掲載した投資148,100円と払戻1,734,250円で計算すると、回収率は約1,171.0％。総合欄の724.8％を再現できません。",
+    "image": "/images/site-audits/con27-0.webp",
+    "alt": "総合欄の8戦と回収率724.8％、投資148,100円、払戻1,734,250円",
+    "relatedSlugs": [
+      "emperor-free-total-audit",
+      "rollover-accounting",
+      "paid-prediction-promoter-connections"
+    ],
+    "sections": [
+      {
+        "heading": "引き算は合う。割り算が合わない",
+        "text": "払戻から投資を引くと1,586,150円。総合欄の収支と一致します。ところが、同じ2つの金額で払戻を投資で割って100を掛けると約1,171.0％。表示とは446.2ポイント離れ、丸めの差では説明できません。さらに平均投資15,000円を8戦分にしても120,000円で、総額に28,100円足りません。",
+        "table": {
+          "headers": [
+            "総合8戦",
+            "掲載値",
+            "掲載総額から計算"
+          ],
+          "rows": [
+            [
+              "収支",
+              "1,586,150円",
+              "1,586,150円"
+            ],
+            [
+              "回収率",
+              "724.8％",
+              "約1,171.0％"
+            ],
+            [
+              "平均投資",
+              "15,000円",
+              "18,512.5円"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "無料分は表が5戦、本文が6戦",
+        "text": "表は5戦4勝、投資75,000円、払戻189,400円。本文は6戦で払戻204,100円、収支144,100円です。本文の数字から投資を逆算すると60,000円。1戦増えたのに投資は15,000円減ります。同じ5戦に1戦を足した累計としては成立しません。"
+      },
+      {
+        "heading": "立川5Rの43,100円は1点分か",
+        "text": "2025年3月28日の有料例では、4Rと5Rの投資欄を足すと15,000円＋43,100円＝58,100円。表の合計273,600円とは一致しません。ただし、5Rの43,100円を1点分と仮定して6倍すると258,600円。4Rの15,000円を足すと合計を再現できます。1レース分と1点分を同じ列で扱うなら、単位を明記すべきです。"
+      },
+      {
+        "heading": "参加料25万円を引いたらどうなる？",
+        "text": "紹介文にある参加料25万円を別途支払ったと仮定すると、有料2戦の払戻1,530,150円から車券代273,600円を引いた1,256,550円は、参加料を引くと1,006,550円になります。初戦の払戻を次に回すため、延べ車券代は最初に用意した資金とは異なります。"
+      },
+      {
+        "heading": "8戦の投資総額に必要な説明",
+        "text": "無料6戦の払戻204,100円と有料2戦の払戻1,530,150円を足すと総合欄と一致します。一方、同じ有料2戦の延べ車券代だけで総合欄の投資額を超えます。元手と延べ車券代のどちらを使い、参加料をどこに含めたのか。これを示さずに724.8％を評価の根拠にするのは不適切です。検算したのは紹介記事の記載で、実購入や運営側の不正を示すものではありません。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "concierge-27-0",
+        "publicFile": "/images/site-audits/con27-0.webp",
+        "alt": "総合欄の8戦と回収率724.8％、投資148,100円、払戻1,734,250円",
+        "caption": "総合欄の8戦と回収率724.8％、投資148,100円、払戻1,734,250円",
+        "sourcePageUrl": "https://www.centresource.com/keirin-concierge/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の該当部分を引用。",
+        "afterHeading": "引き算は合う。割り算が合わない"
+      },
+      {
+        "id": "concierge-27-1",
+        "publicFile": "/images/site-audits/con27-1.webp",
+        "alt": "無料欄の5戦と直後の6戦の収支",
+        "caption": "無料欄の5戦と直後の6戦の収支",
+        "sourcePageUrl": "https://www.centresource.com/keirin-concierge/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の該当部分を引用。",
+        "afterHeading": "無料分は表が5戦、本文が6戦"
+      },
+      {
+        "id": "concierge-27-2",
+        "publicFile": "/images/site-audits/con27-2.webp",
+        "alt": "立川4R・5Rの投資欄と合計273,600円",
+        "caption": "立川4R・5Rの投資欄と合計273,600円",
+        "sourcePageUrl": "https://www.centresource.com/keirin-concierge/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の該当部分を引用。",
+        "afterHeading": "立川5Rの43,100円は1点分か"
+      },
+      {
+        "id": "concierge-27-3",
+        "publicFile": "/images/site-audits/con27-3.webp",
+        "alt": "参加料金25万円と立川5Rの6点の記載",
+        "caption": "参加料金25万円と立川5Rの6点の記載",
+        "sourcePageUrl": "https://www.centresource.com/keirin-concierge/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の該当部分を引用。",
+        "afterHeading": "参加料25万円を引いたらどうなる？"
+      }
+    ]
+  },
+  {
     "slug": "emperor-free-total-audit",
     "category": "media",
     "titleParts": [

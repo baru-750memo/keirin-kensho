@@ -45,7 +45,7 @@ export function ReviewScreen({slug}:{slug:string}){
    <strong>{entry.name}</strong>
    <span>{entry.archiveSource?'旧トップ画面':'公式トップ画面'} ｜ {entry.screenHost}</span>
    {entry.archiveSource
-    ? <small>撮影日不明・<a href={entry.archiveSource} target="_blank" rel="noopener noreferrer">{entry.slug==='emperor'?'2025年3月掲載の保存画像':'みんちゃり掲載の保存画像'} ↗</a></small>
+    ? <small>撮影日不明・<a href={entry.archiveSource} target="_blank" rel="noopener noreferrer">{entry.slug==='concierge'?'2025年4月掲載の保存画像':entry.slug==='emperor'?'2025年3月掲載の保存画像':'みんちゃり掲載の保存画像'} ↗</a></small>
     : <time dateTime={entry.screenDate}>撮影日 {entry.screenDate}</time>}
   </figcaption>
   <a href={src} target="_blank" rel="noopener noreferrer"><img src={src} alt={entry.name+'の掲載画面'}/><span>画像を拡大 ↗</span></a>

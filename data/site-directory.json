@@ -1,5 +1,21 @@
 [
   {
+    "slug": "concierge",
+    "name": "競輪コンシェルジュ",
+    "scope": "総合8戦の回収率と参加料",
+    "summary": "解体新書が掲載した投資148,100円と払戻1,734,250円で計算すると、回収率は約1,171.0％。総合欄の724.8％を再現できません。",
+    "articles": [
+      "concierge-stake-audit"
+    ],
+    "screenHost": "keirin-concierge.com",
+    "archiveSource": "https://gamblereview.net/keirin-concierge-com/",
+    "availability": {
+      "date": "2026-12-27",
+      "label": "旧URLに接続できず",
+      "note": "2025年4月に紹介記事に掲載された旧トップの保存画像です。撮影日は不明です。"
+    }
+  },
+  {
     "slug": "emperor",
     "name": "ケイリンエンペラー",
     "scope": "紹介記事の無料予想5戦と6戦",
