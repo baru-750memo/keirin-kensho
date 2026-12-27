@@ -1,5 +1,223 @@
 [
   {
+    "slug": "bancho-cost-audit",
+    "category": "media",
+    "titleParts": [
+      "競輪番長の参加料は",
+      "30万円。総投資が",
+      "17万2千円なのはなぜ？"
+    ],
+    "title": "競輪番長の参加料は30万円。総投資が17万2千円なのはなぜ？",
+    "date": "2026-12-27",
+    "checkedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "reviewed",
+    "sourceClass": "紹介媒体の料金記載と成績表を照合",
+    "source": {
+      "label": "競輪予想サイト解体新書｜競輪番長の検証結果",
+      "url": "https://www.centresource.com/keirin-bancho/"
+    },
+    "sources": [
+      {
+        "label": "悪徳ガチ検証Z｜2025年2月掲載の旧トップ画面",
+        "url": "https://gamblereview.net/keirin-banchou-net/"
+      }
+    ],
+    "summary": "解体新書が紹介する参加料金は30万円。掲載された7戦の投資総額は17万2,000円で、参加料だけでも12万8,000円上回ります。掲載収支を料金込みの手取りとは読めません。",
+    "image": "/images/site-audits/bancho1.webp",
+    "alt": "競輪番長｜覇者の選択の参加料金は30万円",
+    "relatedSlugs": [
+      "fighter-cost-audit",
+      "concierge-stake-audit",
+      "paid-prediction-promoter-connections"
+    ],
+    "sections": [
+      {
+        "heading": "参加料だけで総投資を超える",
+        "text": "紹介記事で選んだプランは「覇者の選択」。キャンペーン価格は300,000円です。無料5戦と有料2戦を合わせた総合成績の投資欄は172,000円。記載どおりの料金を全額支払ったとすると、その全額を含む投資総額ではあり得ません。"
+      },
+      {
+        "heading": "有料例の見出しと明細は日付も違う",
+        "text": "結果をまとめた見出しは「マッハ10」で2024年10月9日。すぐ下の明細には2025年1月29日の岸和田4Rと5Rが並びます。プラン名も日付もそろっていません。どのプランの成績かを読者が見分けられるよう、見出しと明細を照合して訂正すべきです。"
+      },
+      {
+        "heading": "掲載収支から30万円を引くと？",
+        "text": "総合欄の払戻から投資を引くと、掲載収支と一致します。参加料が全額別払いという条件なら、さらに30万円を引く必要があります。",
+        "table": {
+          "headers": [
+            "7戦をまとめた場合",
+            "金額"
+          ],
+          "rows": [
+            [
+              "掲載払戻",
+              "1,694,830円"
+            ],
+            [
+              "掲載投資",
+              "172,000円"
+            ],
+            [
+              "掲載収支",
+              "1,522,830円"
+            ],
+            [
+              "参加料を別に引いた試算",
+              "1,222,830円"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "7戦6勝で87.7％にはならない",
+        "text": "総合欄は無料5戦で4勝、有料2戦で2勝。合計は7戦6勝1敗で、6÷7×100は小数第1位で85.7％です。掲載の87.7％とは約2ポイント違います。戦績をそのまま使えば再現できる数字であり、紹介記事の表示は訂正が必要です。"
+      },
+      {
+        "heading": "検証の範囲",
+        "text": "検算対象は解体新書の紹介文と成績表です。実際の購入額、割引の適用、現行の料金や営業状況は確認できていません。紹介記事の不整合だけで予想サイト側の不正や運営上の関係は判断できません。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "bancho-audit-1",
+        "publicFile": "/images/site-audits/bancho1.webp",
+        "alt": "競輪番長｜覇者の選択の参加料金は30万円",
+        "caption": "覇者の選択の参加料金は30万円",
+        "sourcePageUrl": "https://www.centresource.com/keirin-bancho/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の原文を必要範囲で引用。",
+        "afterHeading": "参加料だけで総投資を超える"
+      },
+      {
+        "id": "bancho-audit-paid",
+        "publicFile": "/images/site-audits/banchopaid.webp",
+        "alt": "競輪番長｜見出しは2024年10月、明細は2025年1月の岸和田",
+        "caption": "見出しは2024年10月、明細は2025年1月の岸和田",
+        "sourcePageUrl": "https://www.centresource.com/keirin-bancho/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の原文を必要範囲で引用。",
+        "afterHeading": "有料例の見出しと明細は日付も違う"
+      },
+      {
+        "id": "bancho-audit-0",
+        "publicFile": "/images/site-audits/bancho0.webp",
+        "alt": "競輪番長｜総合欄の投資172,000円と7戦6勝の表示",
+        "caption": "総合欄の投資172,000円と7戦6勝の表示",
+        "sourcePageUrl": "https://www.centresource.com/keirin-bancho/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の原文を必要範囲で引用。",
+        "afterHeading": "7戦6勝で87.7％にはならない"
+      }
+    ]
+  },
+  {
+    "slug": "fighter-cost-audit",
+    "category": "media",
+    "titleParts": [
+      "競輪ファイターの",
+      "目標払戻300万円。",
+      "実績との差はいくら？"
+    ],
+    "title": "競輪ファイターの目標払戻300万円。実績との差はいくら？",
+    "date": "2026-12-27",
+    "checkedAt": "2026-12-27",
+    "updatedAt": "2026-12-27",
+    "status": "reviewed",
+    "sourceClass": "紹介媒体の料金記載と成績表を照合",
+    "source": {
+      "label": "競輪予想サイト解体新書｜競輪ファイターの検証結果",
+      "url": "https://www.centresource.com/keirin-fighter/"
+    },
+    "sources": [
+      {
+        "label": "悪徳ガチ検証Z｜2025年2月掲載の旧トップ画面",
+        "url": "https://gamblereview.net/keirin-fighter-com/"
+      }
+    ],
+    "summary": "解体新書の前橋2戦の最終払戻は2,628,560円。目標払戻300万円には371,440円届きません。さらに参加料金と初回車券代の扱いで手元に残る額は変わります。",
+    "image": "/images/site-audits/fighterpaid.webp",
+    "alt": "競輪ファイター｜前橋2戦の最終払戻と初回投資",
+    "relatedSlugs": [
+      "bancho-cost-audit",
+      "concierge-stake-audit",
+      "paid-prediction-promoter-connections"
+    ],
+    "sections": [
+      {
+        "heading": "前橋5Rから7Rへの払戻を読む",
+        "text": "紹介記事が示すのは2025年2月7日の前橋5Rから7Rへ資金を回す例です。最終払戻2,628,560円を目標の300万円で割ると約87.6％。記事は目標に近いと説明していますが、目標達成とは区別する必要があります。"
+      },
+      {
+        "heading": "参加料と初回の車券代を分ける",
+        "text": "紹介記事のキャンペーン料金は212,800円。初回の車券代15,000円と合わせると、開始時に必要なのは227,800円です。初戦の払戻をすべて次戦に回し、追加資金も残金もないと仮定した場合の計算は次のとおりです。",
+        "table": {
+          "headers": [
+            "条件",
+            "金額"
+          ],
+          "rows": [
+            [
+              "最終払戻",
+              "2,628,560円"
+            ],
+            [
+              "初回車券代を引く",
+              "2,613,560円"
+            ],
+            [
+              "参加料金も引く",
+              "2,400,760円"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "初戦と最終戦を足す前に",
+        "text": "初戦の払戻を次の車券に使うと、同じ資金が払戻と投資の両方に現れます。最終払戻から初期資金を引く上の方法に、途中の払戻だけを上乗せすると利益を過大に見積もります。残金や追加購入があれば別途調整が必要です。"
+      },
+      {
+        "heading": "7戦6勝で87.7％にはならない",
+        "text": "総合欄は無料5戦で4勝、有料2戦で2勝。合計は7戦6勝1敗で、6÷7×100は小数第1位で85.7％です。掲載の87.7％とは約2ポイント違います。戦績をそのまま使えば再現できる数字であり、紹介記事の表示は訂正が必要です。"
+      },
+      {
+        "heading": "検証の範囲",
+        "text": "検算対象は解体新書の紹介文と成績表です。実際の購入額、割引の適用、現行の料金や営業状況は確認できていません。紹介記事の不整合だけで予想サイト側の不正や運営上の関係は判断できません。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "fighter-audit-paid",
+        "publicFile": "/images/site-audits/fighterpaid.webp",
+        "alt": "競輪ファイター｜前橋2戦の最終払戻と初回投資",
+        "caption": "前橋2戦の最終払戻と初回投資",
+        "sourcePageUrl": "https://www.centresource.com/keirin-fighter/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の原文を必要範囲で引用。",
+        "afterHeading": "前橋5Rから7Rへの払戻を読む"
+      },
+      {
+        "id": "fighter-audit-1",
+        "publicFile": "/images/site-audits/fighter1.webp",
+        "alt": "競輪ファイター｜目標払戻300万円と参加料金212,800円",
+        "caption": "目標払戻300万円と参加料金212,800円",
+        "sourcePageUrl": "https://www.centresource.com/keirin-fighter/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の原文を必要範囲で引用。",
+        "afterHeading": "参加料と初回の車券代を分ける"
+      },
+      {
+        "id": "fighter-audit-0",
+        "publicFile": "/images/site-audits/fighter0.webp",
+        "alt": "競輪ファイター｜7戦6勝1敗、的中率87.7％とする掲載表",
+        "caption": "7戦6勝1敗、的中率87.7％とする掲載表",
+        "sourcePageUrl": "https://www.centresource.com/keirin-fighter/",
+        "capturedAt": "2026-12-27",
+        "rightsBasis": "許諾申告あり。検算対象の原文を必要範囲で引用。",
+        "afterHeading": "7戦6勝で87.7％にはならない"
+      }
+    ]
+  },
+  {
     "slug": "concierge-stake-audit",
     "category": "media",
     "titleParts": [

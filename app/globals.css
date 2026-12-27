@@ -102,3 +102,17 @@ body:has(.home-page) .preview-strip{display:none}body:has(.home-page) .site-head
 .weekly-entry strong{font-size:18px}
 .returns small,.weekly-grid section>b{font-size:12px}
 }
+
+.compare-jump,.compare-tabs{display:flex;align-items:center;gap:16px;margin:24px 0;padding:18px;background:#edf8f4;color:#123e37;border:1px solid #c4e1d8;border-radius:14px}
+.compare-jump div{flex:1;display:grid;gap:5px}
+.compare-jump small{color:#006951;font-weight:800}
+.compare-jump strong{font-size:1.08rem;line-height:1.6;text-wrap:balance}
+.compare-jump span{font-size:.87rem;line-height:1.75}
+body .compare-jump a,body .compare-tabs a{display:flex;align-items:center;justify-content:center;background:#00654e;color:white;padding:11px 16px;min-height:46px;text-decoration:none;border-radius:9px;font-size:15px;font-weight:800}
+body .compare-jump a:hover,body .compare-tabs a:hover{background:#004335}
+.compare-tabs{padding:6px;gap:5px}
+body .compare-tabs a{flex:1;padding:8px 2px;font-size:clamp(12px,3.5vw,15px)}
+#costs,#returns,#terms{scroll-margin-top:85px}
+#costs .cost-note{font-weight:700;color:#00644e}
+@media(max-width:660px){.compare-jump{display:grid;padding:14px;gap:12px}.compare-jump strong{font-size:16px}}
+.article-body .compare-jump a[data-compare]{color:#fff!important}

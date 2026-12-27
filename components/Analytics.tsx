@@ -39,6 +39,11 @@ export function Analytics() {
     }
     function track(event: MouseEvent) {
       if (event.button !== (event.type === 'auxclick' ? 1 : 0)) return;
+      const compare = event.target instanceof Element && event.target.closest<HTMLAnchorElement>('a[href^="/sites/"]');
+      if (compare && page !== '/sites/' && compare.pathname === '/sites/') {
+        gtag('event','comparison_click',{source_article:page,link_placement:compare.dataset.compare || 'other',send_to:id});
+        return;
+      }
       const link = event.target instanceof Element && event.target.closest<HTMLAnchorElement>('a[data-referral]');
       if (!link || !link.dataset.referral) return;
       gtag('event', 'referral_' + link.dataset.referral, {

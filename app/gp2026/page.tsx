@@ -1,4 +1,4 @@
-import {SiteChoices} from '@/components/SiteComparison';
+import {CompareLink,SiteChoices} from '@/components/SiteComparison';
 import {articles} from '@/lib/content';
 
 const title='競輪グランプリ2026特設｜日程・車番・放送・賞金と歴代結果';
@@ -29,6 +29,7 @@ export default function GrandPrix(){
   <section id="tv"><h2>日程とテレビ中継</h2><p>放送開始と発走は別の時刻です。29日の地上波は関東ローカル。無料でスマホから見る場合は、<a href="https://gp2026.tairakeirin.com/information/broadcast/">公式の放送・TVer案内</a>で配信予定を確認してください。</p>
   <div className="gp-days">{races.map(([day,dow,name,slug,tv])=><a href={'/news/'+slug+'/'} key={day}><b>12/{day}（{dow}）</b><strong>{name}</strong><span>{tv}</span><em>出場選手を見る →</em></a>)}</div>
   <a href="/news/gp2026-tv-start-time/">放送エリア・TVer・見逃し配信の詳細 →</a></section>
+  <CompareLink placement="gp_schedule"/>
   <section id="riders"><h2>車番別に見る出場選手</h2>
   <table><thead><tr><th>車番</th>{races.map(r=><th key={r[0]}>{r[0]}日</th>)}</tr></thead><tbody>{colors.rows.map(([color,...names],i)=><tr key={color}><th scope="row">{i+1} {color}</th>{names.map((n,k)=><td key={k}>{n}</td>)}</tr>)}</tbody></table>
   <p>29日は7車、28日と30日は9車です。30日の並びは12月16日の会見時点で近畿が9 → 1、中四国が5 → 2 → 6、関東が4 → 7。3と8は単騎です。</p>

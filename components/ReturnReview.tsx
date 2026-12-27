@@ -7,14 +7,14 @@ const records=[
 ].map(r=>({...r,site:sites.find(s=>s.slug===r.slug)!,rate:(100*r.payout/r.base).toFixed(1)}));
 
 export function ReturnReview({slug}:{slug?:string}){
-  const rows=slug?records.filter(r=>r.slug===slug):records;
+  const rows=slug?records.filter(r=>r.slug===slug):[...records].sort((a,b)=>b.payout/b.base-a.payout/a.base);
   if(!rows.length)return null;
   const first=rows[0];
   const scale=Math.max(200,...rows.map(r=>Math.ceil(Number(r.rate)/100)*100));
   return <section id="returns" className="returns">
     <small>2026年12月6日〜12日</small>
     <h2>{slug?first.site.name+'の週間実績と回収率':'車券代を回収できたのはどのサイト？'}</h2>
-    {!slug&&<p>日次明細ではSHIVAとNEROの払戻が元手を上回りました。</p>}
+    {!slug&&<p>この週の車券回収率が高い順に表示します。情報料は含まず、参加件数も異なります。</p>}
     <div className="weekly-grid">
       <section>
         <b>日次明細の集計 ｜ 情報料を除く</b>
@@ -23,7 +23,7 @@ export function ReturnReview({slug}:{slug?:string}){
         {rows.map(({site,rate,entries,base,payout,color})=><div className="weekly-entry" key={site.slug}>
           <div><img src={site.logo} alt="" width="75" height="42" style={{background:site.logoBackground}}/>{site.name}<strong>{rate}%</strong></div>
           <div className="weekly-bar"><i style={{left:10000/scale+'%'}}/><span style={{width:100*Number(rate)/scale+'%',background:color}}/></div>
-          <small>{entries}件　元手 {base.toLocaleString('ja-JP')}円 → 払戻 {payout.toLocaleString('ja-JP')}円</small>
+          <small>{entries}件　元手 {base.toLocaleString('ja-JP')}円 → 払戻 {payout.toLocaleString('ja-JP')}円</small><small>車券収支 {(payout-base).toLocaleString('ja-JP',{signDisplay:'always'})}円（情報料別）</small>
         </div>)}
         <small>破線は元手を回収するライン（100%）</small>
       </section>
