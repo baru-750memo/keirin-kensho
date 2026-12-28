@@ -15,11 +15,15 @@ const conditions:Record<string,string> = {
   nero:'1pt＝100円・個別プラン価格は未確認'
 };
 
-export function CompareLink({placement}:{placement:string}){
-  return <aside className="compare-jump">
-    <div><small>予想サイトの選び方</small><strong>情報料を含めると、いくら必要？</strong>
-    <span>SHIVA・RIDEX・NEROの公開料金、ポイント期限と週間実績を確認できます。</span></div>
-    <a href="/sites/#costs" data-compare={placement}>3サイトを比較する →</a>
+export function CompareLink({placement,slug=''}:{placement:string;slug?:string}){
+  const pick = /point|cost|plan|fee/.test(slug) ? 'shiva' : /night|odds|return/.test(slug) ? 'nero' : 'ridex';
+  const site = sites.find(s=>s.slug===slug) ?? sites.find(s=>s.slug===pick)!;
+  return <aside className="compare-jump direct-choice" aria-label="予想サイトの紹介">
+    <div><small>広告　／　予想サイト</small>
+      <strong><img width="46" height="46" src={site.screen} alt="" loading="lazy"/>{site.name}</strong><span>{conditions[site.slug]}。車券代は別です。</span>
+      <a href="/sites/#costs" data-compare={placement}>3サイトの料金・条件を比較 →</a>
+    </div>
+    <a data-referral={site.slug} data-placement={placement} href={site.referralUrl} target="_blank" rel="sponsored noopener noreferrer">{site.name}の公式サイトを見る ↗</a>
   </aside>
 }
 
@@ -35,7 +39,7 @@ export function SiteChoices({comparison=false}:{comparison?:boolean}){
           {comparison&&<small className="cost-note">{site.slug==='nero'?'購入前に個別の必要ptを確認':'例：車券1万円込みで計15,000円'}</small>}<small>購入ポイント期限　{site.slug==='shiva'?'30':'180'}日</small>
           <b>検証記事を読む →</b></div>
         </a>
-        <a className="review-visit" data-referral={site.slug} data-placement="comparison_cards" href={site.referralUrl} target="_blank" rel="sponsored noopener noreferrer" aria-label={site.name+'の公式で登録条件を確認（広告・新しいタブ）'}>公式で登録条件を確認 ↗</a>
+        <a className="review-visit" data-referral={site.slug} data-placement={comparison?'comparison_cards':'article_cards'} href={site.referralUrl} target="_blank" rel="sponsored noopener noreferrer" aria-label={site.name+'の公式で登録条件を確認（広告・新しいタブ）'}>公式で登録条件を確認 ↗</a>
       </div>
     )}</div>
     {!comparison&&<a className="review-all" data-compare="after_cards" href="/sites/#costs">3サイトの回収率・料金・退会条件を比較 →</a>}
