@@ -4,7 +4,7 @@ const read=path=>readFileSync(`.next/server/app/${path}`,'utf8');
 assert(read('robots.txt.body').includes('Allow: /\n'));
 assert(!read('robots.txt.body').includes('Disallow: /\n'));
 const sitemap=read('sitemap.xml.body');
-assert.equal((sitemap.match(/<loc>/g)||[]).length,108);
+assert.equal((sitemap.match(/<loc>/g)||[]).length,109);
 assert(!sitemap.includes('127.0.0.1'));
 assert(read('index.html').includes('name="robots" content="index, follow"'));
 assert(read('about.html').includes('href="https://lin.ee/5OeYxSk"'));
@@ -15,12 +15,12 @@ for(const page of ['about','sites',...['shiva','ridex','nero'].flatMap(slug=>['c
 }
 assert(read('about.html').includes('競輪検証編集部'));
 assert(read('media/promoter-profit-claims-audit.html').includes('href="https://keirin-kensho.com/media/promoter-profit-claims-audit/"'));
-console.log('PASS: public build indexing, 108 sitemap URLs, canonical and LINE contact');
+console.log('PASS: public build indexing, 109 sitemap URLs, canonical and LINE contact');
 
 assert(sitemap.includes('https://keirin-kensho.com/directory/'));
 assert(read('directory.html').includes('クリアレーサー'));
 
-for(const slug of ['spark-price-terms-audit','mega-dream-price-terms-audit']){assert(sitemap.includes(`/check/${slug}/`));assert(read(`check/${slug}.html`).includes('/images/site-audits/'));}
+for(const slug of ['heroes-impact-point-expiry','spark-price-terms-audit','mega-dream-price-terms-audit']){assert(sitemap.includes(`/check/${slug}/`));assert(read(`check/${slug}.html`).includes('/images/site-audits/'));}
 
 assert(sitemap.includes('/news/safety-sanctions-november-2026/'));
 assert(read('news/safety-sanctions-november-2026.html').includes('/images/journal/official-safety-20261127.png'));
@@ -48,7 +48,7 @@ assert(read('directory.html').includes('競輪グランドスラム'));
 assert(read('index.html').includes('trillion-kaitaishinsho-rate-audit'));
 
 for(const path of [...sitemap.matchAll(/<loc>https:\/\/keirin-kensho.com\/((?:check|media|news|column|guide)\/[^<]+)\/<\/loc>/g)].map(m=>m[1])){const html=read(path+".html");assert(html.includes("よくある質問"),path);assert(html.includes("競輪検証編集部"),path);}
-assert.equal((sitemap.match(/<lastmod>/g)||[]).length,100); assert(sitemap.includes("<lastmod>2026-12-04</lastmod>"));
+assert.equal((sitemap.match(/<lastmod>/g)||[]).length,101); assert(sitemap.includes("<lastmod>2026-12-04</lastmod>"));
 
 assert(read("sites.html").includes("3サイトの料金・利用条件 比較表"));assert(read("check/nero.html").includes("NEROの無料予想は登録せずに見られる？"));assert(read("check/mega-dream-price-terms-audit.html").includes("競輪メガドリームは1レースの車券代がいくら？"));
 

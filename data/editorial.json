@@ -1,5 +1,100 @@
 [
   {
+    "slug": "heroes-impact-point-expiry",
+    "category": "check",
+    "titleParts": [
+      "競輪HEROESと競輪インパクト",
+      "無料ポイントの30日はいつまで？"
+    ],
+    "title": "競輪HEROESと競輪インパクト｜無料ポイントの30日はいつまで？",
+    "date": "2026-12-29",
+    "checkedAt": "2026-12-29",
+    "updatedAt": "2026-12-29",
+    "status": "reviewed",
+    "sourceClass": "両サイトの公式利用規約を比較",
+    "source": {
+      "label": "競輪HEROES 利用規約",
+      "url": "https://keirin-heroes.com/rule-keirinheroes"
+    },
+    "sources": [
+      {
+        "label": "競輪インパクト 利用規約",
+        "url": "https://impact-k.com/rule.html"
+      }
+    ],
+    "summary": "競輪HEROESの無料付与分は原則30日。競輪インパクトは通常の無償分が30日、有償分が170日です。5週間後の残高を例に、期限と返還条件を検証します。",
+    "image": "/images/site-audits/pair-hero-top.webp",
+    "alt": "競輪HEROESの公式トップ画面",
+    "relatedSlugs": [
+      "heroes-bronze-jack-cost",
+      "keirin-impact-return-audit"
+    ],
+    "sections": [
+      {
+        "heading": "競輪HEROESの「原則30日」は無料付与分の条件",
+        "text": "規約で30日と書かれている対象は、権利やサービスで無料付与されたポイントです。この一文を根拠に「購入分も30日」と案内するのは誤りです。また「原則」とあるため、特典の案内に個別の期限がないか、付与時の画面と一緒に確認する必要があります。"
+      },
+      {
+        "heading": "競輪インパクトは無償30日、有償170日",
+        "text": "同じ残高欄に並んでいても時計は別々に進みます。無償分は付与日、有償分は購入日が起点です。規約は期間限定ポイントなどを例外としており、期限切れのポイントは消滅し、補償や返還もありません。「170日使える」とだけ紹介すると、特典を残したまま失効するリスクを見落とします。"
+      },
+      {
+        "heading": "残高150ptでも、5週間後に100ptのプランを選べない例",
+        "text": "インパクトで同じ日に通常の無償100ptと有償50ptを受け取り、35日間使わなかったとします。無償100ptは期限を過ぎ、有償50ptしか残りません。必要数が100ptなら50pt不足です。これは期限の影響を見る計算例で、実際の特典額やプラン価格を示すものではありません。"
+      },
+      {
+        "heading": "返還を受けたら、何日使えるのか",
+        "text": "インパクトは参加費用の保障をポイントで行い、情報料は返金しないと規約に記載しています。返還分の扱いを、元の購入分と同じ170日と決めつけることはできません。付与区分、失効日、先に消費される残高の順に問い合わせると、次の参加に使える額を判断できます。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "pair-hero-top",
+        "afterHeading": "競輪HEROESの「原則30日」は無料付与分の条件",
+        "sourcePageUrl": "https://keirin-heroes.com/",
+        "capturedAt": "2026-12-29",
+        "publicFile": "/images/site-audits/pair-hero-top.webp",
+        "alt": "競輪HEROESの公式トップ画面",
+        "caption": "競輪HEROESの公式トップ画面",
+        "rightsBasis": "使用許諾申告あり。公式画面と期限条項を照合のため抜粋。",
+        "annotated": false
+      },
+      {
+        "id": "pair-hero",
+        "afterHeading": "競輪HEROESの「原則30日」は無料付与分の条件",
+        "sourcePageUrl": "https://keirin-heroes.com/rule-keirinheroes",
+        "capturedAt": "2026-12-29",
+        "publicFile": "/images/site-audits/pair-hero.webp",
+        "alt": "競輪HEROESの規約。原則30日の対象は無料付与ポイント",
+        "caption": "競輪HEROESの規約。原則30日の対象は無料付与ポイント",
+        "rightsBasis": "使用許諾申告あり。公式画面と期限条項を照合のため抜粋。",
+        "annotated": false
+      },
+      {
+        "id": "pair-impact-top",
+        "afterHeading": "競輪インパクトは無償30日、有償170日",
+        "sourcePageUrl": "https://impact-k.com/",
+        "capturedAt": "2026-12-29",
+        "publicFile": "/images/site-audits/pair-impact-top.webp",
+        "alt": "競輪インパクトの公式トップ画面",
+        "caption": "競輪インパクトの公式トップ画面",
+        "rightsBasis": "使用許諾申告あり。公式画面と期限条項を照合のため抜粋。",
+        "annotated": false
+      },
+      {
+        "id": "pair-impact",
+        "afterHeading": "競輪インパクトは無償30日、有償170日",
+        "sourcePageUrl": "https://impact-k.com/rule.html",
+        "capturedAt": "2026-12-29",
+        "publicFile": "/images/site-audits/pair-impact.webp",
+        "alt": "競輪インパクトの規約。無償30日、有償170日、期間限定分などは例外",
+        "caption": "競輪インパクトの規約。無償30日、有償170日、期間限定分などは例外",
+        "rightsBasis": "使用許諾申告あり。公式画面と期限条項を照合のため抜粋。",
+        "annotated": false
+      }
+    ]
+  },
+  {
     "slug": "bancho-cost-audit",
     "category": "media",
     "titleParts": [

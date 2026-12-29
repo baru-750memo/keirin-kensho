@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {articles,sites,search,articleHref,relatedArticles} from '../lib/content.ts';
 import {validateSettings} from '../lib/settings.ts';
 assert.equal(new Set(articles.map(articleHref)).size,articles.length);
-assert.equal(articles.length,97);
+assert.equal(articles.length,98);
 for(const slug of ['bancho-cost-audit','fighter-cost-audit'])assert(articles.find(a=>a.slug===slug).sections[3].text.includes((6/7*100).toFixed(1)+'％'));
 assert.equal(articles.find(a=>a.slug==='concierge-stake-audit').sections[0].table.rows[1][2],'約'+(1734250/148100*100).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})+'％');
 assert.equal(articles.find(a=>a.slug==='emperor-free-total-audit').sections[0].table.rows.reduce((n,r)=>n+Number(r[2].replace(/[,円]/g,'')),0)-296800,24200);
