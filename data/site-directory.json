@@ -338,7 +338,7 @@
     "slug": "military",
     "name": "競輪ミリタリー",
     "scope": "紹介関係・紹介メディアの成績表",
-    "summary": "85戦61勝と78.8％の不一致、F2行の戦数不一致を原表で検証。予想サイト本体の成績とは区別。",
+    "summary": "紹介記事の12月欄は的中率87.5％で1,100円の赤字。F2の戦数と勝敗合計の差も検証。",
     "articles": [
       "military-kaitaishinsho-rate-audit",
       "paid-prediction-promoter-connections"
