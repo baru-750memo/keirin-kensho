@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto';
 import {articles,sites,search,articleHref,relatedArticles} from '../lib/content.ts';
 import {validateSettings} from '../lib/settings.ts';
 assert.equal(new Set(articles.map(articleHref)).size,articles.length);
-assert.equal(articles.length,103);
+assert.equal(articles.length,105);
 for(const slug of ['bancho-cost-audit','fighter-cost-audit'])assert(articles.find(a=>a.slug===slug).sections[3].text.includes((6/7*100).toFixed(1)+'％'));
 assert.equal(articles.find(a=>a.slug==='concierge-stake-audit').sections[0].table.rows[1][2],'約'+(1734250/148100*100).toLocaleString('en-US',{minimumFractionDigits:1,maximumFractionDigits:1})+'％');
 assert.equal(articles.find(a=>a.slug==='emperor-free-total-audit').sections[0].table.rows.reduce((n,r)=>n+Number(r[2].replace(/[,円]/g,'')),0)-296800,24200);
@@ -13,7 +13,7 @@ assert.equal(articles.find(a=>a.slug==='takarabako-return-audit').sections[0].ta
 assert.equal(articles.find(a=>a.slug==='olympia-nagoya-race-audit').sections[1].table.rows[1][3],(2040*2000/100).toLocaleString('ja-JP')+'円');
 assert(articles.every(a=>a.status==='reviewed'));
 const journal=articles.filter(a=>['news','column'].includes(a.category));
-assert.equal(journal.length,56);
+assert.equal(journal.length,58);
 assert.equal(new Set(journal.map(a=>a.image)).size,journal.length);
 for(const a of journal){assert(a.sections.length>=4);assert(!a.image.includes('category-'));for(const s of a.sections)if(s.table)assert(s.table.rows.every(row=>row.length===s.table.headers.length));}
 assert.equal(30000-12000-10000,8000);

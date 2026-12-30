@@ -5,6 +5,95 @@
     "checkedAt": "2026-12-30",
     "status": "reviewed",
     "source": {
+      "label": "netkeirin｜いわき平12月30日11R 結果・払戻",
+      "url": "https://keirin.netkeiba.com/race/result/?race_id=202612301311"
+    },
+    "sources": [],
+    "slug": "gp2026-inubushi-result",
+    "category": "news",
+    "title": "競輪グランプリ2026は犬伏湧也が優勝　吉田拓矢に4車身差、3連単12,650円",
+    "titleParts": [
+      "競輪グランプリ2026は犬伏湧也が優勝",
+      "　吉田拓矢に4車身差、3連単12,650円"
+    ],
+    "sourceClass": "レース結果と払戻表",
+    "summary": "12月30日、いわき平11Rは2番車の犬伏湧也がまくりで優勝。2着は7番車の吉田拓矢、3着は1番車の古性優作でした。",
+    "image": "/images/journal/eve30-finish.webp",
+    "alt": "いわき平11Rの全着順。犬伏湧也、吉田拓矢、古性優作の順",
+    "relatedSlugs": [
+      "gp2026-frame-car-number",
+      "grand-prix-2026-roster",
+      "agari-finish-order"
+    ],
+    "sections": [
+      {
+        "heading": "犬伏が後続を4車身引き離す",
+        "text": "いわき平で行われたKEIRINグランプリ2026は、徳島の犬伏湧也が制しました。上がりは11秒5。2着の吉田拓矢との着差は4車身で、決まり手は犬伏がまくり、吉田が差しでした。"
+      },
+      {
+        "heading": "古性が3着、眞杉は4着",
+        "text": "吉田から1車輪差で古性優作が入り、さらに4分の3車輪差で眞杉匠が続きました。5着は松浦悠士、6着は山口拳矢で、この2人の差は微差。7着は深谷知広、8着は脇本雄太、9着は石原颯でした。"
+      },
+      {
+        "heading": "3連単は37番人気",
+        "text": "2→7→1の3連単は100円当たり12,650円。着順を問わない3連複1＝2＝7は7番人気で2,080円でした。2車単2→7は13番人気の2,890円、2車複2＝7は11番人気の1,800円です。"
+      },
+      {
+        "heading": "上がり最速は2着と6着",
+        "text": "結果表で最も短い11秒4を記録したのは吉田と山口。犬伏の11秒5を上回っても着順は逆転しませんでした。上がり欄が示すのは最終半周にかかった時間で、バック線に到達した順番は含まれません。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "checkedAt": "2026-12-30",
+    "status": "reviewed",
+    "source": {
+      "label": "netkeirin｜いわき平12月30日11R 結果・払戻",
+      "url": "https://keirin.netkeiba.com/race/result/?race_id=202612301311"
+    },
+    "sources": [],
+    "slug": "gp2026-frame-car-number",
+    "category": "column",
+    "title": "競輪の枠単2→5と車単2→7、なぜ両方当たり？グランプリの払戻表を読む",
+    "titleParts": [
+      "競輪の枠単2→5と車単2→7、",
+      "なぜ両方当たり？グランプリの払戻表を読む"
+    ],
+    "sourceClass": "レース結果と払戻表",
+    "summary": "犬伏湧也と吉田拓矢の決着で、枠単は880円、2車単は2,890円。吉田の枠番と車番を追うと、同じゴールで二つの数字が並ぶ理由が分かります。",
+    "image": "/images/journal/eve30-pay.webp",
+    "alt": "グランプリ払戻表の枠単2→5と2車単2→7",
+    "relatedSlugs": [
+      "gp2026-inubushi-result",
+      "refund-frame-vs-bike"
+    ],
+    "sections": [
+      {
+        "heading": "吉田の行には「5」と「7」が並ぶ",
+        "text": "いわき平11Rの2着欄で、吉田拓矢の名前の左には5と7が並びます。左が枠番、右が車番。1着の犬伏湧也はどちらも2のため、2着の欄で初めて数字が分かれます。"
+      },
+      {
+        "heading": "5枠は2人。5番車は別の枠",
+        "text": "このレースで5枠に入ったのは6番車の松浦悠士と7番車の吉田です。5番車の石原颯は4枠。枠単の2→5を見て、犬伏の次が石原だったと読むと着順を取り違えます。"
+      },
+      {
+        "heading": "仮に松浦が2着だったら",
+        "text": "犬伏が1着のまま、仮に松浦が2着だったとします。枠単の組み合わせは同じ2→5。一方、2車単は2→6に変わります。枠を指定する券と選手の車番を指定する券で、的中する条件が違うわけです。"
+      },
+      {
+        "heading": "2,010円の差は何を表すか",
+        "text": "実際の払戻は枠単が880円、2車単が2,890円。いずれも100円当たりです。差額はこのレースでの払戻の差で、毎回2車単を選べば収支が良くなるとは言えません。外れた券の代金を含めて初めて収支が出ます。"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "checkedAt": "2026-12-30",
+    "status": "reviewed",
+    "source": {
       "label": "netkeirin｜いわき平12月30日10R 結果・払戻金",
       "url": "https://keirin.netkeiba.com/race/result/?race_id=202612301310"
     },
@@ -4683,7 +4772,7 @@
     "status": "reviewed",
     "date": "2026-12-01",
     "announcementDate": "2026-11-23",
-    "updatedAt": "2026-12-21",
+    "updatedAt": "2026-12-30",
     "checkedAt": "2026-12-21",
     "sourceClass": "11月の出場予定名簿と12月16日の会見報道を照合。12月19日に公開された公式選手紹介と照合",
     "source": {
@@ -4691,10 +4780,9 @@
       "url": "https://www.nikkansports.com/m/public_race/news/amp/202612160001273.html"
     },
     "relatedSlugs": [
+      "gp2026-inubushi-result",
       "uniform-number-class-guide",
-      "gp2026-press-conference-dec16",
-      "gp2026-tv-start-time",
-      "gp-series-fi-two-tournaments-2026"
+      "gp2026-press-conference-dec16"
     ],
     "sections": [
       {
