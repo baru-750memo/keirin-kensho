@@ -5,6 +5,94 @@
     "checkedAt": "2026-12-30",
     "status": "reviewed",
     "source": {
+      "label": "競輪極｜利用規約",
+      "url": "https://keirin-kiwami.com/rule-kiwami"
+    },
+    "sources": [
+      {
+        "label": "競輪極｜公式トップ",
+        "url": "https://keirin-kiwami.com/"
+      },
+      {
+        "label": "競輪極｜特定商取引法に基づく表記",
+        "url": "https://keirin-kiwami.com/outline-kiwami"
+      }
+    ],
+    "slug": "kiwami-paid-points",
+    "category": "check",
+    "title": "競輪極の料金と有効期限｜有償ポイントから先に減る？",
+    "titleParts": [
+      "競輪極の料金と有効期限｜",
+      "有償ポイントから先に減る？"
+    ],
+    "sourceClass": "公式トップ・特商法表記・利用規約",
+    "summary": "競輪極は1pt＝100円で、購入分は30日間有効です。規約で見落としやすいのは消費の順序。特典が残っていても、購入したポイントが先に減る場合があります。",
+    "image": "/images/site-audits/pm30-ki.webp",
+    "alt": "競輪極の公式トップ画面",
+    "relatedSlugs": [
+      "agari-finish-order",
+      "story-cancel-policy"
+    ],
+    "sections": [
+      {
+        "heading": "残高が同じでも、内訳は違う",
+        "text": "競輪極の利用規約には、原則として有償（新規）ポイントを優先して消費するとあります。特典を先に試し、買った分は後日のために取っておく。そんな使い方を想定している人は、この順序を確認してください。"
+      },
+      {
+        "heading": "80pt使うと、買った分はいくら残るか",
+        "text": "仮に100ptを1万円で買い、別に無償分が50ptあるとします。両方を使える80ptの情報で、原則どおり購入分を先に使えば、有償20ptと無償50ptが残ります。残高の表示は計70ptでも、お金を払った分は2,000円相当です。これは消費順を説明する仮例で、実在プランの料金ではありません。"
+      },
+      {
+        "heading": "購入分は30日。使い残しに注意",
+        "text": "販売条件ではポイントの期限を購入日から30日間とし、購入後の返品・返金を受け付けないと記載しています。無償分の個別期限や例外まで、この30日から推定することはできません。購入前に確認したいのは、有償・無償それぞれの残数と失効日です。"
+      },
+      {
+        "heading": "松戸の「99,400円」はいくら残ったのか",
+        "text": "トップの12月29日欄には松戸4Rから5Rへ矢印が引かれ、獲得金額99,400円とあります。金額の横に2レース分の車券代と情報料の内訳はありません。この表示だけで99,400円を純利益として扱うのは誤りです。途中の払戻を次に回した場合は、その入金と再投票の両方を記録する必要があります。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "kiwami-ki",
+        "afterHeading": "残高が同じでも、内訳は違う",
+        "sourcePageUrl": "https://keirin-kiwami.com/",
+        "capturedAt": "2026-12-30",
+        "publicFile": "/images/site-audits/pm30-ki.webp",
+        "alt": "競輪極の公式トップ画面",
+        "caption": "競輪極の公式トップ画面",
+        "rightsBasis": "掲載許諾の申告あり。検証に必要な該当箇所を抜粋。",
+        "annotated": false
+      },
+      {
+        "id": "kiwami-kr",
+        "afterHeading": "80pt使うと、買った分はいくら残るか",
+        "sourcePageUrl": "https://keirin-kiwami.com/rule-kiwami",
+        "capturedAt": "2026-12-30",
+        "publicFile": "/images/site-audits/pm30-kr.webp",
+        "alt": "競輪極の利用規約にある有償ポイントの消費順",
+        "caption": "競輪極の利用規約にある有償ポイントの消費順",
+        "rightsBasis": "掲載許諾の申告あり。検証に必要な該当箇所を抜粋。",
+        "annotated": false
+      },
+      {
+        "id": "kiwami-kl",
+        "afterHeading": "購入分は30日。使い残しに注意",
+        "sourcePageUrl": "https://keirin-kiwami.com/outline-kiwami",
+        "capturedAt": "2026-12-30",
+        "publicFile": "/images/site-audits/pm30-kl.webp",
+        "alt": "販売価格と購入分の有効期限",
+        "caption": "販売価格と購入分の有効期限",
+        "rightsBasis": "掲載許諾の申告あり。検証に必要な該当箇所を抜粋。",
+        "annotated": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "checkedAt": "2026-12-30",
+    "status": "reviewed",
+    "source": {
       "label": "ケイリン物語 公式利用規約",
       "url": "https://keirin-monogatari.com/rule-keirinstory"
     },
