@@ -1,5 +1,78 @@
 [
   {
+    "date": "2026-12-30",
+    "updatedAt": "2026-12-30",
+    "checkedAt": "2026-12-30",
+    "status": "reviewed",
+    "source": {
+      "label": "ケイリン物語 公式利用規約",
+      "url": "https://keirin-monogatari.com/rule-keirinstory"
+    },
+    "sources": [
+      {
+        "label": "ケイリン物語 公式トップ",
+        "url": "https://keirin-monogatari.com/"
+      }
+    ],
+    "slug": "story-cancel-policy",
+    "category": "check",
+    "title": "ケイリン物語の中止保証は？開催延期・出走取消時の扱いを検証",
+    "titleParts": [
+      "ケイリン物語の中止保証は？",
+      "開催延期・出走取消時の扱いを検証"
+    ],
+    "sourceClass": "公式利用規約とトップ画面",
+    "summary": "ケイリン物語の規約は天候などによる開催中止・延期、出走取消や除外に対する保証を否定しています。予想を買った後で出走表が変わった場合の確認点を整理しました。",
+    "image": "/images/site-audits/d30-story-top.webp",
+    "alt": "ケイリン物語の公式トップ画面",
+    "relatedSlugs": [
+      "cancel-cost-ledger",
+      "insight-monogatari-trial-audit"
+    ],
+    "sections": [
+      {
+        "heading": "中止だけでなく、選手の取消も対象",
+        "text": "「競輪場が開催を取りやめたときの話」と読み飛ばせない条文です。規約には天候などによる開催の中止・延期に続き、出走取り消し、回避、除外も列挙されています。開催が続いていても、予想の中心にした選手が走らなくなるケースは残ります。"
+      },
+      {
+        "heading": "情報を開いた直後に欠場が分かったら",
+        "text": "たとえば予想が公開されたのが午後1時、欠場の発表が午後1時10分だったとします。残しておきたいのは、当初の買い目、公開時刻、主催者の発表時刻の3点です。変更前の情報しか届いていなかったのか、後から差し替えがあったのかを切り分けられます。"
+      },
+      {
+        "heading": "代替レースを当然の前提にはできない",
+        "text": "この条文からは、同額ポイントの付け直しや別レースへの振り替えを約束したとは読めません。編集部は、代替があると期待して料金を支払うのは避けるべきだと考えます。個別のプランに特別な条件があれば、その対象と申請期限まで確認してください。"
+      },
+      {
+        "heading": "車券と情報料は問い合わせ先を分ける",
+        "text": "車券の精算は購入先の履歴で、情報の扱いは予想サイトの回答で確認します。今回は公開規約の検証です。実際に個別の返金を拒否された事例や、保証条項の法的な有効性までは確認していません。"
+      }
+    ],
+    "evidence": [
+      {
+        "id": "story-cancel-top",
+        "afterHeading": "中止だけでなく、選手の取消も対象",
+        "sourcePageUrl": "https://keirin-monogatari.com/",
+        "capturedAt": "2026-12-30",
+        "publicFile": "/images/site-audits/d30-story-top.webp",
+        "alt": "ケイリン物語の公式トップ画面",
+        "caption": "ケイリン物語の公式トップ画面",
+        "rightsBasis": "掲載許諾の申告あり。検証に必要な該当箇所を抜粋。",
+        "annotated": false
+      },
+      {
+        "id": "story-cancel",
+        "afterHeading": "中止だけでなく、選手の取消も対象",
+        "sourcePageUrl": "https://keirin-monogatari.com/rule-keirinstory",
+        "capturedAt": "2026-12-30",
+        "publicFile": "/images/site-audits/d30-story.webp",
+        "alt": "中止・延期と出走取消などの保証に関する規約の一節",
+        "caption": "中止・延期と出走取消などの保証に関する規約の一節",
+        "rightsBasis": "掲載許諾の申告あり。検証に必要な該当箇所を抜粋。",
+        "annotated": false
+      }
+    ]
+  },
+  {
     "slug": "heroes-impact-point-expiry",
     "category": "check",
     "titleParts": [
