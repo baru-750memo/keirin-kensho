@@ -119,7 +119,11 @@ body .compare-tabs a{flex:1;padding:8px 2px;font-size:clamp(12px,3.5vw,15px)}
 
 body .compare-jump.direct-choice div a{justify-content:flex-start;background:transparent;color:#00654e;padding:0;font-size:14px;text-decoration:underline}
 body .compare-jump.direct-choice>a{color:white!important;text-align:center;line-height:1.5;min-height:48px}
-body .compare-jump.direct-choice{grid-template-columns:minmax(0,1fr)}
+body .compare-jump.direct-choice{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:14px}
+body .compare-jump.direct-choice .choice-links{display:flex;flex-wrap:wrap;justify-content:space-evenly;gap:0 12px}
+body .compare-jump.direct-choice .choice-links a{min-height:44px;font-size:13px}
+body .compare-jump.direct-choice>a{font-size:16px;min-height:52px;padding:10px 6px;text-wrap:balance}
+@media(min-width:760px){body .compare-jump.direct-choice{grid-template-columns:1fr auto}body .direct-choice .choice-links{grid-column:1/-1}}
 @media(max-width:640px){body .compare-jump.direct-choice{display:grid;gap:6px}}
 body .direct-choice strong{display:flex;align-items:center;gap:10px}
 body .direct-choice strong img{width:46px;height:46px;object-fit:cover;border-radius:8px;margin:0}

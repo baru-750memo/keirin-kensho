@@ -21,9 +21,12 @@ export function CompareLink({placement,slug=''}:{placement:string;slug?:string})
   return <aside className="compare-jump direct-choice" aria-label="予想サイトの紹介">
     <div><small>広告　／　予想サイト</small>
       <strong><img width="46" height="46" src={site.screen} alt="" loading="lazy"/>{site.name}</strong><span>{conditions[site.slug]}。車券代は別です。</span>
-      <a href="/sites/#costs" data-compare={placement}>3サイトの料金・条件を比較 →</a>
     </div>
-    <a data-referral={site.slug} data-placement={placement} href={site.referralUrl} target="_blank" rel="sponsored noopener noreferrer">{site.name}の公式サイトを見る ↗</a>
+    <a data-referral={site.slug} data-placement={placement} href={site.referralUrl} target="_blank" rel="sponsored noopener noreferrer">{site.name}の公式でプランを見る ↗</a>
+    <div className="choice-links">
+      {slug!==site.slug&&<a href={'/check/'+site.slug+'/'}>{site.name}の検証を読む →</a>}
+      <a href="/sites/#costs" data-compare={placement}>3サイトの料金比較 →</a>
+    </div>
   </aside>
 }
 
