@@ -1,5 +1,16 @@
 [
   {
+    "slug": "kiwami",
+    "name": "競輪極",
+    "scope": "消費順と玉野の掲載額",
+    "summary": "競輪極は1pt＝100円、購入分は30日間有効で、原則として有償分から消費します。12月30日の玉野の掲載額158,400円は、4Rの3連単なら的中分3,600円で成立します。総費用は表示から分かりません。",
+    "articles": [
+      "kiwami-paid-points"
+    ],
+    "screenHost": "keirin-kiwami.com",
+    "screenDate": "2026-12-31"
+  },
+  {
     "slug": "bancho",
     "name": "競輪番長",
     "scope": "参加料金と総合収支",
